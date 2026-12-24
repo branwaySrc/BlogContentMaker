@@ -16,7 +16,7 @@
     {
       "id": 2,
       "task": "content_writing",
-      "checked": false,
+      "checked": true,
       "inputs": [
         "research.json"
       ],
