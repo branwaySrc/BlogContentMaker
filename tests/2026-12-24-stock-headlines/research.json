@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-24",
+  "platform": "Naver Blog",
+  "topic": "주식관련 헤드라인 이슈",
+  "title": "코스피 5,246 마감, 미중 무역휴전 연장에 산타랠리 시작될까?",
+  "primary_keyword": "코스피 산타랠리",
+  "secondary_keywords": [
+    "미중 무역휴전",
+    "오늘 증시",
+    "코스피 전망",
+    "엔비디아 주가",
+    "반도체 관련주",
+    "외국인 순매도",
+    "기관 순매수",
+    "연말 증시"
+  ],
+  "keyword_method": "뉴스 관련성 기반; 실제 검색량 미확인",
+  "search_intent": "정보 탐색형: 상승 배경과 연말 시장 불확실성 이해",
+  "target_audience": "국내 주식 개인투자자",
+  "length_chars": [
+    1800,
+    2200
+  ],
+  "key_takeaways": [
+    "12월 24일 코스피 5246.43, +0.44% 마감",
+    "미중 무역휴전 연장 보도와 미국 기술주 반등",
+    "기관 약 1.5조원 순매수, 외국인 순매도",
+    "무역휴전과 반도체 수출규제는 별개이며 물가 불확실성 잔존"
+  ],
+  "market_data": {
+    "korea_date": "2026-12-24",
+    "us_date": "2026-12-23",
+    "kospi": {
+      "close": 5246.43,
+      "change_pct": 0.44
+    },
+    "nasdaq": {
+      "close": 25028.96,
+      "change_pct": 1.14
+    },
+    "sp500": {
+      "close": 7378.44,
+      "change_pct": 0.82
+    },
+    "nvda": {
+      "change_pct": 4.36
+    }
+  },
+  "outline": [
+    "크리스마스 전날, 코스피가 오른 이유",
+    "미중 무역휴전 연장이 증시에 미치는 영향",
+    "엔비디아와 반도체주가 주목받는 이유",
+    "산타랠리를 기대하기에는 이른 이유",
+    "연말 증시에서 확인해야 할 핵심 지표"
+  ],
+  "sources": [
+    {
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224123251008",
+      "date": "2026-12-24",
+      "supports": "코스피 상승률 및 수급"
+    },
+    {
+      "publisher": "강원도민일보",
+      "url": "https://www.kado.net/news/curationView.html?idxno=2093741",
+      "date": "2026-12-24",
+      "supports": "코스피 종가"
+    },
+    {
+      "publisher": "한국금융신문",
+      "url": "https://www.fntimes.com/html/view.php?ud=202612240703589026141825007d_18",
+      "date": "2026-12-24",
+      "supports": "미국 지수 및 엔비디아, 규제와 물가"
+    },
+    {
+      "publisher": "하나증권",
+      "url": "https://file.hanaw.com/download/research/FileServer/WEB/info/daily/2026/12/24/Hana_Global_Guru_Eye_261224.pdf#page=1",
+      "date": "2026-12-24",
+      "supports": "미국 지수 교차 확인"
+    },
+    {
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261224021100008",
+      "date": "2026-12-24",
+      "supports": "무역휴전 및 반도체 규제"
+    }
+  ],
+  "visual_direction": {
+    "style": "경제 매거진 편집 이미지, 16:9, 가상 시장 숫자 금지",
+    "image_01": {
+      "role": "hero",
+      "concept": "서울 금융가, 크리스마스 조명, 추상 상승 그래프",
+      "placement": "본문 상단"
+    },
+    "image_02": {
+      "role": "supporting",
+      "concept": "미국 중국 경제 관계와 반도체 칩",
+      "placement": "본문 중간"
+    }
+  },
+  "limitations": [
+    "거래소 원자료 직접 검증 미실시; 언론 및 증권사 자료 기반",
+    "실제 검색량 미확인",
+    "발행 전 최신 시세 및 정책 재확인",
+    "투자 권유 및 상승 확정 표현 금지"
+  ],
+  "test": true
+}
