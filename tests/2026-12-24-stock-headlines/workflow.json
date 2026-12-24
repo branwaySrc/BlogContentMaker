@@ -48,7 +48,7 @@
     {
       "id": 4,
       "task": "quality_control_and_packaging",
-      "checked": false,
+      "checked": true,
       "inputs": [
         "research.json",
         "content.md",
