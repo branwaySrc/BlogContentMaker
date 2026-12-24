@@ -1,5 +1,5 @@
 {
-  "status": "planned",
+  "status": "generated_pending_render_validation",
   "style": {
     "width": 1600,
     "height": 900,
@@ -42,5 +42,6 @@
       "해외 네이버 종목 링크 접근 실패로 원고에 링크 미삽입",
       "국내 링크는 이전 조사 기록에 의존, Stage 4 재확인 필요"
     ]
-  }
+  },
+  "render_validation": "Not performed: actual rendering must be checked before stage completion"
 }
