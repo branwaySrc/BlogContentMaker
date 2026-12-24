@@ -1,24 +1,42 @@
 {
+  "mode": "production",
+  "active_content": null,
+  "topic": "주식 및 산업 관련 주요 헤드라인",
   "stages": [
     {
       "id": 1,
-      "task": null,
-      "checked": false
+      "task": "research_and_strategy",
+      "checked": false,
+      "outputs": [
+        "research.json"
+      ]
     },
     {
       "id": 2,
-      "task": null,
-      "checked": false
+      "task": "content_writing",
+      "checked": false,
+      "outputs": [
+        "content.md",
+        "image-prompts.json"
+      ]
     },
     {
       "id": 3,
-      "task": null,
-      "checked": false
+      "task": "svg_image_production",
+      "checked": false,
+      "outputs": [
+        "images/*.svg"
+      ]
     },
     {
       "id": 4,
-      "task": null,
-      "checked": false
+      "task": "quality_control_and_packaging",
+      "checked": false,
+      "outputs": [
+        "final.md",
+        "metadata.json",
+        "index.html"
+      ]
     }
   ]
 }
