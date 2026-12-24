@@ -38,5 +38,12 @@
         "index.html"
       ]
     }
-  ]
+  ],
+  "cycle": {
+    "enabled": true,
+    "trigger": "next_run_after_all_stages_complete",
+    "timezone": "Asia/Seoul",
+    "preserve_completed_content": true,
+    "allow_multiple_per_day": true
+  }
 }
