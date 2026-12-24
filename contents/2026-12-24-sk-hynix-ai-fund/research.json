@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Seoul",
+  "test": false,
+  "title": "SK하이닉스, AI·반도체 펀드에 13.4조원 출자…메모리 기업의 투자 전략은 어떻게 달라지나?",
+  "audience": "국내외 주식 및 반도체 산업에 관심 있는 일반 독자",
+  "selection_reason": "당일 공시 기반의 기업 자본배분 이슈로 기존 테스트의 연말 증시 전망과 구별됨. 정식 contents 디렉터리는 루트 조회 당시 존재하지 않음.",
+  "facts": [
+    {
+      "claim": "2026-12-23 이사회 결정, 100억 달러(약 13.4조원) 현금 출자 계획",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "claim": "2027년 1~12월 외부 펀드 설립을 통한 간접투자, 분기별 분할 납입 예정",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "claim": "금액과 기간은 경영환경에 따라 변경 가능",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "claim": "구체적 운용사 및 투자처 미공개로 보도됨",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "publisher": "키움증권 공시 재게시",
+      "url": "https://invest.kiwoom.com/inv/disclosure_detail?code=01&date=2026.12.24&keyword=%EC%9D%B4%EB%8B%89%EC%8A%A4&seq=00129509&stockCode=&tp=&type=02",
+      "date": "2026-12-23",
+      "verified": "공시 본문 검색 결과 확인; DART 직접 원문 아님"
+    },
+    {
+      "id": 2,
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224018000003",
+      "date": "2026-12-24",
+      "verified": "본문 확인"
+    },
+    {
+      "id": 3,
+      "publisher": "뉴스1",
+      "url": "https://www.news1.kr/industry/general-industry/6397322",
+      "date": "2026-12-24",
+      "verified": "본문 확인"
+    },
+    {
+      "id": 4,
+      "publisher": "인베스트조선",
+      "url": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480016.html",
+      "date": "2026-12-24",
+      "verified": "공개 본문 확인"
+    },
+    {
+      "id": 5,
+      "publisher": "조선비즈",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/24/5FPNGFKFQVFQJA5GFWXD6BG53Y/",
+      "date": "2026-12-24",
+      "verified": "공개 본문 확인"
+    }
+  ],
+  "related_companies": [
+    {
+      "name": "SK하이닉스",
+      "ticker": "KRX:000660",
+      "role": "출자 주체, 메모리·HBM",
+      "url": "https://finance.naver.com/item/main.naver?code=000660",
+      "link_verified": true
+    },
+    {
+      "name": "삼성전자",
+      "ticker": "KRX:005930",
+      "role": "메모리 경쟁사, 자본배분 비교",
+      "url": "https://finance.naver.com/item/main.naver?code=005930",
+      "link_verified": true
+    },
+    {
+      "name": "마이크론",
+      "ticker": "NASDAQ:MU",
+      "role": "메모리 경쟁사, 산업 비교",
+      "url": "https://stock.naver.com/worldstock/stock/MU.O/overview",
+      "link_verified": false
+    },
+    {
+      "name": "엔비디아",
+      "ticker": "NASDAQ:NVDA",
+      "role": "AI 가속기 생태계, 간접 산업 연관",
+      "url": "https://stock.naver.com/worldstock/stock/NVDA.O/overview",
+      "link_verified": false
+    }
+  ],
+  "outline": [
+    "출자 결정의 구체적 내용과 배경",
+    "직접 설비투자와 외부 펀드 출자의 차이",
+    "AI 생태계 확장과 자본배분의 의미",
+    "관련 기업별 사업 구조 및 관전 포인트",
+    "투자 집행, 유동성, 펀드 성과 및 불확실성"
+  ],
+  "visual_plan": [
+    "출자 결정→외부 펀드→분기별 집행 흐름도",
+    "직접 설비투자와 간접투자 비교",
+    "AI 산업 생태계 관계도(실제 투자처 아님)"
+  ],
+  "keywords": [
+    "SK하이닉스",
+    "AI 반도체 펀드",
+    "13.4조원",
+    "HBM",
+    "간접투자"
+  ],
+  "limitations": [
+    "DART 직접 원문 미확인; 증권사 공시 재게시와 복수 언론 본문 교차 확인",
+    "해외 두 종목 네이버 링크 접근 실패; Stage 2 재검증 후 확인된 링크만 사용",
+    "실제 투자처 및 수익률 미확정, 특정 기업 수혜 단정 금지",
+    "주가 및 현금 잔액 수치 미사용"
+  ]
+}
