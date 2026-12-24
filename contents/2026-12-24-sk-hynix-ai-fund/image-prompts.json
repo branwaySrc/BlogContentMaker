@@ -1,0 +1,46 @@
+{
+  "status": "planned",
+  "style": {
+    "width": 1600,
+    "height": 900,
+    "font": "Pretendard, Noto Sans KR, Malgun Gothic",
+    "title": 52,
+    "heading": 36,
+    "body": 28,
+    "secondary": 24,
+    "note": 20,
+    "margin": 80,
+    "stroke": 3,
+    "radius": 16
+  },
+  "images": [
+    {
+      "path": "images/fund-flow.svg",
+      "type": "flow",
+      "content": "100억 달러 약정 → 외부 펀드 → 2027년 분기별 분할 납입 → 운용 및 회수; 분기별 금액 미공개, 균등 납입 가정 금지"
+    },
+    {
+      "path": "images/investment-comparison.svg",
+      "type": "comparison",
+      "content": "직접 설비투자: 시설·장비→생산→제품 판매; 간접투자: 출자→운용→투자 성과·회수. 일반 개념 비교"
+    },
+    {
+      "path": "images/ai-ecosystem.svg",
+      "type": "network",
+      "content": "AI 연산, 메모리, 제조·패키징, 전력·냉각 관계; 실제 펀드 투자처나 계약 아님"
+    },
+    {
+      "path": "images/watchpoints.svg",
+      "type": "checklist",
+      "content": "실제 납입, 운용 조건, 현금흐름·설비투자·주주환원, 회수 및 손실 위험"
+    }
+  ],
+  "verification": {
+    "sources": "2026-12-24 연합뉴스, 뉴스1, 보숲 공시 재게시, 뉴시스, 연합인포맥스 검색 결과 확인",
+    "limitations": [
+      "DART 직접 원문 미확인",
+      "해외 네이버 종목 링크 접근 실패로 원고에 링크 미삽입",
+      "국내 링크는 이전 조사 기록에 의존, Stage 4 재확인 필요"
+    ]
+  }
+}
