@@ -6,28 +6,63 @@
 
 | 명령 | 모드 | 참조 문서 | 용도 |
 | --- | --- | --- | --- |
-| `mode host` | HOST | [HOST.md](HOST.md) | 저장소 구조, 프롬프트 및 운영 규칙 상세 수정 |
-| `run content` | CONTENT | [CONTENT.md](CONTENT.md) | 콘텐츠 기획, 조사 및 작성 |
-| `mode content` | CONTENT | [CONTENT.md](CONTENT.md) | 콘텐츠 모드 명시적 전환 |
+| `mode host` | HOST | [HOST.md](HOST.md) | 저장소 구조, 프롬프트 및 운영 규칙 수정 |
+| `run content` | CONTENT | [CONTENT.md](CONTENT.md) | 다음 미완료 단계 하나 실행 |
+| `mode content` | CONTENT | [CONTENT.md](CONTENT.md) | 콘텐츠 모드 전환 |
 | 일반 콘텐츠 요청 | CONTENT | [CONTENT.md](CONTENT.md) | 기본 콘텐츠 작업 |
 
-모든 실행은 [AGENT.md](AGENT.md)를 공통 진입점으로 사용한다. `mode host`는 현재 대화의 운영 작업에 적용되며, `run content` 또는 `mode content`로 콘텐츠 모드에 돌아간다. 새 대화의 기본값은 CONTENT다.
+[AGENT.md](AGENT.md)를 공통 진입점으로 사용한다. 새 대화의 기본 모드는 CONTENT이며 현재 대화에서는 전환한 모드를 유지한다.
+
+## 콘텐츠 워크플로우
+
+[workflow.json](workflow.json)은 총 4개 단계의 작업과 완료 상태를 관리한다.
+
+```json
+{
+  "stages": [
+    {"id": 1, "task": null, "checked": false},
+    {"id": 2, "task": null, "checked": false},
+    {"id": 3, "task": null, "checked": false},
+    {"id": 4, "task": null, "checked": false}
+  ]
+}
+```
+
+- `id`: 단계 번호
+- `task`: 수행할 작업 (null은 미정의 상태)
+- `checked`: 완료 여부 (true: 완료, false: 미완료)
+
+### 실행 방식
+
+`run content`를 입력할 때마다 최신 workflow.json을 조회하고 첫 번째 미완료 단계 하나만 실행한다. 해당 단계의 작업, 검토, 결과 저장 및 완료 체크까지 사용자 승인 없이 수행하고 커밋한 뒤 종료한다.
+
+| 호출 | 실행 대상 | 완료 후 상태 (1~4단계) |
+| --- | --- | --- |
+| 첫 번째 | 1단계 | true, false, false, false |
+| 두 번째 | 2단계 | true, true, false, false |
+| 세 번째 | 3단계 | true, true, true, false |
+| 네 번째 | 4단계 | true, true, true, true |
+
+위 표는 모든 단계가 미완료인 상태에서 시작하여 각 단계가 성공하는 경우의 예시다. 실제 실행은 저장된 상태를 기준으로 이어서 진행한다.
+
+실패하거나 작업이 미정의된 경우 완료 표시를 하지 않고 원인을 보고한다. 모든 단계가 완료되면 종료 상태를 보고하며 자동 초기화하지 않는다. 외부 발행, 민감정보 공개 및 파괴적 변경은 별도 승인이 필요하다.
 
 ## 사용 예시
 
-- `mode host` → 운영 모드 진입 후 수정할 사항 지정
-- `mode host` + `CONTENT.md의 제목 작성 규칙을 수정해줘` → 프롬프트 수정
-- `run content` → 콘텐츠 모드 실행 및 주제 확인
-- `run content` + `주제: 네이버 블로그 SEO` → 해당 주제의 콘텐츠 제작
+- `mode host` → 운영 모드 진입
+- `mode host` + `workflow.json의 1단계 작업을 정의해줘` → 단계 설정 수정
+- `run content` → 다음 미완료 단계 실행 및 완료 상태 저장
+- `run content` → 저장된 상태를 기준으로 다음 단계 실행
 
 ## 파일 구조
 
 ```text
 BlogContentMaker/
-├── AGENT.md    # 공통 진입점 및 모드 분기
-├── HOST.md     # 저장소 운영 및 수정 지침
-├── CONTENT.md  # 콘텐츠 제작 프롬프트
-└── README.md   # 사용자용 안내서
+├── AGENT.md      # 공통 진입점 및 모드 분기
+├── HOST.md       # 저장소 운영 및 수정 지침
+├── CONTENT.md    # 콘텐츠 제작 및 단계 실행 규칙
+├── workflow.json # 4단계 작업 정의 및 완료 상태
+└── README.md     # 사용자용 안내서
 ```
 
 향후 필요에 따라 `guidelines/`, `templates/`, `research/`, `drafts/`, `published/`를 추가한다.
