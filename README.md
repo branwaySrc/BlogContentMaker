@@ -69,3 +69,7 @@ BlogContentMaker/
 
 ## 운영 원칙
 최신 지침을 조회한 후 작업한다. 모드 전환만으로 임의 수정이나 발행을 수행하지 않는다. 저장소 변경 시 변경 내용과 커밋을 보고한다.
+
+## 콘텐츠 아카이브 / Vercel
+
+Vercel에서 이 저장소의 main 브랜치를 연결하고 Root Directory는 저장소 루트, Framework Preset은 Other로 설정한다. vercel.json은 `node scripts/build.mjs`와 출력 디렉터리 `dist`를 지정한다. 빌드 시 tests/ 및 contents/의 개별 디렉터리에서 metadata.json, 완료된 workflow.json, index.html을 읽어 날짜별 아카이브를 자동 생성한다. SVG는 images/에 둔다. 새 글은 고유한 날짜-슬러그 디렉터리에 저장하고 기존 글을 덮어쓰지 않는다. 테스트 글도 테스트 표시와 함께 공개 배포 대상이므로 민감한 자료는 넣지 않는다. 실제 네이버 발행과는 별개다.
