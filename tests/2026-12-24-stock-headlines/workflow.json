@@ -27,15 +27,22 @@
     },
     {
       "id": 3,
-      "task": "image_production",
+      "task": "svg_image_production",
       "checked": false,
       "inputs": [
         "content.md",
         "image-prompts.json"
       ],
       "outputs": [
-        "images/image-01.png",
-        "images/image-02.png"
+        "images/image-01.svg",
+        "images/image-02.svg",
+        "content.md",
+        "image-prompts.json"
+      ],
+      "procedure": [
+        "Generate two standalone 1600x900 SVG files: Notion-inspired minimal hero and Excalidraw-inspired explanatory diagram.",
+        "Use self-contained SVG with viewBox, accessible title/description, Korean font fallbacks, no scripts or external assets. Avoid unverified figures and misleading charts.",
+        "Update image-prompts.json paths and styles and content.md image references to .svg; verify saved files and references."
       ]
     },
     {
@@ -46,12 +53,18 @@
         "research.json",
         "content.md",
         "image-prompts.json",
-        "images/image-01.png",
-        "images/image-02.png"
+        "images/image-01.svg",
+        "images/image-02.svg"
       ],
       "outputs": [
         "final.md",
-        "metadata.json"
+        "metadata.json",
+        "index.html"
+      ],
+      "procedure": [
+        "Verify factual claims, sources, readability and image references; save final.md and metadata.json.",
+        "Generate a standalone UTF-8 Korean HTML page index.html with full final article, both SVG images via relative paths, source links, responsive mobile-friendly CSS, and clear image capture areas with no overlays. Use no external dependencies.",
+        "Verify HTML structure and both image paths, then commit outputs and mark complete. Do not deploy or publish externally; future Vercel Git integration is separately configured."
       ]
     }
   ]
