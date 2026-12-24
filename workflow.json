@@ -1,0 +1,24 @@
+{
+  "stages": [
+    {
+      "id": 1,
+      "task": null,
+      "checked": false
+    },
+    {
+      "id": 2,
+      "task": null,
+      "checked": false
+    },
+    {
+      "id": 3,
+      "task": null,
+      "checked": false
+    },
+    {
+      "id": 4,
+      "task": null,
+      "checked": false
+    }
+  ]
+}
