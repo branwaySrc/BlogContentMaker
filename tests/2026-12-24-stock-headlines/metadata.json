@@ -12,7 +12,7 @@
   "quality_control": {
     "source_replacements": 4,
     "removed_claims": "정확한 기관 및 외국인 순매매 금액은 출처 불일치로 제외",
-    "source_verification": "당일 보도 재검색 및 한국경제 원문 확인; 거래소 원자료 미확인",
+    "source_verification": "기존 원고의 시세 및 뉴스 출처는 이번 스타일 수정에서 독립 재검증하지 않음; 발행 전 확인 필요",
     "browser_rendering": "not_tested",
     "sources": [
       "https://en.yna.co.kr/view/AEN20261224005600320",
@@ -21,5 +21,51 @@
       "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
       "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
     ]
-  }
+  },
+  "content_style": "summary_detailed_analysis_related_companies",
+  "style_sample": true,
+  "related_companies": [
+    {
+      "name": "엔비디아",
+      "ticker": "NASDAQ: NVDA",
+      "business": "AI GPU·가속 컴퓨팅",
+      "relevance": "AI 인프라 투자와 직접 연관",
+      "watch": "수출 규제·경쟁"
+    },
+    {
+      "name": "AMD",
+      "ticker": "NASDAQ: AMD",
+      "business": "CPU·GPU",
+      "relevance": "AI 가속기 시장 경쟁",
+      "watch": "제품 채택·경쟁"
+    },
+    {
+      "name": "TSMC",
+      "ticker": "NYSE: TSM (ADR)",
+      "business": "반도체 위탁 생산",
+      "relevance": "첨단 칩 생산 수요",
+      "watch": "설비투자·공급망"
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "KRX: 000660",
+      "business": "DRAM·HBM",
+      "relevance": "AI용 메모리 수요",
+      "watch": "메모리 업황·경쟁"
+    },
+    {
+      "name": "삼성전자",
+      "ticker": "KRX: 005930",
+      "business": "메모리·파운드리",
+      "relevance": "AI 메모리 및 제조 공급망",
+      "watch": "제품 경쟁력·업황"
+    },
+    {
+      "name": "마이크론",
+      "ticker": "NASDAQ: MU",
+      "business": "DRAM·NAND·HBM",
+      "relevance": "AI용 메모리 수요",
+      "watch": "메모리 가격·경쟁"
+    }
+  ]
 }
