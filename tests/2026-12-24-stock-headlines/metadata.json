@@ -1,0 +1,25 @@
+{
+  "title": "코스피 5,246 마감, 미중 무역휴전 연장에 산타랠리 시작될까?",
+  "date": "2026-12-24",
+  "test": true,
+  "publication_status": "not_published",
+  "html": "index.html",
+  "markdown": "final.md",
+  "images": [
+    "images/image-01.svg",
+    "images/image-02.svg"
+  ],
+  "quality_control": {
+    "source_replacements": 4,
+    "removed_claims": "정확한 기관 및 외국인 순매매 금액은 출처 불일치로 제외",
+    "source_verification": "당일 보도 재검색 및 한국경제 원문 확인; 거래소 원자료 미확인",
+    "browser_rendering": "not_tested",
+    "sources": [
+      "https://en.yna.co.kr/view/AEN20261224005600320",
+      "https://www.mt.co.kr/en/stock/2026/12/24/2026122416154987730",
+      "https://www.hankyung.com/article/2026122494136",
+      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+      "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
+    ]
+  }
+}
