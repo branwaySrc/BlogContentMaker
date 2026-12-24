@@ -2,7 +2,7 @@
   "mode": "test",
   "rules": [
     "Execute only the first unchecked stage per run. Resolve paths relative to this workflow file. Verify inputs and outputs before setting checked to true and committing. Stop after one stage. Never modify root workflow.json or publish externally.",
-    "Stage 2 must independently verify dated market claims and source URLs before writing; if verification fails, stop without marking complete."
+    "Stage 2 independently verifies dated claims and sources. If a source fails, search credible alternatives, verify the same claim, update research.json with verified URLs and record replacements. Stop without completion only if material claims remain unverified or conflicting."
   ],
   "stages": [
     {
