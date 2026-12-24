@@ -1,24 +1,26 @@
 {
   "title": "코스피 5,246 마감, 미중 무역휴전 연장에 산타랠리 시작될까?",
-  "visual_style": "현대 경제 매거진의 사실적인 편집 일러스트, 차분한 청색과 따뜻한 금색, 16:9, 글자와 숫자 및 실제 시세처럼 보이는 그래프 금지",
+  "visual_style": "Notion-inspired minimal hero and Excalidraw-inspired concept diagram; standalone SVG 1600x900; no unverified market figures",
   "images": [
     {
       "id": 1,
       "role": "hero",
-      "path": "images/image-01.png",
+      "path": "images/image-01.svg",
       "placement": "제목 직후",
       "aspect_ratio": "16:9",
-      "prompt": "겨울 저녁 서울 여의도 금융가를 연상시키는 현대적 빌딩과 은은한 크리스마스 조명, 반사광과 절제된 상승 분위기, 과도한 낙관 표현 없이 차분한 경제 매거진 편집 일러스트. 실제 뉴스 사진이 아닌 개념 이미지. 글자, 숫자, 로고, 시세 차트 없음.",
-      "alt_text": "크리스마스 분위기의 서울 금융가를 표현한 일러스트"
+      "prompt": "미니멀한 겨울 금융가 일러스트와 연말 증시 제목, 검증되지 않은 수치 및 차트 제외",
+      "alt_text": "겨울 금융가와 연말 증시를 표현한 개념 이미지",
+      "format": "svg"
     },
     {
       "id": 2,
       "role": "supporting",
-      "path": "images/image-02.png",
+      "path": "images/image-02.svg",
       "placement": "3절 직후",
       "aspect_ratio": "16:9",
-      "prompt": "반도체 웨이퍼와 칩을 중심으로 미국과 중국의 무역 관계를 상징하는 두 색상의 연결망, 공급망의 복잡성과 협력 및 불확실성을 균형 있게 표현. 첫 이미지와 같은 청색 및 금색의 사실적 편집 일러스트. 글자, 숫자, 로고 없음.",
-      "alt_text": "미중 무역 관계와 반도체 공급망을 표현한 일러스트"
+      "prompt": "손그림 느낌의 도형과 화살표로 미중 무역과 반도체 시장의 기대 및 위험을 설명",
+      "alt_text": "미중 무역과 반도체 시장의 관계를 설명한 개념도",
+      "format": "svg"
     }
   ]
 }
