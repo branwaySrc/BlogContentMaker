@@ -64,7 +64,8 @@
       "procedure": [
         "Verify factual claims, sources, readability and image references; save final.md and metadata.json.",
         "Generate a standalone UTF-8 Korean HTML page index.html with full final article, both SVG images via relative paths, source links, responsive mobile-friendly CSS, and clear image capture areas with no overlays. Use no external dependencies.",
-        "Verify HTML structure and both image paths, then commit outputs and mark complete. Do not deploy or publish externally; future Vercel Git integration is separately configured."
+        "Verify HTML structure and both image paths, then commit outputs and mark complete. Do not deploy or publish externally; future Vercel Git integration is separately configured.",
+        "All article hyperlinks, including source links and SVG original links, must use target=\"_blank\" and rel=\"noopener noreferrer\" so they open outside the archive iframe."
       ]
     }
   ]
