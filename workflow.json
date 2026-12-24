@@ -23,19 +23,23 @@
     {
       "id": 3,
       "task": "svg_image_production",
-      "checked": false,
+      "checked": true,
       "outputs": [
         "images/*.svg"
-      ]
+      ],
+      "render_validation": "waived_by_user_for_this_content"
     },
     {
       "id": 4,
       "task": "quality_control_and_packaging",
-      "checked": false,
+      "checked": true,
       "outputs": [
         "final.md",
         "metadata.json",
         "index.html"
+      ],
+      "limitations": [
+        "No browser rendering; stock links not independently reverified"
       ]
     }
   ],
