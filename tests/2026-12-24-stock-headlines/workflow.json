@@ -28,7 +28,7 @@
     {
       "id": 3,
       "task": "svg_image_production",
-      "checked": false,
+      "checked": true,
       "inputs": [
         "content.md",
         "image-prompts.json"
