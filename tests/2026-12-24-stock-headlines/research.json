@@ -55,34 +55,29 @@
   ],
   "sources": [
     {
-      "publisher": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224123251008",
-      "date": "2026-12-24",
-      "supports": "코스피 상승률 및 수급"
+      "publisher": "글로벌이코노믹",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/202612241545575610923c501012_1",
+      "supports": "코스피 종가 및 상승률"
     },
     {
-      "publisher": "강원도민일보",
-      "url": "https://www.kado.net/news/curationView.html?idxno=2093741",
-      "date": "2026-12-24",
-      "supports": "코스피 종가"
+      "publisher": "뉴스1",
+      "url": "https://www.news1.kr/finance/market-exr/6398213",
+      "supports": "기관 및 외국인 수급"
     },
     {
-      "publisher": "한국금융신문",
-      "url": "https://www.fntimes.com/html/view.php?ud=202612240703589026141825007d_18",
-      "date": "2026-12-24",
-      "supports": "미국 지수 및 엔비디아, 규제와 물가"
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122494136",
+      "supports": "미국 지수 및 엔비디아"
     },
     {
-      "publisher": "하나증권",
-      "url": "https://file.hanaw.com/download/research/FileServer/WEB/info/daily/2026/12/24/Hana_Global_Guru_Eye_261224.pdf#page=1",
-      "date": "2026-12-24",
-      "supports": "미국 지수 교차 확인"
+      "publisher": "AP",
+      "url": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
+      "supports": "무역휴전 6개월 및 미국 증시"
     },
     {
-      "publisher": "연합뉴스",
-      "url": "https://www.yna.co.kr/amp/view/AKR20261224021100008",
-      "date": "2026-12-24",
-      "supports": "무역휴전 및 반도체 규제"
+      "publisher": "Reuters",
+      "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+      "supports": "물가 및 반도체 규제 불확실성"
     }
   ],
   "visual_direction": {
@@ -104,5 +99,47 @@
     "발행 전 최신 시세 및 정책 재확인",
     "투자 권유 및 상승 확정 표현 금지"
   ],
-  "test": true
+  "test": true,
+  "source_recovery": {
+    "date": "2026-12-24",
+    "previous_sources": [
+      {
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261224123251008",
+        "date": "2026-12-24",
+        "supports": "코스피 상승률 및 수급"
+      },
+      {
+        "publisher": "강원도민일보",
+        "url": "https://www.kado.net/news/curationView.html?idxno=2093741",
+        "date": "2026-12-24",
+        "supports": "코스피 종가"
+      },
+      {
+        "publisher": "한국금융신문",
+        "url": "https://www.fntimes.com/html/view.php?ud=202612240703589026141825007d_18",
+        "date": "2026-12-24",
+        "supports": "미국 지수 및 엔비디아, 규제와 물가"
+      },
+      {
+        "publisher": "하나증권",
+        "url": "https://file.hanaw.com/download/research/FileServer/WEB/info/daily/2026/12/24/Hana_Global_Guru_Eye_261224.pdf#page=1",
+        "date": "2026-12-24",
+        "supports": "미국 지수 교차 확인"
+      },
+      {
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/amp/view/AKR20261224021100008",
+        "date": "2026-12-24",
+        "supports": "무역휴전 및 반도체 규제"
+      }
+    ],
+    "reason": "이번 검색에서 내용 확인 가능한 출처로 전체 교체; 기존 링크별 접근 실패 여부는 직접 확인하지 않음"
+  },
+  "verification": {
+    "status": "verified_against_news_reports",
+    "institutional_net_buy_krw": 1544200000000,
+    "foreign_net_sell_krw": 406700000000,
+    "trade_truce_extension_months": 6
+  }
 }
