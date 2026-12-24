@@ -30,42 +30,63 @@
       "ticker": "NASDAQ: NVDA",
       "business": "AI GPU·가속 컴퓨팅",
       "relevance": "AI 인프라 투자와 직접 연관",
-      "watch": "수출 규제·경쟁"
+      "watch": "수출 규제·경쟁",
+      "naver_finance_url": "https://stock.naver.com/worldstock/stock/NVDA.O/overview",
+      "link_verified": false
     },
     {
       "name": "AMD",
       "ticker": "NASDAQ: AMD",
       "business": "CPU·GPU",
       "relevance": "AI 가속기 시장 경쟁",
-      "watch": "제품 채택·경쟁"
+      "watch": "제품 채택·경쟁",
+      "naver_finance_url": "https://stock.naver.com/worldstock/stock/AMD.O/overview",
+      "link_verified": false
     },
     {
       "name": "TSMC",
       "ticker": "NYSE: TSM (ADR)",
       "business": "반도체 위탁 생산",
       "relevance": "첨단 칩 생산 수요",
-      "watch": "설비투자·공급망"
+      "watch": "설비투자·공급망",
+      "naver_finance_url": "https://stock.naver.com/worldstock/stock/TSM.N/overview",
+      "link_verified": false
     },
     {
       "name": "SK하이닉스",
       "ticker": "KRX: 000660",
       "business": "DRAM·HBM",
       "relevance": "AI용 메모리 수요",
-      "watch": "메모리 업황·경쟁"
+      "watch": "메모리 업황·경쟁",
+      "naver_finance_url": "https://finance.naver.com/item/main.naver?code=000660",
+      "link_verified": false
     },
     {
       "name": "삼성전자",
       "ticker": "KRX: 005930",
       "business": "메모리·파운드리",
       "relevance": "AI 메모리 및 제조 공급망",
-      "watch": "제품 경쟁력·업황"
+      "watch": "제품 경쟁력·업황",
+      "naver_finance_url": "https://finance.naver.com/item/main.naver?code=005930",
+      "link_verified": false
     },
     {
       "name": "마이크론",
       "ticker": "NASDAQ: MU",
       "business": "DRAM·NAND·HBM",
       "relevance": "AI용 메모리 수요",
-      "watch": "메모리 가격·경쟁"
+      "watch": "메모리 가격·경쟁",
+      "naver_finance_url": "https://stock.naver.com/worldstock/stock/MU.O/overview",
+      "link_verified": false
     }
+  ],
+  "style_sample_images": [
+    "images/image-01.svg",
+    "images/section-market.svg",
+    "images/section-trade.svg",
+    "images/section-ai.svg",
+    "images/section-risk.svg",
+    "images/section-watch.svg",
+    "images/section-companies.svg"
   ]
 }
