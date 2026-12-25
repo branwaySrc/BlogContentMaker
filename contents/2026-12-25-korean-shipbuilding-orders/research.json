@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Seoul",
+  "test": false,
+  "title": "HD한국조선해양 242억 달러 수주, K조선 호황 속 중국의 추격과 2027년 관전 포인트",
+  "audience": "조선 산업과 국내 주식에 관심 있는 독자",
+  "selection_reason": "12월 24일 회사 발표를 인용한 한국경제 기사와 25일 머니투데이 산업 분석이 일치하며 기존 반도체 콘텐츠와 주제가 다름",
+  "sources": [
+    {
+      "id": 1,
+      "publisher": "한국경제",
+      "date": "2026-12-24",
+      "url": "https://www.hankyung.com/article/2026122414231",
+      "verified": "검색 결과 본문 확인"
+    },
+    {
+      "id": 2,
+      "publisher": "머니투데이",
+      "date": "2026-12-25",
+      "url": "https://www.mt.co.kr/industry/2026/12/25/2026122410133431614",
+      "verified": "검색 결과 본문 확인"
+    },
+    {
+      "id": 3,
+      "publisher": "뉴스1",
+      "date": "2026-12-17",
+      "url": "https://www.news1.kr/industry/general-industry/6389874",
+      "verified": "검색 결과 본문 확인"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "HD한국조선해양 누적 수주 242억 달러, 목표 233.1억 달러, 달성률 103.8%, 209척",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "as_of": "2026-12-24 보도 기준"
+    },
+    {
+      "claim": "삼성중공업 누적 수주 131억 달러, 전체 목표 139억 달러 대비 94.2%",
+      "sources": [
+        2
+      ],
+      "as_of": "2026-12-25 보도 기준"
+    },
+    {
+      "claim": "세계 LNG 운반선 발주 76척 중 한국 44척, 중국 32척으로 보도",
+      "sources": [
+        2
+      ],
+      "as_of": "2026-12-25 보도 기준",
+      "caution": "단일 언론 집계, 원자료 미확인"
+    },
+    {
+      "claim": "11월 말 HD한국조선해양 조선·해양 수주잔량 753.87억 달러",
+      "sources": [
+        3
+      ],
+      "as_of": "2026-11-30"
+    }
+  ],
+  "related_companies": [
+    {
+      "name": "HD한국조선해양",
+      "ticker": "KRX:009540",
+      "role": "조선 중간지주사, 수주 집계 주체",
+      "url": "https://stock.naver.com/domestic/stock/009540/price",
+      "link_verified": true
+    },
+    {
+      "name": "HD현대중공업",
+      "ticker": "KRX:329180",
+      "role": "그룹 조선·해양 사업",
+      "url": "https://stock.naver.com/domestic/stock/329180/price",
+      "link_verified": true
+    },
+    {
+      "name": "삼성중공업",
+      "ticker": "KRX:010140",
+      "role": "상선 및 해양플랜트 경쟁사",
+      "url": "https://stock.naver.com/domestic/stock/010140/price",
+      "link_verified": true
+    }
+  ],
+  "outline": [
+    "수주 목표와 실제 누적 수주 비교",
+    "수주잔량이 매출과 이익으로 전환되는 구조",
+    "가스운반선과 선종 다변화",
+    "중국 경쟁 및 기술·가격·납기 위험",
+    "관련 기업과 2027년 관전 지표"
+  ],
+  "visual_plan": [
+    "목표 대비 누적 수주 비교 막대",
+    "수주→건조→인도 및 매출 인식 개념도",
+    "LNG 운반선 발주 한국·중국 비교(단일 보도 기준)"
+  ],
+  "keywords": [
+    "HD한국조선해양",
+    "조선주",
+    "LNG운반선",
+    "수주잔량",
+    "K조선"
+  ],
+  "limitations": [
+    "회사 발표 원문 및 산업 통계 원자료 직접 확인하지 못함",
+    "12월 25일 기준 누적 보도이며 연말 확정 실적 아님",
+    "수주액과 매출·이익은 구별, 그룹과 자회사 수주 중복 합산 금지",
+    "네이버 종목명과 URL 확인, 시세 데이터는 N/A로 사용하지 않음",
+    "중국 LNG 통계는 단일 출처로 후속 재검증 필요"
+  ]
+}
