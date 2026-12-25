@@ -31,7 +31,7 @@
     {
       "id": 4,
       "task": "quality_control_and_packaging",
-      "checked": false,
+      "checked": true,
       "outputs": [
         "final.md",
         "metadata.json",
