@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Seoul",
+  "test": false,
+  "title": "LG전자 폴란드 히트펌프 생산 확대, 유럽 냉난방 시장의 회복과 2027년 경쟁 구도",
+  "audience": "국내 산업 및 주식 관심 독자",
+  "selection_reason": "12월 23일 LG 공식 발표와 24일 업계 보도, EHPA 12월 결산 자료 확인. 기존 AI 투자, 조선, ESS 주제와 구별.",
+  "sources": [
+    {
+      "id": 1,
+      "publisher": "LG 공식 보도자료",
+      "date": "2026-12-23",
+      "url": "https://www.lgcorp.com/media/release/30931",
+      "verified": "본문 확인"
+    },
+    {
+      "id": 2,
+      "publisher": "조선비즈",
+      "date": "2026-12-23",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/23/GRKLJ2Z4TNACXGOPV6OLVNCTVI/",
+      "verified": "본문 확인"
+    },
+    {
+      "id": 3,
+      "publisher": "EHPA",
+      "date": "2026-12-17",
+      "url": "https://ehpa.org/news-and-resources/news/eight-things-that-mattered-for-heat-pumps-in-2026/",
+      "verified": "검색 결과 본문 확인"
+    },
+    {
+      "id": 4,
+      "publisher": "EHPA",
+      "date": "2026-09-28",
+      "url": "https://ehpa.org/news-and-resources/press-releases/post-hormuz-heat-pump-sales-climb-11/?trk=public_post_comment-text",
+      "verified": "검색 결과 본문 확인"
+    },
+    {
+      "id": 5,
+      "publisher": "아시아타임즈",
+      "date": "2026-12-24",
+      "url": "https://asiatime.co.kr/article/20261224500261",
+      "verified": "검색 결과 본문 확인"
+    },
+    {
+      "id": 6,
+      "publisher": "Daikin Europe",
+      "date": "2026-01-15",
+      "url": "https://www.daikin.eu/en_us/press-releases/daikin-altherma-4-new-classifications.html",
+      "verified": "검색 결과 본문 확인"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "LG 브로츠와프 공장 공기열원 히트펌프 양산 및 공급은 2027년 1월 예정이며 초기 대상은 Therma V R290 Monobloc S 및 Standard",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "2025년 유럽 21개국 주거용 히트펌프 판매 약 290만 대, 전년 대비 13% 증가",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "claim": "2026년 상반기 유럽 12개국 판매 116.3만 대, 전년 동기 104.8만 대 대비 약 11% 증가",
+      "sources": [
+        4
+      ],
+      "caution": "21개국 연간 통계와 12개국 반기 통계 직접 비교 금지"
+    },
+    {
+      "claim": "삼성전자는 유럽 주거단지에 냉난방 및 에너지 관리 솔루션 확대를 추진한다고 보도됨",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "claim": "다이킨은 2026년 1월 R290 가정용 히트펌프 제품군 확장을 발표",
+      "sources": [
+        6
+      ]
+    }
+  ],
+  "related_companies": [
+    {
+      "name": "LG전자",
+      "ticker": "KRX:066570",
+      "url": "https://stock.naver.com/domestic/stock/066570/price",
+      "link_verified": true,
+      "role": "현지 생산 및 HVAC",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "name": "삼성전자",
+      "ticker": "KRX:005930",
+      "url": "https://stock.naver.com/domestic/stock/005930/price",
+      "link_verified": true,
+      "role": "유럽 공조 및 에너지 관리 경쟁사",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "name": "다이킨공업",
+      "ticker": "TSE:6367",
+      "url": null,
+      "link_verified": false,
+      "role": "유럽 주거용 히트펌프 경쟁사",
+      "sources": [
+        6
+      ],
+      "note": "네이버증권 해외 종목 경로 접근 실패. Stage 4 재확인 전 링크 삽입 금지"
+    }
+  ],
+  "outline": [
+    "LG 현지 생산 발표와 일정",
+    "EHPA 시장 회복 통계 및 범위",
+    "히트펌프 원리와 전기·가스 가격 관계",
+    "현지 개발·생산·서비스 전략",
+    "경쟁 기업 및 위험",
+    "2027년 가동률·판매량·설치비 관전 포인트"
+  ],
+  "visual_plan": [
+    "12개국 상반기 판매량 104.8만→116.3만 대 막대그래프",
+    "공기열원 히트펌프 개념도",
+    "유럽 현지 개발·검증·생산·서비스 흐름도"
+  ],
+  "keywords": [
+    "히트펌프",
+    "LG전자",
+    "삼성전자",
+    "유럽 HVAC",
+    "R290",
+    "다이킨"
+  ],
+  "limitations": [
+    "LG 국내 뉴스룸 직접 열기 실패, LG 그룹 영문 공식 자료 본문으로 대체",
+    "다이킨 네이버증권 링크 미확인",
+    "2026년 연간 판매 확정치 및 LG 신규 생산능력·수익성 미확인",
+    "주가 미사용; 절감률은 설치 환경과 요금에 따라 달라 단정 금지"
+  ]
+}
