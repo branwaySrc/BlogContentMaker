@@ -32,11 +32,15 @@
     {
       "id": 4,
       "task": "quality_control_and_packaging",
-      "checked": false,
+      "checked": true,
       "outputs": [
         "final.md",
         "metadata.json",
         "index.html"
+      ],
+      "limitations": [
+        "Primary company disclosure and industry statistics not directly verified",
+        "SVG rendering not required; browser and deployment not tested"
       ]
     }
   ],
