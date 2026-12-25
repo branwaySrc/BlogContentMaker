@@ -1,0 +1,53 @@
+{
+  "status": "planned",
+  "design": {
+    "width": 1600,
+    "height": 900,
+    "font": "Pretendard, Noto Sans KR, Malgun Gothic",
+    "title": 52,
+    "subtitle": 36,
+    "body": 28,
+    "secondary": 24,
+    "note": 20,
+    "margin": 80,
+    "line": 3,
+    "radius": 16
+  },
+  "images": [
+    {
+      "id": "market-sales",
+      "status": "planned",
+      "path": "images/market-sales.svg",
+      "type": "bar",
+      "section": 2,
+      "values": [
+        104.8,
+        116.3
+      ],
+      "labels": [
+        "2025 상반기",
+        "2026 상반기"
+      ],
+      "unit": "만 대",
+      "note": "유럽 동일 12개국, 0 기준, 약 +11%",
+      "source": "https://ehpa.org/news-and-resources/press-releases/post-hormuz-heat-pump-sales-climb-11/"
+    },
+    {
+      "id": "heat-pump-principle",
+      "status": "planned",
+      "path": "images/heat-pump-principle.svg",
+      "type": "concept",
+      "section": 3,
+      "description": "외기 열 흡수 → 냉매 압축 → 난방수 열 전달 → 팽창 및 순환. 전력 입력 별도 표시. 절감률 미표기."
+    },
+    {
+      "id": "regional-framework",
+      "status": "planned",
+      "path": "images/regional-framework.svg",
+      "type": "flow",
+      "section": 4,
+      "description": "독일 연구개발 → 노르웨이 저온 시험 → 폴란드 생산 → 유럽 서비스. 개념적 연결이며 실제 물류 경로 아님.",
+      "source": "https://www.lge.co.kr/story/newsroom/236271"
+    }
+  ]
+}
