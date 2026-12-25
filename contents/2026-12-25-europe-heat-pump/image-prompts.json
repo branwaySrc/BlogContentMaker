@@ -1,5 +1,5 @@
 {
-  "status": "generated",
+  "status": "planned",
   "design": {
     "width": 1600,
     "height": 900,
@@ -30,7 +30,9 @@
       ],
       "unit": "만 대",
       "note": "유럽 동일 12개국, 0 기준, 약 +11%",
-      "source": "https://ehpa.org/news-and-resources/press-releases/post-hormuz-heat-pump-sales-climb-11/"
+      "source": "https://ehpa.org/news-and-resources/press-releases/post-hormuz-heat-pump-sales-climb-11/",
+      "alt": "유럽 주거용 히트펌프 판매량",
+      "filename": "market-sales.svg"
     },
     {
       "id": "heat-pump-principle",
@@ -38,16 +40,22 @@
       "path": "images/heat-pump-principle.svg",
       "type": "concept",
       "section": 3,
-      "description": "외기 열 흡수 → 냉매 압축 → 난방수 열 전달 → 팽창 및 순환. 전력 입력 별도 표시. 절감률 미표기."
+      "description": "외기 열 흡수 → 냉매 압축 → 난방수 열 전달 → 팽창 및 순환. 전력 입력 별도 표시. 절감률 미표기.",
+      "alt": "공기열원 히트펌프 작동 원리",
+      "filename": "heat-pump-principle.svg",
+      "source": "일반적인 증기압축 냉동사이클 개념도"
     },
     {
       "id": "regional-framework",
-      "status": "generated",
+      "status": "planned",
       "path": "images/regional-framework.svg",
       "type": "flow",
       "section": 4,
       "description": "독일 연구개발 → 노르웨이 저온 시험 → 폴란드 생산 → 유럽 서비스. 개념적 연결이며 실제 물류 경로 아님.",
-      "source": "https://www.lge.co.kr/story/newsroom/236271"
+      "source": "https://asiatime.co.kr/article/20261224500261",
+      "alt": "유럽 현지 사업 구조",
+      "filename": "regional-framework.svg",
+      "revision": "기존 SVG 하단 출처를 아시아타임즈 2026-12-24로 교체. 기존 국가 및 구조 유지."
     }
   ]
 }
