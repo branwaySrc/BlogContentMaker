@@ -1,5 +1,5 @@
 {
-  "status": "planned",
+  "status": "generated",
   "design": {
     "width": 1600,
     "height": 900,
@@ -22,7 +22,7 @@
       "source": "https://krishnamoorthi.house.gov/media/press-releases/house-unanimously-passes-bipartisan-export-controls-package-including",
       "additional_source": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
       "alt": "미국 수출통제 법안 진행 일정",
-      "status": "planned",
+      "status": "generated",
       "filename": "legislation.svg",
       "path": "images/legislation.svg"
     },
@@ -33,7 +33,7 @@
       "description": "AI 칩 판매 허가·우회 유통 방지 vs 제조 장비 공급·서비스 통제 조화",
       "source": "https://www.voanews.com/a/us-congress-sends-sweeping-chip-export-control-bill-to-trump-with-potential-exception-for-south-korean-plants-in-china/8239625.html",
       "alt": "AI 칩과 제조 장비 규제 비교",
-      "status": "planned",
+      "status": "generated",
       "filename": "controls.svg",
       "path": "images/controls.svg"
     },
@@ -44,7 +44,7 @@
       "description": "일부 신규 통제 예외 가능성과 기존 연간 허가 갱신은 별개",
       "source": "https://www.koreajoongangdaily.com/business/us-chip-bill-clouds-license-renewals-for-samsung-sk-hynix-plants-in-chinanbsp/13034496",
       "alt": "중국 공장 예외와 기존 허가의 차이",
-      "status": "planned",
+      "status": "generated",
       "filename": "licenses.svg",
       "path": "images/licenses.svg"
     }
