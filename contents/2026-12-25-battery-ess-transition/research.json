@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Seoul",
+  "test": false,
+  "title": "전기차에서 ESS로, K배터리의 사업 전략 변화와 2027년 수익성 전망",
+  "audience": "국내 배터리 산업 및 주식 관심 독자",
+  "selection_reason": "12월 23~25일 보도에서 ESS 수주 및 생산 전환이 주요 이슈로 확인됨. 기존 반도체·조선 주제와 구별.",
+  "sources": [
+    {
+      "id": 1,
+      "publisher": "머니투데이",
+      "date": "2026-12-23",
+      "url": "https://www.mt.co.kr/industry/2026/12/23/2026122313191521978",
+      "verified": "본문 확인"
+    },
+    {
+      "id": 2,
+      "publisher": "뉴스투데이",
+      "date": "2026-12-24",
+      "url": "https://news2day.co.kr/article/20261224500038",
+      "verified": "본문 확인"
+    },
+    {
+      "id": 3,
+      "publisher": "파이낸셜포스트 (Investing.com 재게시)",
+      "date": "2026-12-25",
+      "url": "https://kr.investing.com/news/stock-market-news/article-2219003",
+      "verified": "본문 확인"
+    },
+    {
+      "id": 4,
+      "publisher": "아이뉴스24",
+      "date": "2026-12-22",
+      "url": "https://www.inews24.com/view/2038242",
+      "verified": "본문 확인"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "삼성SDI의 ESS 수주 목표 120GWh 달성은 업계 보도이며 공식 연말 확정 실적 미확인",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "claim": "SK온 목표 20GWh 이상, 약 13GWh 확보로 보도; LG에너지솔루션 목표 90GWh, 3분기까지 약 50GWh는 증권가 추정",
+      "sources": [
+        1,
+        3
+      ],
+      "caution": "집계 시점이 달라 달성률 순위 비교 금지"
+    },
+    {
+      "claim": "SNE리서치 인용 보도상 상반기 글로벌 ESS 출하량 461.3GWh, 전년 동기 269.7GWh 대비 약 71% 증가",
+      "sources": [
+        1,
+        3
+      ],
+      "caution": "원자료 미확인, 두 보도는 동일 조사 인용"
+    },
+    {
+      "claim": "삼성SDI 주피터파워 16GWh 공급계약 및 북미 생산라인 ESS 전환 보도",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "claim": "보조금과 일회성 이익을 제외한 본업 수익성 확인 필요",
+      "sources": [
+        2,
+        4
+      ]
+    }
+  ],
+  "related_companies": [
+    {
+      "name": "LG에너지솔루션",
+      "ticker": "KRX:373220",
+      "url": "https://stock.naver.com/domestic/stock/373220/price",
+      "link_verified": true,
+      "role": "ESS 배터리 및 북미 생산거점"
+    },
+    {
+      "name": "삼성SDI",
+      "ticker": "KRX:006400",
+      "url": "https://stock.naver.com/domestic/stock/006400/price",
+      "link_verified": true,
+      "role": "ESS용 LFP 생산 및 공급계약"
+    },
+    {
+      "name": "SK이노베이션",
+      "ticker": "KRX:096770",
+      "url": "https://stock.naver.com/domestic/stock/096770/price",
+      "link_verified": true,
+      "role": "SK온 모회사, 배터리 사업 간접 분석 대상; SK온 자체 종목 링크 아님"
+    }
+  ],
+  "outline": [
+    "ESS 수요 확대 배경",
+    "전기차와 ESS 배터리 사업 차이",
+    "기업별 수주 목표와 추정치 구분",
+    "LFP 및 생산라인 전환",
+    "관련 기업과 수익성 위험",
+    "2027년 관전 지표"
+  ],
+  "visual_plan": [
+    "상반기 ESS 출하량 비교 (SNE리서치 인용 보도 기준)",
+    "전기차와 ESS 사업 구조 비교",
+    "생산라인 전환에서 가동률 및 수익성까지 개념도"
+  ],
+  "keywords": [
+    "ESS",
+    "K배터리",
+    "LFP",
+    "LG에너지솔루션",
+    "삼성SDI",
+    "SK온"
+  ],
+  "limitations": [
+    "회사 공시 및 SNE리서치 원자료 미확인",
+    "기업별 수주 수치는 업계 보도 및 추정치이며 확정 실적 아님",
+    "네이버증권 페이지 제목 확인, 시세 N/A로 미사용",
+    "정책 최종 적용 범위 미확인"
+  ]
+}
