@@ -1,0 +1,42 @@
+{
+  "mode": "production",
+  "active_content": "contents/2026-12-26-us-chip-export-controls",
+  "topic": "주식 및 산업 관련 주요 헤드라인",
+  "stages": [
+    {
+      "id": 1,
+      "task": "research_and_strategy",
+      "checked": true,
+      "outputs": [
+        "research.json"
+      ]
+    },
+    {
+      "id": 2,
+      "task": "content_writing_quality_control_and_packaging",
+      "checked": false,
+      "outputs": [
+        "content.md",
+        "image-prompts.json",
+        "final.md",
+        "metadata.json",
+        "index.html"
+      ]
+    },
+    {
+      "id": 3,
+      "task": "svg_image_production_and_linking",
+      "checked": false,
+      "outputs": [
+        "images/*.svg"
+      ]
+    }
+  ],
+  "cycle": {
+    "enabled": true,
+    "trigger": "next_run_after_all_stages_complete",
+    "timezone": "Asia/Seoul",
+    "preserve_completed_content": true,
+    "allow_multiple_per_day": true
+  }
+}
