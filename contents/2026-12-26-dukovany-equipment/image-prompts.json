@@ -1,5 +1,5 @@
 {
-  "status": "planned",
+  "status": "generated",
   "design": {
     "width": 1600,
     "height": 900,
@@ -23,7 +23,7 @@
         "https://www.khnpcesko.cz/blog/khnp-zahajuje-serii-tendru-na-technologicke-vybaveni-novych-dukovan-prvni-odstar",
         "https://biz.chosun.com/industry/company/2026/12/23/CLCT344FAZGLBGQ4ICU4Y5WKGE/?outputType=amp"
       ],
-      "status": "planned",
+      "status": "generated",
       "filename": "timeline.svg",
       "path": "images/timeline.svg"
     },
@@ -36,7 +36,7 @@
         "https://biz.chosun.com/industry/company/2026/12/23/CLCT344FAZGLBGQ4ICU4Y5WKGE/?outputType=amp",
         "https://oenergetice.cz/en/nuclear-power/first-major-tenders-for-dukovany-in-czechia-to-launch-in-early-2027-khnp-seeks-technology-suppliers"
       ],
-      "status": "planned",
+      "status": "generated",
       "filename": "supply-chain.svg",
       "path": "images/supply-chain.svg"
     },
@@ -48,7 +48,7 @@
       "source": [
         "https://mpo.gov.cz/en/guidepost/for-the-media/press-releases/minister-havlicek-and-his-counterparts-in-seoul-discussed-compliance-with-the-construction-schedule-for-the-new-nuclear-power-plant-in-the-dukovany---295638/"
       ],
-      "status": "planned",
+      "status": "generated",
       "filename": "localization.svg",
       "path": "images/localization.svg"
     }
