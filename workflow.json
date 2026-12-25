@@ -23,10 +23,11 @@
     {
       "id": 3,
       "task": "svg_image_production",
-      "checked": false,
+      "checked": true,
       "outputs": [
         "images/*.svg"
-      ]
+      ],
+      "render_validation": "not_required"
     },
     {
       "id": 4,
