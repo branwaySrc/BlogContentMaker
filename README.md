@@ -73,3 +73,10 @@ BlogContentMaker/
 Vercel에서 이 저장소의 main 브랜치를 연결하고 Root Directory는 저장소 루트, Framework Preset은 Other로 설정한다. vercel.json은 `node scripts/build.mjs`와 출력 디렉터리 `dist`를 지정한다. 빌드 시 tests/ 및 contents/의 개별 디렉터리에서 metadata.json, 완료된 workflow.json, index.html을 읽어 날짜별 아카이브를 자동 생성한다. SVG는 images/에 둔다. 새 글은 고유한 날짜-슬러그 디렉터리에 저장하고 기존 글을 덮어쓰지 않는다. 테스트 글도 테스트 표시와 함께 공개 배포 대상이므로 민감한 자료는 넣지 않는다. 실제 네이버 발행과는 별개다.
 
 Stage 2에서 content.md, final.md, metadata.json, index.html, image-prompts.json을 저장한다. Stage 3은 SVG 제작 및 기존 원고·HTML의 이미지 연결만 수행한다. 모든 단계는 GitHub에 즉시 반영하며, 완료된 기존 4단계 아카이브는 그대로 보존한다.
+
+## GitHub 커밋 및 Vercel 배포 규칙
+- 단계별 산출물과 루트 및 콘텐츠 workflow.json을 하나의 Git tree/commit으로 저장하고 main을 비강제 expected_sha 조건으로 갱신한다. 개별 파일 커밋 금지. 신규 순환 초기화도 Stage 1 커밋에 통합한다.
+- 저장 전 최신 main HEAD를 확인하고 저장 후 HEAD 및 산출물을 확인한다. 충돌 시 중단한다.
+- Stage 1/2는 명시적 배포를 요청하지 않는다. Stage 3 완료 후 지정된 운영 프로젝트에 정확한 main 커밋 SHA의 production 배포가 있는지 확인하고, 없으면 요청한다. 동일 SHA의 기존 배포를 먼저 조회하여 중복 요청을 피한다.
+- 운영 프로젝트는 사용자가 확정한 단일 프로젝트만 사용한다. 미확정이면 배포 대상 확인을 요청한다. 배포 상태 READY 및 커밋 SHA와 production 대상 일치를 확인한다. ERROR/CANCELED/권한/한도 문제는 보고하고 다음 run content에서 배포부터 재시도한다. 진행 중이면 중복 배포하지 않는다. 제작 완료와 배포 완료를 구분한다.
+- 실제 사이트 표시 확인은 사용자가 수행한다. 브라우저 렌더링 및 공개 URL 확인은 수행하지 않는다. 네이버 발행은 별도다.
