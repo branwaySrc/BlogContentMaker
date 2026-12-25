@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-25",
+  "title": "HD한국조선해양 242억 달러 수주, K조선 호황 속 중국의 추격과 2027년 관전 포인트",
+  "test": false,
+  "source_verification": "2026-12-25 기사 5개 본문 및 네이버증권 3개 페이지 제목 확인. 회사 발표 원문 및 산업 통계 원자료 미확인. 국가별 LNG 점유율 제외.",
+  "render_validation": "not required; not performed",
+  "browser_validation": false,
+  "images": [
+    "images/order-target.svg",
+    "images/order-to-revenue.svg",
+    "images/competition.svg"
+  ]
+}
