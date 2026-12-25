@@ -14,7 +14,7 @@
     {
       "id": 2,
       "task": "content_writing",
-      "checked": false,
+      "checked": true,
       "outputs": [
         "content.md",
         "image-prompts.json"
