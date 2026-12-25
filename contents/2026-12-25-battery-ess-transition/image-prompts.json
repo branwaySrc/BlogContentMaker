@@ -1,0 +1,45 @@
+{
+  "status": "planned",
+  "style": {
+    "width": 1600,
+    "height": 900,
+    "font": "Pretendard, Noto Sans KR, Malgun Gothic",
+    "title": 52,
+    "heading": 36,
+    "body": 28,
+    "secondary": 24,
+    "note": 20,
+    "margin": 80,
+    "stroke": 3,
+    "radius": 16
+  },
+  "images": [
+    {
+      "path": "images/ess-shipments.svg",
+      "type": "bar",
+      "data": [
+        {
+          "period": "2025년 상반기",
+          "value": 269.7
+        },
+        {
+          "period": "2026년 상반기",
+          "value": 461.3
+        }
+      ],
+      "unit": "GWh",
+      "source": "머니투데이 2026-12-23, SNE리서치 인용",
+      "content": "0 기준 막대, 약 71% 증가, 리튬이온 ESS 출하량이며 설치량 아님"
+    },
+    {
+      "path": "images/ev-ess-comparison.svg",
+      "type": "comparison",
+      "content": "전기차와 고정형 ESS의 고객, 사용 환경, 성능 및 비용 요소 비교"
+    },
+    {
+      "path": "images/line-conversion.svg",
+      "type": "flow",
+      "content": "유휴 설비→설비 개조 및 인증→수율 안정화→가동률 개선 가능성; 투자비 및 주문 부족 위험 별도 표시"
+    }
+  ]
+}
