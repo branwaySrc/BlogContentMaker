@@ -23,7 +23,7 @@
     {
       "id": 3,
       "task": "svg_image_production",
-      "checked": false,
+      "checked": true,
       "outputs": [
         "images/*.svg"
       ]
