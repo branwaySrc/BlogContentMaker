@@ -1,6 +1,6 @@
 {
   "mode": "production",
-  "active_content": "contents/2026-12-24-sk-hynix-ai-fund",
+  "active_content": "contents/2026-12-25-korean-shipbuilding-orders",
   "topic": "주식 및 산업 관련 주요 헤드라인",
   "stages": [
     {
@@ -14,7 +14,7 @@
     {
       "id": 2,
       "task": "content_writing",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "content.md",
         "image-prompts.json"
@@ -23,23 +23,19 @@
     {
       "id": 3,
       "task": "svg_image_production",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "images/*.svg"
-      ],
-      "render_validation": "waived_by_user_for_this_content"
+      ]
     },
     {
       "id": 4,
       "task": "quality_control_and_packaging",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "final.md",
         "metadata.json",
         "index.html"
-      ],
-      "limitations": [
-        "No browser rendering; stock links not independently reverified"
       ]
     }
   ],
