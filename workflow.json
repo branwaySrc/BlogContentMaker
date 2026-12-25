@@ -1,12 +1,12 @@
 {
   "mode": "production",
-  "active_content": "contents/2026-12-25-europe-heat-pump",
+  "active_content": null,
   "topic": "주식 및 산업 관련 주요 헤드라인",
   "stages": [
     {
       "id": 1,
       "task": "research_and_strategy",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "research.json"
       ]
@@ -14,7 +14,7 @@
     {
       "id": 2,
       "task": "content_writing_quality_control_and_packaging",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "content.md",
         "image-prompts.json",
@@ -26,7 +26,7 @@
     {
       "id": 3,
       "task": "svg_image_production_and_linking",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "images/*.svg"
       ]
