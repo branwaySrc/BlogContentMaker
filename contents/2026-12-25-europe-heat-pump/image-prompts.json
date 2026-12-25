@@ -1,5 +1,5 @@
 {
-  "status": "planned",
+  "status": "generated",
   "design": {
     "width": 1600,
     "height": 900,
@@ -16,7 +16,7 @@
   "images": [
     {
       "id": "market-sales",
-      "status": "planned",
+      "status": "generated",
       "path": "images/market-sales.svg",
       "type": "bar",
       "section": 2,
@@ -34,7 +34,7 @@
     },
     {
       "id": "heat-pump-principle",
-      "status": "planned",
+      "status": "generated",
       "path": "images/heat-pump-principle.svg",
       "type": "concept",
       "section": 3,
@@ -42,7 +42,7 @@
     },
     {
       "id": "regional-framework",
-      "status": "planned",
+      "status": "generated",
       "path": "images/regional-framework.svg",
       "type": "flow",
       "section": 4,
