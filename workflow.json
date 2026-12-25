@@ -1,6 +1,6 @@
 {
   "mode": "production",
-  "active_content": "contents/2026-12-25-korean-shipbuilding-orders",
+  "active_content": "contents/2026-12-25-battery-ess-transition",
   "topic": "주식 및 산업 관련 주요 헤드라인",
   "stages": [
     {
@@ -14,7 +14,7 @@
     {
       "id": 2,
       "task": "content_writing",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "content.md",
         "image-prompts.json"
@@ -23,24 +23,19 @@
     {
       "id": 3,
       "task": "svg_image_production",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "images/*.svg"
-      ],
-      "render_validation": "not_required"
+      ]
     },
     {
       "id": 4,
       "task": "quality_control_and_packaging",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "final.md",
         "metadata.json",
         "index.html"
-      ],
-      "limitations": [
-        "Primary company disclosure and industry statistics not directly verified",
-        "SVG rendering not required; browser and deployment not tested"
       ]
     }
   ],
