@@ -1,0 +1,56 @@
+{
+  "status": "planned",
+  "design": {
+    "width": 1600,
+    "height": 900,
+    "font": "Pretendard, Noto Sans KR, Malgun Gothic",
+    "title": 52,
+    "subtitle": 36,
+    "body": 28,
+    "secondary": 24,
+    "note": 20,
+    "margin": 80,
+    "line": 3,
+    "radius": 16
+  },
+  "images": [
+    {
+      "id": "timeline",
+      "section": 1,
+      "alt": "두코바니 기자재 입찰 일정",
+      "description": "2026.12.23 사전공고 → 2027.01 본입찰 → 2027 하반기 첫 계약 목표 → 2030.03 순차 입찰 종료 목표",
+      "source": [
+        "https://www.khnpcesko.cz/blog/khnp-zahajuje-serii-tendru-na-technologicke-vybaveni-novych-dukovan-prvni-odstar",
+        "https://biz.chosun.com/industry/company/2026/12/23/CLCT344FAZGLBGQ4ICU4Y5WKGE/?outputType=amp"
+      ],
+      "status": "planned",
+      "filename": "timeline.svg",
+      "path": "images/timeline.svg"
+    },
+    {
+      "id": "supply-chain",
+      "section": 2,
+      "alt": "원전 보조기기 공급망 구조",
+      "description": "약 200개 품목, 8개 분야 중 기계·전기·계측·배관 예시. 나머지 분야 명칭 추정 금지.",
+      "source": [
+        "https://biz.chosun.com/industry/company/2026/12/23/CLCT344FAZGLBGQ4ICU4Y5WKGE/?outputType=amp",
+        "https://oenergetice.cz/en/nuclear-power/first-major-tenders-for-dukovany-in-czechia-to-launch-in-early-2027-khnp-seeks-technology-suppliers"
+      ],
+      "status": "planned",
+      "filename": "supply-chain.svg",
+      "path": "images/supply-chain.svg"
+    },
+    {
+      "id": "localization",
+      "section": 3,
+      "alt": "체코 현지 산업 참여 목표",
+      "description": "약 60% 현지 산업 참여 목표, 나머지를 한국 매출로 단정 금지. 13건 협력 합의 중 5건 추정 200억 CZK, 확정 수주 아님.",
+      "source": [
+        "https://mpo.gov.cz/en/guidepost/for-the-media/press-releases/minister-havlicek-and-his-counterparts-in-seoul-discussed-compliance-with-the-construction-schedule-for-the-new-nuclear-power-plant-in-the-dukovany---295638/"
+      ],
+      "status": "planned",
+      "filename": "localization.svg",
+      "path": "images/localization.svg"
+    }
+  ]
+}
