@@ -1,5 +1,5 @@
 {
-  "status": "generated_pending_render_validation",
+  "status": "generated",
   "style": {
     "width": 1600,
     "height": 900,
@@ -45,5 +45,5 @@
       "네이버 3개 종목 페이지 제목 확인, 시세 미사용"
     ]
   },
-  "render_validation": "not performed"
+  "render_validation": "not required by updated user instruction; not performed"
 }
