@@ -13,29 +13,22 @@
     },
     {
       "id": 2,
-      "task": "content_writing",
-      "checked": true,
+      "task": "content_writing_quality_control_and_packaging",
+      "checked": false,
       "outputs": [
         "content.md",
-        "image-prompts.json"
+        "image-prompts.json",
+        "final.md",
+        "metadata.json",
+        "index.html"
       ]
     },
     {
       "id": 3,
-      "task": "svg_image_production",
-      "checked": true,
-      "outputs": [
-        "images/*.svg"
-      ]
-    },
-    {
-      "id": 4,
-      "task": "quality_control_and_packaging",
+      "task": "svg_image_production_and_linking",
       "checked": false,
       "outputs": [
-        "final.md",
-        "metadata.json",
-        "index.html"
+        "images/*.svg"
       ]
     }
   ],
