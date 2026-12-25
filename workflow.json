@@ -1,12 +1,12 @@
 {
   "mode": "production",
-  "active_content": null,
+  "active_content": "contents/2026-12-25-europe-heat-pump",
   "topic": "주식 및 산업 관련 주요 헤드라인",
   "stages": [
     {
       "id": 1,
       "task": "research_and_strategy",
-      "checked": false,
+      "checked": true,
       "outputs": [
         "research.json"
       ]
