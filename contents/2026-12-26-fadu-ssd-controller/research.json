@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-26",
+  "title": "파두 472억원 SSD 컨트롤러 수주, AI 데이터센터 저장장치 시장과 사업 리스크",
+  "topic": "주식 및 산업 관련 주요 헤드라인",
+  "angle": "수주와 매출 구분, SSD 컨트롤러 역할, 고객 비공개와 납기 위험",
+  "facts": [
+    {
+      "fact_id": "F01",
+      "claim": "12월 24일 공시: 472.3921664억원, 2025 매출 대비 51.11%, 계약기간 2026-12-23~2027-09-30"
+    },
+    {
+      "fact_id": "F02",
+      "claim": "해외 낸드 제조사 대상 기업용 SSD 컨트롤러, 외주생산, 고객 비공개, 납품 후 30일 결제 및 납기 변경 가능"
+    },
+    {
+      "fact_id": "F03",
+      "claim": "파두는 AI 데이터센터용 SSD 컨트롤러 개발 기업"
+    },
+    {
+      "fact_id": "F04",
+      "claim": "연간 누적 수주 집계가 출처마다 다름; 정확한 누계는 확정하지 않음"
+    },
+    {
+      "fact_id": "F05",
+      "claim": "코스닥 440110"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502075",
+      "publisher": "스페셜타임스",
+      "published": "2026-12-24",
+      "result_id": "turn974122search5",
+      "evidence": "공시 전재 표: 47239216640원, 92419333233원, 51.11%, 해외 낸드 제조사, 2026-12-23~2027-09-30, 외주생산, 납품 후 30일 결제",
+      "access": "RETURNED_BODY",
+      "method": "search",
+      "checked_at": "2026-12-26T01:25:52.820Z"
+    },
+    {
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411270",
+      "publisher": "파이낸스투데이",
+      "published": "2026-12-24",
+      "result_id": "turn974122search1",
+      "evidence": "동일 공시 계약 조건, 코스닥 440110, 고객 비공개, 납기 변경 가능",
+      "access": "RETURNED_BODY",
+      "method": "search",
+      "checked_at": "2026-12-26T01:25:52.820Z"
+    },
+    {
+      "url": "https://www.fadu.io/product/ssd-controllers/",
+      "publisher": "FADU",
+      "published": null,
+      "result_id": "turn428273view1",
+      "evidence": "23~24행: AI 인프라 및 데이터센터용 SSD 컨트롤러, 성능·지연·전력 효율 지향",
+      "access": "FULL_TEXT",
+      "method": "open",
+      "checked_at": "2026-12-26T01:25:52.820Z"
+    },
+    {
+      "url": "https://m.thebell.co.kr/m/newsview.asp?newskey=202612230846259840109072&svccode=03",
+      "publisher": "더벨",
+      "published": "2026-12-24",
+      "result_id": "turn908343search2",
+      "evidence": "1~11월 공시 수주 17건 4970억8813만원; 11월 25일 연간 매출 4200억원 및 영업이익 850억원 전망 보도",
+      "access": "RETURNED_BODY",
+      "method": "search",
+      "checked_at": "2026-12-26T01:25:52.820Z"
+    },
+    {
+      "url": "https://www.hankyung.com/article/202612240792i",
+      "publisher": "한국경제",
+      "published": "2026-12-24",
+      "result_id": "turn974122search4",
+      "evidence": "이번 계약 포함 공시 누적 수주 5000억원 초과 보도; 고객 이름 미공개",
+      "access": "RETURNED_BODY",
+      "method": "search",
+      "checked_at": "2026-12-26T01:25:52.820Z"
+    },
+    {
+      "url": "https://samara.kr/disclosure/20261224900125",
+      "publisher": "사말아",
+      "published": "2026-12-24",
+      "result_id": "turn974122search0",
+      "evidence": "공시 원문 표 동일; 자체 집계 누적 4967억원으로 다른 보도와 불일치",
+      "access": "RETURNED_BODY",
+      "method": "search",
+      "checked_at": "2026-12-26T01:25:52.820Z"
+    }
+  ],
+  "visual_references": [
+    {
+      "id": "V01",
+      "source_url": "https://www.fadu.io/",
+      "image_url": "https://www.fadu.io/images/home/memory.svg",
+      "status": "INACCESSIBLE",
+      "checked_at": "2026-12-26T01:25:52.820Z",
+      "method": "click",
+      "result_id": "turn428273view2",
+      "observed_features": null,
+      "intended_use": "excluded",
+      "rights_notes": "원본 미사용"
+    },
+    {
+      "id": "V02",
+      "source_url": "https://www.fadu.io/product/ssd-controllers/",
+      "image_url": null,
+      "status": "CAPTION_ONLY",
+      "checked_at": "2026-12-26T01:25:52.820Z",
+      "method": "open product page",
+      "result_id": "turn428273view1",
+      "observed_features": null,
+      "intended_use": "제품 설명만 참고, 형태 미사용",
+      "rights_notes": "원본 미사용"
+    }
+  ],
+  "companies": [
+    {
+      "name": "파두",
+      "ticker": "440110",
+      "market": "KOSDAQ",
+      "fact_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F05"
+      ],
+      "naver_url": "https://finance.naver.com/item/main.naver?code=440110",
+      "link_status": "INACCESSIBLE"
+    }
+  ],
+  "outline": [
+    "계약 핵심 조건",
+    "SSD 컨트롤러와 AI 저장장치",
+    "수주와 매출 및 누계 집계 차이",
+    "납기·고객 집중·외주생산 리스크",
+    "향후 관전 포인트"
+  ],
+  "visual_strategy": [
+    "계약액과 전년 매출 비교",
+    "SSD 컨트롤러 일반 구조 개념도",
+    "발주·납품·결제 타임라인"
+  ],
+  "constraints": [
+    "고객사 추정 금지",
+    "누계 합산 금지",
+    "주가 및 미검증 기업 관계 제외",
+    "white theme",
+    "실제 제품 배치 아님"
+  ]
+}
