@@ -1,0 +1,56 @@
+{
+  "mode": "production",
+  "active_content": "contents/kr/2026-12-26-kospi-2027-domestic-forecast",
+  "topic": "주식 및 산업 관련 주요 헤드라인",
+  "stages": [
+    {
+      "id": 1,
+      "task": "research_and_strategy",
+      "checked": true,
+      "outputs": [
+        "candidates.json",
+        "research.json",
+        "evidence.json",
+        "news-graph.json",
+        "insight.json"
+      ],
+      "command": "commands/01-research/01-discovery.md"
+    },
+    {
+      "id": 2,
+      "task": "write_package_and_lock_evidence",
+      "checked": false,
+      "outputs": [
+        "content.md",
+        "image-prompts.json",
+        "final.md",
+        "metadata.json",
+        "index.html",
+        "evidence.json"
+      ],
+      "command": "commands/02-write/run.md"
+    },
+    {
+      "id": 3,
+      "task": "svg_refine_review_and_deploy",
+      "checked": false,
+      "outputs": [
+        "images/*.svg",
+        "image-review.json"
+      ],
+      "command": "commands/03-svg/run.md"
+    }
+  ],
+  "cycle": {
+    "enabled": true,
+    "trigger": "previous_release_ready",
+    "timezone": "Asia/Seoul",
+    "preserve_completed_content": true,
+    "allow_multiple_per_day": true
+  },
+  "schema_version": 3,
+  "release": {
+    "command": "commands/03-svg/deploy.md"
+  },
+  "market": "kr"
+}

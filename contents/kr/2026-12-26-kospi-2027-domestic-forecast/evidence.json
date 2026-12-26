@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "KB증권은 2026년 10월 30일 전략 보고서에서 2027년 코스피 연중 예상 상단 9000, 하단 5100을 제시했다. 실제 지수나 보장된 범위가 아니다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "primary",
+          "origin": "mk-20261224-broker-survey",
+          "url": "https://www.mk.co.kr/news/stock/12243148",
+          "publisher": "매일경제",
+          "published": "2026-12-26T11:06:00+09:00",
+          "checked_at": "2026-12-26T15:35:16+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "8개 국내 증권사의 연중 예상 상단 7500~9000. 반도체 이익과 가치평가 회복, AI 투자 수익성 변수 설명.",
+          "result_id": "turn795775view2"
+        },
+        {
+          "role": "official",
+          "origin": "kb-20261030-strategy-original",
+          "url": "https://rdata.kbsec.com/pdf_data/20261030172030640K.pdf#page=6",
+          "publisher": "KB증권",
+          "published": "2026-10-30",
+          "checked_at": "2026-12-26T15:35:16+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "보고서 6~7쪽 텍스트: 연간 상단 9000, 하단 5100; 2027년 순이익 추정 1057조원, 20% 감익과 PER 불변 가정 시 7500. 밸류에이션 회복은 조건부.",
+          "result_id": "turn515082view0"
+        },
+        {
+          "role": "secondary",
+          "origin": "infomax-20261223-broker-survey",
+          "url": "https://www.yna.co.kr/view/AKR20261222137600008?section=issue/index",
+          "publisher": "연합뉴스",
+          "published": "2026-12-23T06:00:00+09:00",
+          "checked_at": "2026-12-26T15:35:16+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "8개사 하단 4300~5100, 상단 7500~9000. 각사 밴드 표 및 한투 주주환원 가정 포함.",
+          "result_id": "turn465537view0"
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "claim": "매일경제 12월 26일 기사와 연합뉴스 12월 23일 집계에서 국내 증권사 8곳의 예상 상단이 7500~9000으로 보도됐다. 연합뉴스 표의 하단 범위는 4300~5100이다. 8개사에 한정된 보도 집계다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "primary",
+          "origin": "mk-20261224-broker-survey",
+          "url": "https://www.mk.co.kr/news/stock/12243148",
+          "publisher": "매일경제",
+          "published": "2026-12-26T11:06:00+09:00",
+          "checked_at": "2026-12-26T15:35:16+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "8개 국내 증권사의 연중 예상 상단 7500~9000. 반도체 이익과 가치평가 회복, AI 투자 수익성 변수 설명.",
+          "result_id": "turn795775view2"
+        },
+        {
+          "role": "secondary",
+          "origin": "infomax-20261223-broker-survey",
+          "url": "https://www.yna.co.kr/view/AKR20261222137600008?section=issue/index",
+          "publisher": "연합뉴스",
+          "published": "2026-12-23T06:00:00+09:00",
+          "checked_at": "2026-12-26T15:35:16+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "8개사 하단 4300~5100, 상단 7500~9000. 각사 밴드 표 및 한투 주주환원 가정 포함.",
+          "result_id": "turn465537view0"
+        },
+        {
+          "role": "secondary",
+          "origin": "infomax-20261223-broker-survey",
+          "url": "https://www.hankyung.com/article/2026122381326",
+          "publisher": "한국경제",
+          "published": "2026-12-23",
+          "checked_at": "2026-12-26T15:35:16+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "동일 8개사 범위 재보도. 외국계 맥쿼리의 별도 5000~10000 전망과 투자자 우려 언급. 8개 국내사 표본과 구분.",
+          "result_id": "turn354128view0"
+        }
+      ]
+    },
+    {
+      "id": "F3",
+      "claim": "KB증권 보고서의 2027년 코스피 순이익 추정액은 1057조원이며, 20% 감익과 가치평가 불변을 가정한 시나리오에서 7500을 도출했다. 보고서는 이익과 가치평가의 동시 변화를 분석했다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "primary",
+          "origin": "mk-20261224-broker-survey",
+          "url": "https://www.mk.co.kr/news/stock/12243148",
+          "publisher": "매일경제",
+          "published": "2026-12-26T11:06:00+09:00",
+          "checked_at": "2026-12-26T15:35:16+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "8개 국내 증권사의 연중 예상 상단 7500~9000. 반도체 이익과 가치평가 회복, AI 투자 수익성 변수 설명.",
+          "result_id": "turn795775view2"
+        },
+        {
+          "role": "official",
+          "origin": "kb-20261030-strategy-original",
+          "url": "https://rdata.kbsec.com/pdf_data/20261030172030640K.pdf#page=6",
+          "publisher": "KB증권",
+          "published": "2026-10-30",
+          "checked_at": "2026-12-26T15:35:16+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "보고서 6~7쪽 텍스트: 연간 상단 9000, 하단 5100; 2027년 순이익 추정 1057조원, 20% 감익과 PER 불변 가정 시 7500. 밸류에이션 회복은 조건부.",
+          "result_id": "turn515082view0"
+        }
+      ]
+    },
+    {
+      "id": "F4",
+      "claim": "연합뉴스는 한국투자증권의 8300 전망이 국내기업 배당성향 20% 이상이라는 주주환원 가정을 반영한다고 보도했다. 원문 리포트가 아닌 보도에 명시된 조건이다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "secondary",
+          "origin": "infomax-20261223-broker-survey",
+          "url": "https://www.yna.co.kr/view/AKR20261222137600008?section=issue/index",
+          "publisher": "연합뉴스",
+          "published": "2026-12-23T06:00:00+09:00",
+          "checked_at": "2026-12-26T15:35:16+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "8개사 하단 4300~5100, 상단 7500~9000. 각사 밴드 표 및 한투 주주환원 가정 포함.",
+          "result_id": "turn465537view0"
+        },
+        {
+          "role": "secondary",
+          "origin": "infomax-20261223-broker-survey",
+          "url": "https://www.hankyung.com/article/2026122381326",
+          "publisher": "한국경제",
+          "published": "2026-12-23",
+          "checked_at": "2026-12-26T15:35:16+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "동일 8개사 범위 재보도. 외국계 맥쿼리의 별도 5000~10000 전망과 투자자 우려 언급. 8개 국내사 표본과 구분.",
+          "result_id": "turn354128view0"
+        }
+      ]
+    },
+    {
+      "id": "F5",
+      "claim": "연합뉴스의 12월 25일 회고 기사에 따르면 지난해 말 11개 증권사의 2026년 최고 상단 전망은 5500이었지만 2026년 6월 실제 장중 지수는 9300대에 이르렀다. 과거 전망 오차 사례로만 인용한다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "related",
+          "origin": "yna-20261225-forecast-retrospective",
+          "url": "https://www.yna.co.kr/view/AKR20261224134200008?section=market-plus/all",
+          "publisher": "연합뉴스",
+          "published": "2026-12-25T07:00:00+09:00",
+          "checked_at": "2026-12-26T15:35:16+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "2025년 말 조사한 11개사 2026년 예상 최고 상단 5500과 2026년 6월 장중 9300대 보도. 예측 오차 사례로 한정.",
+          "result_id": "turn354128view1"
+        }
+      ]
+    },
+    {
+      "id": "F6",
+      "claim": "한국경제는 국내 8개사와 별도로 외국계 맥쿼리의 2027년 코스피 5000~10000 전망을 보도했다. 국내 8개사 집계가 전체 시장의 모든 전망을 대표하지 않는 사례다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "secondary",
+          "origin": "infomax-20261223-broker-survey",
+          "url": "https://www.hankyung.com/article/2026122381326",
+          "publisher": "한국경제",
+          "published": "2026-12-23",
+          "checked_at": "2026-12-26T15:35:16+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "동일 8개사 범위 재보도. 외국계 맥쿼리의 별도 5000~10000 전망과 투자자 우려 언급. 8개 국내사 표본과 구분.",
+          "result_id": "turn354128view0"
+        }
+      ]
+    }
+  ],
+  "visuals": [],
+  "recovery": [],
+  "gate": {
+    "stage": 1,
+    "status": "PASS",
+    "checked_at": "2026-12-26T15:35:16+09:00",
+    "blockers": []
+  }
+}

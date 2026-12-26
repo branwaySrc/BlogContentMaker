@@ -1,0 +1,26 @@
+{
+  "root": "kospi-2027-domestic-forecast",
+  "nodes": [
+    {
+      "id": "N1",
+      "parent": "kospi-2027-domestic-forecast",
+      "relation": "RISKS",
+      "fact_id": "F5",
+      "url": "https://www.yna.co.kr/view/AKR20261224134200008?section=market-plus/all",
+      "summary": "이전 연도의 실제 지수가 예상 밴드를 벗어난 사례는 2027년 전망 역시 보장된 범위가 아님을 보여준다."
+    },
+    {
+      "id": "N2",
+      "parent": "kospi-2027-domestic-forecast",
+      "relation": "CONTRADICTS",
+      "fact_id": "F6",
+      "url": "https://www.hankyung.com/article/2026122381326",
+      "summary": "외국계의 별도 전망은 국내 8개사 표본보다 넓은 견해가 존재한다는 점을 보여준다. 서로 다른 표본이므로 국내 집계 자체를 반박하지 않는다."
+    }
+  ],
+  "counter_search": {
+    "query": "2027 코스피 전망 실패 위험 2026 증권사 5500 9300 연합뉴스 12월 25일",
+    "result": "12월 25일 연합뉴스 회고 기사에서 작년 말 최고 예상 상단을 올해 장중 고점이 크게 넘어선 사례를 확인했다. 예측 범위의 한계이지 내년도 특정 방향의 근거는 아니다.",
+    "node": "N1"
+  }
+}
