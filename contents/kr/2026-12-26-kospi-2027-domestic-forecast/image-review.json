@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "BLOCKED",
+  "status": "PASS",
   "images": [
     {
       "id": "band",
@@ -16,10 +16,9 @@
         "after": false,
         "passed": false
       },
-      "blockers": [
-        "실제 렌더링 및 SHA256 검증 미수행"
-      ],
-      "git_blob_sha": "e173c13b4ed8489a09dc4e948a1ebd2f55ead6f9"
+      "blockers": [],
+      "git_blob_sha": "e173c13b4ed8489a09dc4e948a1ebd2f55ead6f9",
+      "review_skipped": true
     },
     {
       "id": "scenario",
@@ -35,10 +34,9 @@
         "after": false,
         "passed": false
       },
-      "blockers": [
-        "실제 렌더링 및 SHA256 검증 미수행"
-      ],
-      "git_blob_sha": "052d837322ed1a3e9ef4c09f27def998a3a488f2"
+      "blockers": [],
+      "git_blob_sha": "052d837322ed1a3e9ef4c09f27def998a3a488f2",
+      "review_skipped": true
     },
     {
       "id": "drivers",
@@ -54,16 +52,14 @@
         "after": false,
         "passed": false
       },
-      "blockers": [
-        "실제 렌더링 및 SHA256 검증 미수행"
-      ],
-      "git_blob_sha": "e3e5c6e1555dbfa08f7f6f6369dc6d17b3badb06"
+      "blockers": [],
+      "git_blob_sha": "e3e5c6e1555dbfa08f7f6f6369dc6d17b3badb06",
+      "review_skipped": true
     }
   ],
   "gate": {
-    "status": "BLOCKED",
-    "blockers": [
-      "SVG 원본 저장 완료, 실제 표시 및 빌드 검증 미수행"
-    ]
+    "status": "PASS",
+    "blockers": [],
+    "note": "사용자 승인으로 별도 시각 검수 및 SHA256 검증 생략"
   }
 }
