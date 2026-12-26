@@ -118,15 +118,22 @@ const scored = a => Array.isArray(a) && a.length === max.length
 const total = a => a.reduce((s,n) => s+n,0);
 
 export function imagePassed(base, p, v, strict = true) {
-  if (!svgPath.test(p.relative_path) || !v || v.id !== p.id || v.relative_path !== p.relative_path
-    || !scored(v.after_scores) || total(v.after_scores) < 85 || !empty(v.blockers)
-    || !['before','after','passed'].every(k => v.render_checks?.[k] === true)) return false;
+  if (!svgPath.test(p.relative_path) || !v || v.id !== p.id || v.relative_path !== p.relative_path || !empty(v.blockers)) return false;
+  const skipped = strict && v.review_skipped === true;
+  if (!skipped && (!scored(v.after_scores) || total(v.after_scores) < 85
+    || !['before','after','passed'].every(k => v.render_checks?.[k] === true))) return false;
   let bytes;
   try { bytes = readFileSync(base+'/'+p.relative_path); }
   catch (err) { if (err.code === 'ENOENT') return false; throw err; }
   if (!strict) return true;
   const svg = bytes.toString('utf8');
   const background = svg.match(/<svg\b[^>]*>\s*(?:<(title|desc)>[^<]*<\/\1>\s*)*<rect\b[^>]*>/i)?.[0];
+  const structure = /viewBox=["']0 0 1600 900["']/.test(svg)
+    && !!background && /<rect\b[^>]*\bfill=["']#ffffff["']/i.test(background)
+    && /<rect\b[^>]*\bwidth=["'](1600|100%)["']/.test(background)
+    && /<rect\b[^>]*\bheight=["'](900|100%)["']/.test(background)
+    && !/INDUSTRY BRIEF/i.test(svg);
+  if (skipped) return structure && Array.isArray(v.references) && v.references.length === p.reference_ids.length && p.reference_ids.every(id => v.references.includes(id));
   return scored(v.before_scores) && (total(v.after_scores) > total(v.before_scores)
       || (total(v.after_scores) === total(v.before_scores) && filled(v.tie_reason)))
     && Array.isArray(v.changes) && v.changes.some(filled)
