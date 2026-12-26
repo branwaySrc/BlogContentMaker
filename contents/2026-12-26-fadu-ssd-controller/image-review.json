@@ -1,12 +1,69 @@
 {
   "schema_version": 1,
   "status": "blocked",
-  "images": [],
-  "reference_research": [],
+  "images": [
+    {
+      "id": "contract",
+      "relative_path": "images/contract.svg",
+      "references": [],
+      "before_scores": null,
+      "after_scores": null,
+      "changes": [
+        "상단 분류 배너 제거",
+        "정보 구조 및 배치 재설계"
+      ],
+      "render_checks": {
+        "before": false,
+        "after": false,
+        "passed": false
+      },
+      "blockers": [
+        "실제 전후 표시 검수 필요"
+      ]
+    },
+    {
+      "id": "architecture",
+      "relative_path": "images/architecture.svg",
+      "references": [],
+      "before_scores": null,
+      "after_scores": null,
+      "changes": [
+        "상단 분류 배너 제거",
+        "정보 구조 및 배치 재설계"
+      ],
+      "render_checks": {
+        "before": false,
+        "after": false,
+        "passed": false
+      },
+      "blockers": [
+        "실제 전후 표시 검수 필요"
+      ]
+    },
+    {
+      "id": "timeline",
+      "relative_path": "images/timeline.svg",
+      "references": [],
+      "before_scores": null,
+      "after_scores": null,
+      "changes": [
+        "상단 분류 배너 제거",
+        "정보 구조 및 배치 재설계"
+      ],
+      "render_checks": {
+        "before": false,
+        "after": false,
+        "passed": false
+      },
+      "blockers": [
+        "실제 전후 표시 검수 필요"
+      ]
+    }
+  ],
   "gate": {
     "status": "BLOCKED",
     "blockers": [
-      "SVG 고도화 및 실제 전후 표시 검수 미완료"
+      "실제 SVG 전후 표시 검수 미완료"
     ]
   }
 }
