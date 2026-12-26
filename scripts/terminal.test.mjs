@@ -164,10 +164,12 @@ test('late invalid data cannot publish a partial package or empty a previous dra
   submit('release');
   assert.ok(existsSync(join(cwd,'dist',b,'index.html')));
 });
-test('VM delegates one task at a time and does not accept an old answer twice',t=>{
+test('VM run content delegates one task at a time and does not accept an old answer twice',t=>{
   const {cwd,put,call}=fixture(t);
-  const vm=(...args)=>JSON.parse(execFileSync('python3',['scripts/vm.py','run','terminal',...args],{cwd,encoding:'utf8'}));
+  const vm=(...args)=>JSON.parse(execFileSync('python3',['scripts/vm.py','run','content',...args],{cwd,encoding:'utf8'}));
   const job=vm();
+  assert.deepEqual(job,call(['next']));
+  assert.equal(spawnSync('python3',['scripts/vm.py','run','other'],{cwd}).status,2);
   assert.equal(job.step,'discovery');
   put('worker.py','import sys,json\nassert json.load(sys.stdin)["step"]=="discovery"\nprint('+JSON.stringify(JSON.stringify([lead]))+')');
   assert.equal(vm('--worker','python3','worker.py').status,'SAVED');

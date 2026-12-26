@@ -47,7 +47,7 @@ def run(market=None, worker=None, timeout=180):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run", choices=["run"])
-    parser.add_argument("terminal", choices=["terminal"])
+    parser.add_argument("content", choices=["content"])
     parser.add_argument("--market")
     parser.add_argument("--timeout", type=int, default=180)
     inputs = parser.add_mutually_exclusive_group()

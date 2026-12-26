@@ -2,10 +2,10 @@
 
 ## 채팅에 무엇을 입력하나요?
 
-저장소를 읽고 명령을 실행할 수 있는 채팅 환경에서 아래 한 줄을 입력합니다. 새 채팅에서 저장소를 모르면 최초 한 번만 “branwaySrc/BlogContentMaker의 main에서 AGENTS.md를 읽고 run terminal을 실행해 줘”라고 지정합니다.
+저장소를 읽고 명령을 실행할 수 있는 채팅 환경에서 아래 한 줄을 입력합니다. 새 채팅에서 저장소를 모르면 최초 한 번만 “branwaySrc/BlogContentMaker의 main에서 AGENTS.md를 읽고 run content를 실행해 줘”라고 지정합니다.
 
 ```text
-run terminal
+run content
 ```
 
 한 응답이 끝나고 저장이 확인된 뒤 다음 요청을 보냅니다. 이전 대화를 다시 붙일 필요가 없습니다. 같은 채팅이 계속 길어지면 새 채팅에서도 같은 저장소를 지정해 이어갈 수 있습니다. 조사에는 웹 조회, 원격 재개에는 GitHub 저장 권한, 실제 배포 확인에는 Vercel 접근이 필요합니다. 실행 도구가 없는 채팅에 명령어만 보내면 진행 상태를 알 수 없습니다. 이 경우 아래 VM 방식으로 현재 지시를 전달합니다.
@@ -24,7 +24,7 @@ mode host
 
 [문체 설정](markets/kr/writing.json)의 version을 올려 관리합니다. 독자·어조·도입·마무리는 direction, 요약 개수·본문 분량은 structure, 표시할 소제목은 labels에 둡니다. 위 문단 설정은 paragraphs_per_section을 [2, 2]로, section_summary를 false로 저장합니다. 어조는 AI에 지시하고, 개수와 필수 항목은 코드로 검사합니다. 문체가 잘 맞는 글에서 2~3문장과 피하고 싶은 표현을 함께 알려 주면 적용하기 쉽습니다.
 
-터미널에서 insight를 마칠 때 해당 글의 writing-profile.json에 사본을 고정합니다. 이후 설정 변경은 다음 사본부터 반영합니다. 현재 진행 중인 글을 바꾸고 싶다면 글 경로와 변경 범위를 지정하세요. 기존 파일 잠금을 임의로 풀지 않습니다. 설정 확인은 `node scripts/terminal.mjs style`입니다.
+`run content`로 insight를 마칠 때 해당 글의 writing-profile.json에 사본을 고정합니다. 이후 설정 변경은 다음 사본부터 반영합니다. 현재 진행 중인 글을 바꾸고 싶다면 글 경로와 변경 범위를 지정하세요. 기존 파일 잠금을 임의로 풀지 않습니다. 설정 확인은 `node scripts/terminal.mjs style`입니다.
 
 ## 한 번에 얼마나 진행하나요?
 
@@ -44,13 +44,13 @@ Git 이력이 있는 저장소 복제본, Node.js 24와 Python 3을 사용합니
 
 ```sh
 node scripts/terminal.mjs next --market kr
-python3 scripts/vm.py run terminal
+python3 scripts/vm.py run content
 ```
 
 첫 줄은 조회 전용입니다. 둘째 줄은 AUTO라면 한 건 처리하고, INPUT이면 작업 JSON을 출력하고 멈춥니다. 실제 답변은 다음 두 방식 중 하나로 전달합니다.
 
-1. 직접 연결 시 INPUT의 id를 보관합니다. 현재 JSON만 AI에 주고 설명·코드 블록 없이 답하도록 합니다. 응답 원문을 UTF-8로 표준입력에 보내 `python3 scripts/vm.py run terminal --answer ID`로 적용합니다. svg 단계만 SVG 원문이며 다른 단계는 JSON입니다. 오류가 나면 같은 ID로 원인을 바로잡거나 block으로 기록합니다.
-2. 자체 채팅 연동 프로그램을 만들었다면 `python3 scripts/vm.py run terminal --worker python3 /path/to/adapter.py`로 실행합니다. adapter.py는 사용자가 선택한 채팅 서비스와 연결할 외부 파일입니다. 표준입력에서 작업 JSON 하나를 읽고 표준출력으로 답변만 보냅니다. 기본 제한 시간은 180초이며 --timeout은 --worker 앞에 둡니다. 조회 불가, 입력 실패나 시간 초과는 성공으로 처리하지 않습니다.
+1. 직접 연결 시 INPUT의 id를 보관합니다. 현재 JSON만 AI에 주고 설명·코드 블록 없이 답하도록 합니다. 응답 원문을 UTF-8로 표준입력에 보내 `python3 scripts/vm.py run content --answer ID`로 적용합니다. svg 단계만 SVG 원문이며 다른 단계는 JSON입니다. 오류가 나면 같은 ID로 원인을 바로잡거나 block으로 기록합니다.
+2. 자체 채팅 연동 프로그램을 만들었다면 `python3 scripts/vm.py run content --worker python3 /path/to/adapter.py`로 실행합니다. adapter.py는 사용자가 선택한 채팅 서비스와 연결할 외부 파일입니다. 표준입력에서 작업 JSON 하나를 읽고 표준출력으로 답변만 보냅니다. 기본 제한 시간은 180초이며 --timeout은 --worker 앞에 둡니다. 조회 불가, 입력 실패나 시간 초과는 성공으로 처리하지 않습니다.
 
 Python은 채팅에 로그인하거나 키보드를 조작하지 않습니다. 저장 상태와 worker 응답은 데이터로만 처리합니다. 응답을 셸 명령으로 실행하지 마세요. 작업 저장소는 공개되어 있으므로 로그인 정보, 원문 전문, 임시 답변 파일은 저장소 밖에 둡니다.
 
