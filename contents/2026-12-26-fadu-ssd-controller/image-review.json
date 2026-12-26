@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
-  "status": "pending",
+  "status": "blocked",
   "images": [],
+  "reference_research": [
+    {
+      "id": "turn239401image7",
+      "url": "https://www.solidigm.com/products/data-center/d7/p4510.html",
+      "observed": "separated metal cover, PCB, bottom housing"
+    },
+    {
+      "id": "turn239401image2",
+      "url": "https://www.qorvo.com/design-hub/blog/exploring-qorvos-power-loss-protection-and-power-management-one-chip-solution-for-ssds",
+      "observed": "component labels and leader lines"
+    },
+    {
+      "id": "turn239401image3",
+      "url": "https://www.nexty-ele.com/technical-column/storage_01/",
+      "observed": "exploded enclosure and board"
+    },
+    {
+      "id": "turn239401image1",
+      "url": "https://www.imf.org/en/blogs/articles/2024/06/26/sovereign-debt-restructuring-process-is-improving-amid-cooperation-and-reform",
+      "observed": "horizontal bars and milestone dots"
+    }
+  ],
   "gate": {
     "status": "BLOCKED",
     "blockers": [
-      "Stage 4 not executed"
+      "Draft SVGs rendered locally but full before/after comparison and final inspection not completed; no quality score assigned."
     ]
   }
 }
