@@ -1,11 +1,11 @@
 {
   "market": "kr",
-  "active_content": null,
+  "active_content": "contents/kr/2026-12-27-second-public-institution-relocation",
   "stages": [
     {
       "id": 1,
       "command": "commands/research.md",
-      "checked": false
+      "checked": true
     },
     {
       "id": 2,
