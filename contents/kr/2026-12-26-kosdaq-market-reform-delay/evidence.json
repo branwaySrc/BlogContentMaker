@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "금융위원회는 2026년 3월 코스닥 세그먼트와 승강제, 대표지수·연계 ETF 추진 구상을 발표했다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "official",
+          "origin": "fsc-20260318-capital-market-plan",
+          "url": "https://fsc.go.kr/no010101/86493?curPage=40&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+          "publisher": "금융위원회",
+          "published": "2026-03-18",
+          "checked_at": "2026-12-26T12:56:39+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "프리미엄·스탠다드 등 구분, 승강제, 엄격한 진입·유지 기준 및 대표지수·연계 ETF 추진 방안을 공개.",
+          "result_id": "turn730145view0"
+        },
+        {
+          "role": "primary",
+          "origin": "mk-dec26-kosdaq-policy-report",
+          "url": "https://www.mk.co.kr/news/stock/12243088",
+          "publisher": "매일경제",
+          "published": "2026-12-26T06:35:00+09:00",
+          "checked_at": "2026-12-26T12:56:39+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "시장 승강제 시행 지연과 성장기업 자금조달 우려를 취재 보도.",
+          "result_id": "turn433287view4"
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "claim": "당초 2027년 1월 시행을 목표로 했으나 일정이 늦어졌다고 10월 한국경제와 12월 매일경제가 각각 보도했다. 확정 시행일은 확인되지 않았다.",
+      "critical": true,
+      "status": "CROSS_VERIFIED",
+      "sources": [
+        {
+          "role": "secondary",
+          "origin": "hankyung-oct2-regulator-industry-report",
+          "url": "https://www.hankyung.com/article/2026100209581",
+          "publisher": "한국경제",
+          "published": "2026-10-02T17:31:00+09:00",
+          "checked_at": "2026-12-26T12:56:39+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "당초 2027년 1월 시행 방침이 늦춰졌고 편입 기준 미확정이라고 보도.",
+          "result_id": "turn966637view1"
+        },
+        {
+          "role": "primary",
+          "origin": "mk-dec26-kosdaq-policy-report",
+          "url": "https://www.mk.co.kr/news/stock/12243088",
+          "publisher": "매일경제",
+          "published": "2026-12-26T06:35:00+09:00",
+          "checked_at": "2026-12-26T12:56:39+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "시장 승강제 시행 지연과 성장기업 자금조달 우려를 취재 보도.",
+          "result_id": "turn433287view4"
+        }
+      ]
+    },
+    {
+      "id": "F3",
+      "claim": "연합뉴스는 12월 22일 발표된 경제정책방향에 2027년 상반기 세부안 마련과 대표지수·ETF 개발 검토가 담겼다고 보도했다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "secondary",
+          "origin": "government-2027-policy-dec22",
+          "url": "https://www.yna.co.kr/view/AKR20261221157300002",
+          "publisher": "연합뉴스",
+          "published": "2026-12-22T10:32:00+09:00",
+          "checked_at": "2026-12-26T12:56:39+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "정부 정책방향에 상반기 세부안 마련과 대표지수·ETF 검토가 포함됐다고 보도.",
+          "result_id": "turn966637view0"
+        }
+      ]
+    },
+    {
+      "id": "F4",
+      "claim": "금융위원회가 공개한 11월 13일 간담회에서 한국금융연구원 연구위원은 장기 기관자금 유입 기대와 하위 기업군 낙인효과 위험을 함께 제시했다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "official",
+          "origin": "kif-20261113-forum-presentation",
+          "url": "https://www.fsc.go.kr/po010105/88139?curPage=&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+          "publisher": "금융위원회",
+          "published": "2026-11-13",
+          "checked_at": "2026-12-26T12:56:39+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "한국금융연구원 발제에서 기관 장기자금 유입 기대와 하위 기업군 낙인효과 우려가 함께 제시됨.",
+          "result_id": "turn730145view1"
+        }
+      ]
+    },
+    {
+      "id": "F5",
+      "claim": "6월 15일 벤처 3단체가 세그먼트 시행 재검토와 기술가치 중심 진입 트랙을 요구했다는 보도가 나왔다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "related",
+          "origin": "venture-associations-20260615-joint-briefing",
+          "url": "https://www.yna.co.kr/view/AKR20260615076551030",
+          "publisher": "연합뉴스",
+          "published": "2026-06-15T15:53:00+09:00",
+          "checked_at": "2026-12-26T12:56:39+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "벤처 3단체가 시장 서열화 우려와 기술가치 중심 진입 기준을 제안.",
+          "result_id": "turn615591view0"
+        }
+      ]
+    }
+  ],
+  "visuals": [],
+  "recovery": [],
+  "gate": {
+    "stage": 1,
+    "status": "PASS",
+    "checked_at": "2026-12-26T12:56:39+09:00",
+    "blockers": []
+  }
+}

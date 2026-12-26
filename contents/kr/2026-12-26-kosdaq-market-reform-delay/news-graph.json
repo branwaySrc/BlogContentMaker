@@ -1,0 +1,26 @@
+{
+  "root": "kosdaq-market-reform-delay",
+  "nodes": [
+    {
+      "id": "N1",
+      "parent": "kosdaq-market-reform-delay",
+      "relation": "RISKS",
+      "fact_id": "F5",
+      "url": "https://www.yna.co.kr/view/AKR20260615076551030",
+      "summary": "벤처업계는 하위 기업군 낙인이 성장자금 조달을 어렵게 할 수 있다고 우려했다."
+    },
+    {
+      "id": "N2",
+      "parent": "kosdaq-market-reform-delay",
+      "relation": "IMPACTS",
+      "fact_id": "F4",
+      "url": "https://www.fsc.go.kr/po010105/88139?curPage=&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+      "summary": "기관자금 유입 가능성과 하위군 낙인 위험이 동시에 존재한다."
+    }
+  ],
+  "counter_search": {
+    "query": "코스닥 승강제 벤처기업협회 반대 자금조달 2026 6월 성장 기업",
+    "result": "벤처 3단체의 시행 재검토 요구와 기술가치 중심 진입 기준 제안을 확인했다. 실제 자금 감소가 이미 발생했다는 인과 증거는 아니다.",
+    "node": "N1"
+  }
+}
