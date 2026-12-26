@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "images": [
+    {
+      "id": "policy-timeline",
+      "relative_path": "images/policy-timeline.svg",
+      "references": [],
+      "before_scores": [
+        23,
+        21,
+        17,
+        13,
+        8,
+        5
+      ],
+      "after_scores": [
+        24,
+        22,
+        19,
+        14,
+        8,
+        5
+      ],
+      "changes": [
+        "미래 일정 점선 시작점을 12월 사건과 맞춤",
+        "부제에 세부안 관전과 미확정 시행일을 명시"
+      ],
+      "render_checks": {
+        "before": true,
+        "after": true,
+        "passed": true
+      },
+      "blockers": [],
+      "sha256": "e5272342505cf4a2c992365992b0e494e573fb4bea0ffdc377a1bb27eb609c1d"
+    },
+    {
+      "id": "capital-transmission",
+      "relative_path": "images/capital-transmission.svg",
+      "references": [],
+      "before_scores": [
+        23,
+        21,
+        17,
+        13,
+        8,
+        5
+      ],
+      "after_scores": [
+        24,
+        22,
+        19,
+        14,
+        8,
+        5
+      ],
+      "changes": [
+        "기존 자금과 신규 유입 구분",
+        "점선 화살표의 효과가 조건부임을 명시"
+      ],
+      "render_checks": {
+        "before": true,
+        "after": true,
+        "passed": true
+      },
+      "blockers": [],
+      "sha256": "5445e316fffe6cc114cd20f24d97e7511a296f35f85c8b8383760580c3501a2d"
+    },
+    {
+      "id": "opportunity-risk",
+      "relative_path": "images/opportunity-risk.svg",
+      "references": [],
+      "before_scores": [
+        23,
+        21,
+        17,
+        13,
+        8,
+        5
+      ],
+      "after_scores": [
+        24,
+        22,
+        18,
+        14,
+        8,
+        5
+      ],
+      "changes": [
+        "성장기업의 승급 유인이라는 표현으로 구체화",
+        "저울 지지부 도형 보완"
+      ],
+      "render_checks": {
+        "before": true,
+        "after": true,
+        "passed": true
+      },
+      "blockers": [],
+      "sha256": "b03e8e131b48c9d8a9f7e28beec9cddcdcf65eb4a363f86d90ba9c1ae580cf2f"
+    }
+  ],
+  "gate": {
+    "status": "PASS",
+    "blockers": []
+  }
+}

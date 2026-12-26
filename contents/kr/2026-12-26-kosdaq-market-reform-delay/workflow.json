@@ -33,7 +33,7 @@
     {
       "id": 3,
       "task": "svg_refine_review_and_deploy",
-      "checked": false,
+      "checked": true,
       "outputs": [
         "images/*.svg",
         "image-review.json"
