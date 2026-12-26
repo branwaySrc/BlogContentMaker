@@ -7,6 +7,7 @@ B/evidence.json에 schema_version 1, facts, visuals, recovery, gate를 쓴다.
 - 각 출처에 role(primary/secondary/official), origin(최초 자료 ID), url, publisher, published, checked_at(시간대 포함), method, access(FULL_TEXT/RETURNED_BODY), evidence(짧은 근거), result_id(없으면 null).
 - visuals[]는 id, source_url, status, observed_features, rights_notes. 실제 관찰만 VISUAL_VERIFIED다.
 - 타사 본문을 못 열면 secondary_unavailable에 사유를 쓰고 공식 자료로 확인한다. 비핵심 미확인은 제외한다.
+- recovery는 대체 조회 내역 배열이며 없으면 []다. secondary_unavailable은 recovery 안이 아닌 최상위 문자열이다.
 - gate는 stage 1, status PASS, checked_at, blockers []다. 실패는 [복구](blocked.md)를 따른다.
 
 `node scripts/flow.mjs advance verification` 후 다음 command를 즉시 실행한다.

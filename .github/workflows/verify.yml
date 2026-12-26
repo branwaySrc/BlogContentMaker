@@ -1,0 +1,25 @@
+name: Verify BlogContentMaker
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check writing profile and current task
+        run: |
+          node scripts/terminal.mjs style > /dev/null
+          node scripts/terminal.mjs next | python3 -c 'import json,sys; j=json.load(sys.stdin); print(j.get("step"),j["status"],j.get("reason","")); sys.exit(j["status"] in ("ERROR","BUSY","STALE"))'
+      - name: Run offline regression tests and build
+        run: |
+          node --test scripts/*.test.mjs
+          node scripts/build.mjs

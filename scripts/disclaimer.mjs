@@ -30,13 +30,22 @@ export function formatNotice(settings,publishedAt,timeZone,markdown,html) {
 }
 
 // Drafts and research stay untouched. Both final files are locked after formatting.
-export function packageNotice(dir,base) {
+export function packageNotice(dir,base,profile) {
   const file = dir+'/writing.json';
   if (!existsSync(file)) return {};
-  const settings = json(file).disclaimer;
+  const settings = (profile ?? json(file)).disclaimer;
   if (!settings) return {};
   const md = base+'/final.md', html = base+'/index.html';
+  // Earlier GitHub-only packages used a plain notice without boundary comments.
+  const oldMd = read(md), oldHtml = read(html);
+  const legacy = settings.body && !oldMd.includes(open) && !oldHtml.includes(open)
+    && oldMd.includes(settings.body) && oldHtml.includes(escape(settings.body));
+  const cleanHtml = legacy ? oldHtml.replace(/(<h1\b[^>]*>[\s\S]*?<\/h1>)\s*<aside\b[^>]*>([\s\S]*?)<\/aside>/i,
+    (all,title,body)=>body.includes(escape(settings.body))?title:all) : oldHtml;
+  const cleanMd = legacy ? oldMd.replace(/^(# [^\n]+\n\n)(?:\*\*)?\d{4}\.\d{2}\.\d{2} [^\n]+\n\n([^\n]+)\n\n/,
+    (all,title,body)=>body===settings.body?title:all) : oldMd;
+  check(!legacy || (!cleanHtml.includes(escape(settings.body)) && !cleanMd.includes(settings.body)), 'Ambiguous legacy disclaimer');
   const result = formatNotice(settings,json(base+'/candidates.json').selected?.published_at,
-    json(dir+'/market.json').timezone,read(md),read(html));
+    json(dir+'/market.json').timezone,cleanMd,cleanHtml);
   return {[md]:result.markdown,[html]:result.html};
 }

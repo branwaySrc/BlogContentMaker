@@ -1,0 +1,230 @@
+{
+  "discovery": {
+    "goal": "매일경제 증권·경제 목록을 실제 조회. 최근 24시간 내 영향이 큰 기사만 최대 5건. 광고·전재·시간 불명 제외. 개별 URL과 최초 발행 시각 사용. 없으면 빈 배열.",
+    "answer": [
+      {
+        "title": "제목",
+        "url": "https://www.mk.co.kr/news/...",
+        "published_at": "ISO 8601 +09:00"
+      }
+    ]
+  },
+  "scoring": {
+    "goal": "후보 순서대로 본문 전수 검색 없이 기존 사건 ID 재사용. ratings는 아래 keys 순으로 0~5 정수. 독자 질문과 원문 이상의 설명 가치를 reason에 반영. 후속 기사만 follow_up_of와 update 추가. event_id는 영문 소문자·숫자와 하이픈만 허용한다.",
+    "answer": [
+      {
+        "event_id": "actor-action-object",
+        "ratings": [
+          5,
+          4,
+          4,
+          4,
+          3,
+          4
+        ],
+        "reason": "선정 근거",
+        "question": "독자가 검색할 질문"
+      }
+    ]
+  },
+  "verification": {
+    "goal": "선정 원문(primary), 보조 보도(secondary)와 공식 원문(official)을 실제 열어 날짜·값·단위 대조. 동일 원천은 같은 origin. 핵심마다 공식 원문 또는 독립 원천 2곳. 보조 매체 본문이 없으면 사유와 공식 원문 필수. 확인할 수 없는 핵심은 block. 출처당 한 번 기록. 기사 이미지를 실제로 본 경우에만 visuals 배열에 id(V1), source(S 번호), observed_features, rights_notes를 추가한다.",
+    "answer": {
+      "sources": {
+        "S1": {
+          "role": "primary",
+          "publisher": "매체명",
+          "origin": "원천 ID",
+          "url": "원문 URL",
+          "published": "발행일",
+          "method": "실제 조회 방법",
+          "access": "RETURNED_BODY",
+          "evidence": "확인한 내용"
+        },
+        "S2": {
+          "role": "official",
+          "publisher": "기관명",
+          "origin": "원천 ID",
+          "url": "원문 URL",
+          "published": "발행일",
+          "method": "실제 조회 방법",
+          "access": "RETURNED_BODY",
+          "evidence": "확인한 내용"
+        }
+      },
+      "facts": [
+        {
+          "id": "F1",
+          "claim": "사실과 기준일",
+          "critical": true,
+          "refs": [
+            "S1",
+            "S2"
+          ]
+        }
+      ],
+      "secondary_unavailable": "필요할 때만"
+    }
+  },
+  "related": {
+    "goal": "연관 최대 3건, 깊이 2. 반론을 한 번 실제 검색하고 한계 기록. 새 사실·출처만 추가. 기존 S와 F 번호는 참조만 하고 새 항목에는 새 번호를 쓴다. 부모 먼저, relation은 CONFIRMS/CAUSES/IMPACTS/CONTRADICTS/PRECEDES/FOLLOWS/RISKS. 없으면 nodes 빈 배열과 empty_reason 필수.",
+    "answer": {
+      "sources": {
+        "S3": {
+          "role": "related",
+          "publisher": "매체명",
+          "origin": "원천 ID",
+          "url": "원문 URL",
+          "published": "발행일",
+          "method": "실제 조회 방법",
+          "access": "RETURNED_BODY",
+          "evidence": "확인한 내용"
+        }
+      },
+      "facts": [
+        {
+          "id": "F3",
+          "claim": "추가 사실",
+          "critical": false,
+          "refs": [
+            "S3"
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "id": "N1",
+          "parent": "루트 사건 ID",
+          "relation": "RISKS",
+          "fact_id": "F3",
+          "source": "S3",
+          "summary": "연결 설명"
+        }
+      ],
+      "counter_search": {
+        "query": "검색어",
+        "result": "결과와 한계",
+        "node": null
+      }
+    }
+  },
+  "insight": {
+    "goal": "검색 없이 사실과 해석 분리. 모든 핵심 ID와 사용 노드 포함. outline은 소제목별 질문 배열. 직접 연관된 국내 기업만 companies에 이름으로 제안. 없으면 빈 배열.",
+    "answer": {
+      "thesis": "전달 경로와 핵심 의미",
+      "risk": "불확실성",
+      "watch": "확인 조건",
+      "fact_ids": [
+        "F1"
+      ],
+      "node_ids": [],
+      "outline": [
+        "무엇이 바뀌었나?",
+        "누구에게 영향을 주나?"
+      ],
+      "companies": []
+    }
+  },
+  "opening": {
+    "goal": "이번 글의 제목·도입·핵심 요약만 작성. 도입은 1~3문단. 출처 목록, 안내문, 해시태그, 내부 ID는 문장에 넣지 않는다. 요약 개수는 summary_items를 따른다.",
+    "answer": {
+      "title": "제목",
+      "intro": [
+        "도입"
+      ],
+      "summary": [
+        "핵심 요약"
+      ],
+      "fact_ids": [
+        "F1"
+      ]
+    }
+  },
+  "section": {
+    "goal": "지정한 소제목 하나만 작성. 번호 없이 heading과 문단, 근거 ID. section_summary가 true일 때만 summary 2~4개 추가. 조건·예외와 기준을 밝히고 새로운 수치를 만들지 않는다.",
+    "answer": {
+      "heading": "소제목",
+      "paragraphs": [
+        "해설"
+      ],
+      "fact_ids": [
+        "F1"
+      ]
+    }
+  },
+  "company": {
+    "goal": "지정 기업 하나의 공식 자료와 네이버증권 종목 페이지를 직접 확인. 지속 가능한 기회와 위험을 설명. 관계나 원문 불명확 시 { \"skip\": \"사유\" }. 매매 권유 금지.",
+    "answer": {
+      "code": "6자리",
+      "market": "KOSPI 또는 KOSDAQ",
+      "claim": "검증한 사업 사실",
+      "paragraph": "설명",
+      "official": {
+        "publisher": "기업명",
+        "url": "공식 자료",
+        "published": "발행일",
+        "origin": "자료 ID",
+        "method": "확인 방법",
+        "access": "RETURNED_BODY",
+        "evidence": "짧은 근거"
+      },
+      "stock": {
+        "url": "https://stock.naver.com/domestic/stock/종목코드/price",
+        "method": "직접 확인 방법",
+        "access": "RETURNED_BODY",
+        "evidence": "확인한 기업명과 코드"
+      }
+    }
+  },
+  "ending": {
+    "goal": "관전 포인트와 한 줄 결론, # 없이 해시태그만 작성. 기준일·투자 안내·출처는 코드가 넣는다. 아직 인용하지 않은 핵심 근거는 직접 설명해 fact_ids에 포함한다.",
+    "answer": {
+      "watch": [
+        "관전 포인트"
+      ],
+      "conclusion": "한 줄 정리",
+      "tags": [
+        "키워드"
+      ],
+      "fact_ids": [
+        "F1"
+      ]
+    }
+  },
+  "images": {
+    "goal": "기존 이미지 기획 규칙으로 이 글에 필요한 SVG 계획만 작성. section은 1부터 시작. 검증된 시각 참조만 허용. 독자 도표는 reference_ids 빈 배열과 fallback 사용. 계획이 없으면 empty_reason 필수.",
+    "answer": {
+      "images": [
+        {
+          "id": "chart-id",
+          "section": 1,
+          "alt": "대체 텍스트",
+          "visual_type": "도표 유형",
+          "composition": "구성",
+          "motif": "모티프",
+          "fact_ids": [
+            "F1"
+          ],
+          "factual_constraints": [
+            "사실 제약"
+          ],
+          "reference_ids": [],
+          "fallback": "독자 도표"
+        }
+      ]
+    }
+  },
+  "svg": {
+    "goal": "이번 그림 한 장만 기존 디자인과 SVG 제작 지침에 맞춰 제작한다. 임의 수치나 새 기사 검색 금지. 마크다운 없이 SVG 원문으로 응답. 검수 기록은 코드가 처리한다.",
+    "answer": "<svg>...</svg>"
+  },
+  "package": {
+    "goal": "원고 조립·안내문 삽입·출처 대조·잠금. AI 작성 없음."
+  },
+  "release": {
+    "goal": "모든 그림과 근거를 검사하고 빌드. 커밋 후 배포는 다음 호출에서 확인."
+  },
+  "production": {
+    "goal": "commands/03-svg/deploy.md 1~3으로 실제 production 확인. 시작부터 READY인 경우에만 terminal의 ready 실행 후 종료."
+  }
+}

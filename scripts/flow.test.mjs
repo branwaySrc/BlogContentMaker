@@ -325,3 +325,77 @@ test('stage 2 locks formatted files, keeps the draft clean and publishes one cop
   assert.equal(html,read(path+'/index.html'));
   assert.equal(html.split('투자를 권유하지 않습니다.').length,2);
 });
+
+test('KR company examples have a separate bounded budget only for optional stage 2 facts',t=>{
+  const {cwd,prepare,get,put,write,run,inspect}=fixture(t);
+  prepare();
+  const e=get(path+'/evidence.json');
+  const source=e.facts[0].sources[1];
+  const extra=code=>({id:'company-'+code,company_code:code,critical:false,status:'VERIFIED',
+    claim:'Product of '+code,sources:[
+      {...source,role:'official',url:'https://example.org/product/'+code},
+      {...source,role:'related',url:'https://stock.naver.com/domestic/stock/'+code+'/price'}]});
+  const update=()=>{
+    write('evidence.json',e);
+    const w=get(state);
+    const bytes=readFileSync(join(cwd,path,'evidence.json'));
+    w.editorial_blobs['evidence.json']=createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
+    write('workflow.json',w);
+    put(state,w);
+  };
+  e.facts.push(...['000001','000002','000003'].map(extra));
+  update();
+  assert.equal(JSON.parse(run('next')).stage,3);
+  e.facts.push(extra('000004'));update();
+  assert.throws(()=>run('next'),/Company example limit/);
+  e.facts.pop();
+  e.facts[1].critical=true;update();
+  assert.throws(()=>run('next'),/Invalid company example/);
+  e.facts[1].critical=false;e.facts[1].company_code='000009';update();
+  assert.throws(()=>run('next'),/Invalid company example/);
+  e.facts[1].company_code='000001';
+  for(const f of e.facts) delete f.company_code;
+  update();
+  assert.throws(()=>run('next'),/Source limits/);
+  e.facts.splice(1,3,...['000001','000002','000003'].map(extra));update();
+  inspect();
+  run('finish','3');
+  assert.equal(get('dist/archive.json').entries.length,1);
+});
+
+test('stage 3 preflight rejects malformed insight and preserves locked text',t=>{
+  const {prepare,write,get,next}=fixture(t);
+  prepare();
+  const i=get(path+'/insight.json');
+  write('insight.json',{...i,risk:['wrong type']});
+  assert.throws(next,/Unlinked insight/);
+  write('insight.json',i);
+  assert.equal(next().resume,'create');
+});
+
+test('a changed headline and an unverified URL fail before images, even when copies agree',t=>{
+  const {cwd,write,prepare}=fixture(t);
+  prepare([]);
+  const run=()=>spawnSync(process.execPath,['--input-type=module','-e',
+    "import {editorial} from './scripts/checks.mjs'; editorial('"+path+"')"],{cwd,encoding:'utf8'});
+  const names=['content.md','final.md','index.html'];
+  const files=names.map(f=>readFileSync(join(cwd,path,f),'utf8'));
+  write('index.html',files[2].replace('Example','Example 90000'));
+  assert.match(run().stderr,/Article titles differ/);
+  names.forEach((f,i)=>write(f,files[i].replace(lead.url,'https://example.org/fake')));
+  assert.match(run().stderr,/Unverified article source/);
+});
+
+test('packaging an unmarked notice keeps final-only edits without duplicating the notice',t=>{
+  const {cwd,write,prepare}=fixture(t);
+  prepare([]);
+  const {body}=JSON.parse(readFileSync('markets/kr/writing.json','utf8')).disclaimer;
+  write('final.md','# Example\n\n**2026.12.26 기준 · 안내**\n\n'+body+'\n\nFinal edit');
+  write('index.html','<h1>Example</h1><aside><strong>안내</strong><p>'+body+'</p></aside><p>Final edit</p>');
+  const result=JSON.parse(execFileSync(process.execPath,['--input-type=module','-e',
+    "import {packageNotice} from './scripts/disclaimer.mjs';console.log(JSON.stringify(packageNotice('markets/kr','"+path+"')))"],{cwd,encoding:'utf8'}));
+  for(const text of Object.values(result)) {
+    assert.equal(text.split(body).length,2);
+    assert.ok(text.includes('Final edit'));
+  }
+});

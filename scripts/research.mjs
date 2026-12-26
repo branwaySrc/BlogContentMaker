@@ -80,6 +80,7 @@ export function rank(rows,c,events,now = Date.now()) {
       score += weight*ratings[k]/5;
     }
     const row = {...r,event_id:a.event_id,ratings,score:Math.round(score),reason:a.reason};
+    if (filled(a.question)) row.question=a.question.trim();
     if (a.follow_up_of) Object.assign(row,{follow_up_of:a.follow_up_of,update:a.update});
     ranked.push(row);
   }
@@ -87,14 +88,30 @@ export function rank(rows,c,events,now = Date.now()) {
   return ranked.filter((r,i)=>ranked.findIndex(x=>x.event_id === r.event_id)===i);
 }
 
-export function verify(base,c,stage=1) {
-  const e = evidence(base,stage);
+export function verify(base,c,stage=1,proposed) {
+  const e = evidence(base,stage,proposed);
   const lead = json(base+'/candidates.json').selected;
   check(slug(lead.event_id) && dated(lead.published_at) && filled(lead.title) &&
     Number.isInteger(lead.score) && lead.score >= c.minimum && lead.score <= 100,'Invalid selected event');
   const sources = {primary:new Set(),secondary:new Set(),official:new Set(),related:new Set()};
   const origins = new Map();
+  const companies = new Set();
   for (const f of e.facts) {
+    // Company examples cannot substitute for primary or independent research.
+    const example = Object.hasOwn(f,'company_code');
+    if (example) {
+      const code = f.company_code;
+      const price = 'https://stock.naver.com/domestic/stock/'+code+'/price';
+      check(c.market === 'kr' && stage === 2 && !f.critical && f.status === 'VERIFIED'
+        && typeof code === 'string' && /^[0-9]{6}$/.test(code) && !companies.has(code)
+        && f.sources.length === 2
+        && f.sources.some(s=>s.role==='related' && s.url===price)
+        && f.sources.some(s=>s.role==='official' && url(s.url).protocol==='https:'
+          && !primary(url(s.url),c) && url(s.url).hostname!=='stock.naver.com'),
+        'Invalid company example: '+f.id);
+      companies.add(code);
+      check(companies.size <= (c.max_company_examples ?? 0),'Company example limit');
+    }
     const independent = new Set();
     for (const s of f.sources) {
       const u = url(s.url);
@@ -105,7 +122,7 @@ export function verify(base,c,stage=1) {
       check(!origins.has(u.href) || origins.get(u.href) === s.role+'|'+s.origin,'Conflicting source: '+u.href);
       origins.set(u.href,s.role+'|'+s.origin);
       independent.add(key(s.origin));
-      sources[s.role].add(u.href);
+      if (!example) sources[s.role].add(u.href);
     }
     if (f.status === 'CROSS_VERIFIED') check(independent.size >= 2,'Same origin: '+f.id);
     if (f.critical) check(f.sources.some(s=>s.role==='official') || independent.size >= 2,
@@ -146,14 +163,23 @@ export function graph(base,c,e) {
 }
 
 export function verifyInsight(base,c,stage) {
-  const e = verify(base,c,stage);
-  const g = graph(base,c,e);
   const i = json(base+'/insight.json');
+  const data = json(base+'/evidence.json');
+  const problems=[];
+  for(const field of ['risk','watch','thesis']) {
+    if(!filled(i[field])) problems.push('insight.json.'+field+' expected string');
+  }
+  for(const field of ['facts','visuals','recovery']) {
+    if(!Array.isArray(data[field])) problems.push('evidence.json.'+field+' expected array');
+  }
+  check(!problems.length,'Unlinked insight or malformed evidence: '+problems.join(', '));
+  const e = verify(base,c,stage,data);
+  const g = graph(base,c,e);
   const r = json(base+'/research.json');
-  check([i.thesis,i.risk,i.watch].every(filled) && Array.isArray(i.fact_ids) && i.fact_ids.length
+  check(Array.isArray(i.fact_ids) && i.fact_ids.length
     && i.fact_ids.every(id=>e.facts.some(f=>f.id===id)) && e.facts.filter(f=>f.critical).every(f=>i.fact_ids.includes(f.id))
     && Array.isArray(i.node_ids) && (!g.nodes.length || i.node_ids.length)
-    && i.node_ids.every(id=>g.nodes.some(n=>n.id===id)), 'Unlinked insight');
+    && i.node_ids.every(id=>g.nodes.some(n=>n.id===id)), 'Unlinked insight: thesis/risk/watch must be strings, check fact_ids/node_ids');
   check(filled(r.title) && base === 'contents/'+c.market+'/'+r.date+'-'+g.root,'Research path mismatch');
 }
 

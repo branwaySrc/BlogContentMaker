@@ -39,12 +39,13 @@ export function checkLock(w) {
   }
 }
 
-export function evidence(base, stage) {
-  const e = json(base+'/evidence.json');
+export function evidence(base, stage, proposed) {
+  const e = proposed ?? json(base+'/evidence.json');
   check(e.schema_version === 1 && e.gate?.stage === stage && e.gate.status === 'PASS'
     && filled(e.gate.checked_at) && empty(e.gate.blockers), 'Evidence gate '+stage+' incomplete');
-  check(Array.isArray(e.facts) && e.facts.some(f => f.critical === true)
-    && Array.isArray(e.visuals) && Array.isArray(e.recovery), 'Missing evidence');
+  check(Array.isArray(e.facts) && e.facts.some(f => f.critical === true),'Missing evidence: facts[].critical');
+  check(Array.isArray(e.visuals) && Array.isArray(e.recovery),
+    'evidence.json: visuals and recovery must be arrays. Put secondary_unavailable at root.');
   const ids = new Set();
   for (const f of e.facts) {
     check(filled(f.id) && !ids.has(f.id) && filled(f.claim) && typeof f.critical === 'boolean', 'Invalid fact ID');
@@ -74,7 +75,7 @@ export function checkSourceLinks(draft,final,html) {
   const links = markdown(final);
   check(new Set(links.map(([,url])=>url)).size === links.length,'Duplicate source URL');
   const row = html.match(/<h2>출처<\/h2>\s*<p\b[^>]*>([\s\S]*?)<\/p>/)?.[1] ?? '';
-  const decode = value => value.replaceAll('&amp;','&');
+  const decode = value => value.replaceAll('&quot;','"').replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&amp;','&');
   const anchors = row.trim().split(/\s+·\s+/).map(link=>{
     const m = link.match(/^<a\b[^>]*\bhref="(https?:\/\/[^"]+)"[^>]*>([^<]+)<\/a>$/);
     check(m, 'Use publisher links only in the HTML source paragraph');
@@ -82,6 +83,7 @@ export function checkSourceLinks(draft,final,html) {
   });
   check([markdown(draft),anchors].every(a=>JSON.stringify(a)===JSON.stringify(links)),
     'Source links differ across article files');
+  return links;
 }
 
 export function editorial(base, edits = {}) {
@@ -91,7 +93,22 @@ export function editorial(base, edits = {}) {
   check(meta.test === false && filled(meta.title) && /^\d{4}-\d{2}-\d{2}$/.test(meta.date), 'Invalid metadata');
   const [draft,final,html] = ['content.md','final.md','index.html'].map(f => edits[base+'/'+f] ?? read(base+'/'+f));
   check([draft,final,html].every(filled), 'Empty article');
-  checkSourceLinks(draft,final,html);
+  const links=checkSourceLinks(draft,final,html);
+  const allowed=new Set(e.facts.flatMap(f=>f.sources.map(s=>s.url)));
+  // Earlier pre-market packages did not inventory every citation.
+  if (meta.format==='terminal-v1' || /^contents\/[a-z]{2}\//.test(base)) {
+    for (const [,url] of links) check(allowed.has(url),'Unverified article source: '+url);
+  }
+  const heading = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] ?? '';
+  const text=heading.replace(/<[^>]+>/g,'').replaceAll('&lt;','<').replaceAll('&gt;','>')
+    .replaceAll('&quot;','"').replaceAll('&#39;',"'").replaceAll('&amp;','&');
+  check(text.trim()===meta.title && [draft,final].every(doc=>doc.match(/^# (.+)$/m)?.[1].trim()===meta.title),
+    'Article titles differ');
+  if (meta.format==='terminal-v1') {
+    check(meta.date===json(base+'/candidates.json').date,'Article date mismatch');
+    const pattern=/<!-- market-disclaimer -->/g;
+    check([final,html].every(s=>(s.match(pattern)??[]).length===Number(meta.notice)), 'Notice count mismatch');
+  }
   check(plan.theme === 'white' && Array.isArray(plan.images) && (plan.images.length || filled(plan.empty_reason)), 'Invalid image plan');
   const ids = new Set(), paths = new Set();
   for (const p of plan.images) {

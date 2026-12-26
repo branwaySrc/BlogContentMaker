@@ -195,6 +195,7 @@
     },
     {
       "id": "F7",
+      "company_code": "035420",
       "claim": "네이버클라우드는 하이퍼클로바X를 네이버웍스에 적용해 메일 요약과 작성 지원 등 기업용 AI 기능을 제공한다.",
       "critical": false,
       "status": "VERIFIED",
@@ -227,6 +228,7 @@
     },
     {
       "id": "F8",
+      "company_code": "018260",
       "claim": "삼성SDS의 FabriX는 기업 데이터와 업무 시스템을 AI 에이전트에 연결하는 플랫폼이며 복수의 언어모델을 지원한다.",
       "critical": false,
       "status": "VERIFIED",
@@ -259,6 +261,7 @@
     },
     {
       "id": "F9",
+      "company_code": "105560",
       "claim": "KB금융은 2025년 5월 그룹 공동 생성형 AI 플랫폼 KB GenAI 포털을 공개했다.",
       "critical": false,
       "status": "VERIFIED",
@@ -291,9 +294,8 @@
     }
   ],
   "visuals": [],
-  "recovery": {
-    "secondary_unavailable": "지정 보조 매체 한국경제·연합뉴스 검색에서 해당 보도 본문을 확인하지 못함. 공식 발표기관 원문으로 검증하고 한겨레 본문은 관련 기사로만 사용함."
-  },
+  "recovery": [],
+  "secondary_unavailable": "지정 보조 매체 한국경제·연합뉴스 검색에서 해당 보도 본문을 확인하지 못함. 공식 발표기관 원문으로 검증하고 한겨레 본문은 관련 기사로만 사용함.",
   "gate": {
     "stage": 2,
     "status": "PASS",
