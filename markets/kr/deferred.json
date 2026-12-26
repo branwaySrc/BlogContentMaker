@@ -12,5 +12,14 @@
     "url": "https://www.mk.co.kr/news/stock/12243168",
     "path": "contents/kr/2026-12-26-samsung-micron-market-cap-comparison",
     "reason": "12월 23일 삼성전자 보통주·우선주 합산 시총과 마이크론 시총의 동일 기준 비교를 공식 원문 또는 독립 원천 2곳으로 확인하지 못함. 삼성전자 및 마이크론 공식 영업실적은 확인했으나 회계기간도 다르므로 기사 비교 수치를 그대로 확정할 수 없음. 동일일 주식종류·환율·시총 원자료 확보 필요."
+  },
+  {
+    "event_id": "korea-margin-loans-rebound",
+    "title": "외국인 팔자에도 ‘빚투’ 증가 조짐…신용융자잔고 15거래일 연속 증가",
+    "url": "https://www.mk.co.kr/news/stock/12243402",
+    "path": "contents/kr/2026-12-27-korea-margin-loans-rebound",
+    "reason": "매일경제(2026-12-26 22:48 KST)와 연합뉴스(2026-12-26 07:00 KST)에서 12월 23일 양 시장 합산 26조372억원 및 15거래일 증가를 확인했으나 동일 금융투자협회 원천이며 보도 내용도 유사함. 금융투자협회 종합통계 포털은 프레임만 반환하여 대상 기간의 일별 수치 직접 확인 불가. 기사 소제목은 코스닥 단독으로 표기되어 본문과 불일치. 공식 일별 잔고 원자료 확인 필요.",
+    "secondary_url": "https://www.yna.co.kr/view/AKR20261225017700008",
+    "official_url": "https://freesis.kofia.or.kr/"
   }
 ]
