@@ -56,6 +56,33 @@ export function evidence(base, stage) {
   return e;
 }
 
+// Limit the check to citation markers. A name such as "F1 그랑프리" is valid prose.
+export function checkSourceLinks(draft,final,html) {
+  const marker = /[\[(（]\s*F\d+\s*(?=[,，~–—\-\])）])/u;
+  for (const doc of [draft,final,html]) {
+    check(!marker.test(doc), 'Remove internal fact markers from reader copy');
+  }
+  const markdown = doc => {
+    const row = doc.match(/^## 출처\s*\n+([^\n]+)/m)?.[1] ?? '';
+    return row.split(/\s+·\s+/).map(link=>{
+      const m = link.match(/^\[([^\]]+)\]\((https?:\/\/\S+)\)$/);
+      check(m, 'Use publisher links only under ## 출처');
+      return [m[1],m[2]];
+    });
+  };
+  const links = markdown(final);
+  check(new Set(links.map(([,url])=>url)).size === links.length,'Duplicate source URL');
+  const row = html.match(/<h2>출처<\/h2>\s*<p\b[^>]*>([\s\S]*?)<\/p>/)?.[1] ?? '';
+  const decode = value => value.replaceAll('&amp;','&');
+  const anchors = row.trim().split(/\s+·\s+/).map(link=>{
+    const m = link.match(/^<a\b[^>]*\bhref="(https?:\/\/[^"]+)"[^>]*>([^<]+)<\/a>$/);
+    check(m, 'Use publisher links only in the HTML source paragraph');
+    return [decode(m[2]),decode(m[1])];
+  });
+  check([markdown(draft),anchors].every(a=>JSON.stringify(a)===JSON.stringify(links)),
+    'Source links differ across article files');
+}
+
 export function editorial(base) {
   const e = evidence(base, 2);
   const plan = json(base+'/image-prompts.json');
@@ -63,6 +90,7 @@ export function editorial(base) {
   check(meta.test === false && filled(meta.title) && /^\d{4}-\d{2}-\d{2}$/.test(meta.date), 'Invalid metadata');
   const [draft,final,html] = ['content.md','final.md','index.html'].map(f => read(base+'/'+f));
   check([draft,final,html].every(filled), 'Empty article');
+  checkSourceLinks(draft,final,html);
   check(plan.theme === 'white' && Array.isArray(plan.images) && (plan.images.length || filled(plan.empty_reason)), 'Invalid image plan');
   const ids = new Set(), paths = new Set();
   for (const p of plan.images) {

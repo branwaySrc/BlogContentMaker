@@ -7,6 +7,7 @@ import {join} from 'node:path';
 import {execFileSync,spawnSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 
+import {checkSourceLinks} from './checks.mjs';
 import {rank,discover,config} from './research.mjs';
 const date = new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date());
 const path = 'contents/kr/'+date+'-demo';
@@ -72,8 +73,8 @@ function fixture(t) {
     write('image-prompts.json',{theme:'white',images:ids.map(image),empty_reason:ids.length ? undefined : 'text only'});
     write('metadata.json',{date,title:'Example',test:false});
     const links = ids.map(id=>image(id).relative_path);
-    for (const f of ['content.md','final.md']) write(f,'article'+links.map(p=>'![demo]('+p+')').join(''));
-    write('index.html','article'+links.map(p=>'<a href="'+p+'"><img src="'+p+'" alt="demo"></a>').join(''));
+    for (const f of ['content.md','final.md']) write(f,'article'+links.map(p=>'![demo]('+p+')').join('')+'\n## 출처\n\n[매체]('+lead.url+')');
+    write('index.html','article'+links.map(p=>'<a href="'+p+'"><img src="'+p+'" alt="demo"></a>').join('')+'<h2>출처</h2><p><a href="'+lead.url+'">매체</a></p>');
     run('finish','2');
   }
   function inspect(ids=['a','b']) {
@@ -279,4 +280,15 @@ test('GitHub-only release must have valid evidence and a matching event record',
   put(file,events);
   write('news-graph.json',{...get(path+'/news-graph.json'),counter_search:null});
   assert.throws(()=>run('build'),/counter-evidence/);
+});
+test('reader copy keeps real F1 names and matching source links, never internal markers',()=>{
+  const md = 'F1 그랑프리\n\n## 출처\n\n[매체](https://example.org/?a=1&b=2)';
+  const html = '<h2>출처</h2><p><a href="https://example.org/?a=1&amp;b=2">매체</a></p>';
+  checkSourceLinks(md,md,html);
+  for (const marker of ['(F1)','(F4, F5)','[F01~F03]','(F7, 공시 기준)']) {
+    assert.throws(()=>checkSourceLinks(md,md,marker+html),/internal fact/);
+  }
+  assert.throws(()=>checkSourceLinks(md,md,html.replace('매체','다른 매체')),/differ/);
+  assert.throws(()=>checkSourceLinks(md,md+' · [매체](https://example.org/?a=1&b=2)',html),/Duplicate/);
+  assert.throws(()=>checkSourceLinks(md,md,html.replace('<p>','<ul>')),/publisher links/);
 });

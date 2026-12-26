@@ -50,11 +50,11 @@
     "command": "commands/03-svg/deploy.md"
   },
   "editorial_blobs": {
-    "content.md": "7f2849ce1d539e5c35fee5d3bee06530036e8fda",
+    "content.md": "0aa077686e32619573d5cbd503c2ed3606c63a34",
     "image-prompts.json": "d432b4f5997b16ff022468c733e1a1e8ab0c4873",
-    "final.md": "7f2849ce1d539e5c35fee5d3bee06530036e8fda",
+    "final.md": "0aa077686e32619573d5cbd503c2ed3606c63a34",
     "metadata.json": "4363aadc998c88705c5109307ea0a8675151dd88",
-    "index.html": "36728200625eb89bd81e83b947ddc2621067e84a",
+    "index.html": "ce8e17bcc084bec33aece47a57516a0646a5c9b9",
     "evidence.json": "ce168534704187f08c469e79223b551cbc237e37"
   }
 }

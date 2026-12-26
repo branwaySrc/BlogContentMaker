@@ -54,9 +54,9 @@
   },
   "market": "kr",
   "editorial_blobs": {
-    "content.md": "cec51d3834b02be64e510c8fb075d44a57936ebf",
-    "final.md": "cec51d3834b02be64e510c8fb075d44a57936ebf",
-    "index.html": "288002c59d416381e1d84e21e63c6498721c5f69",
+    "content.md": "db5521833d25ac26c5b4f0df6cb9c509f95ba462",
+    "final.md": "db5521833d25ac26c5b4f0df6cb9c509f95ba462",
+    "index.html": "0257ec97386d45961a9eb4a6347b3f46ab6febbe",
     "image-prompts.json": "79ca67201428380a38595f70514f927e0483488e",
     "metadata.json": "2aa32bf9c37ce784494282bdfc7dec7c0987c8cf",
     "evidence.json": "d0e8e20cc7cff101df849a870328e058abfb1a93"
