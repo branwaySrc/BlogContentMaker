@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "images": [
+    {
+      "id": "growth-employment-outlook",
+      "relative_path": "images/growth-employment-outlook.svg",
+      "references": [],
+      "before_scores": [
+        24,
+        22,
+        17,
+        13,
+        8,
+        5
+      ],
+      "after_scores": [
+        25,
+        23,
+        19,
+        14,
+        8,
+        5
+      ],
+      "changes": [
+        "연간 전망과 확정 실적 구분을 부제에서 명시",
+        "2027년 기관별 고용 전망 차이 2만 명 해설 추가"
+      ],
+      "render_checks": {
+        "before": true,
+        "after": true,
+        "passed": true
+      },
+      "blockers": [],
+      "sha256": "85d2d3a7446c470accf245788792d5d46508ca412528b68e6547fbf46573db0d"
+    },
+    {
+      "id": "employment-sector-divergence",
+      "relative_path": "images/employment-sector-divergence.svg",
+      "references": [],
+      "before_scores": [
+        24,
+        22,
+        17,
+        10,
+        8,
+        5
+      ],
+      "after_scores": [
+        25,
+        23,
+        19,
+        14,
+        8,
+        5
+      ],
+      "changes": [
+        "보조 지표 수치와 설명 사이 간격 확대하여 텍스트 겹침 제거",
+        "일부 업종 합계와 전체 고용 증가폭 구분"
+      ],
+      "render_checks": {
+        "before": true,
+        "after": true,
+        "passed": true
+      },
+      "blockers": [],
+      "sha256": "0ce1f201e217d13c7652be8df3590ce4eb34584c07cc9d3fc7b2a95e920d0868"
+    },
+    {
+      "id": "economic-transmission",
+      "relative_path": "images/economic-transmission.svg",
+      "references": [],
+      "before_scores": [
+        23,
+        20,
+        17,
+        13,
+        8,
+        5
+      ],
+      "after_scores": [
+        24,
+        23,
+        19,
+        14,
+        8,
+        5
+      ],
+      "changes": [
+        "조건부 조달·구매력 경로 라벨 추가",
+        "분기점 라벨을 화살표와 겹치지 않도록 이동"
+      ],
+      "render_checks": {
+        "before": true,
+        "after": true,
+        "passed": true
+      },
+      "blockers": [],
+      "sha256": "a0679214d18e7e3e553ae988b10cbc66c8a38c96fdb97af57e1df37966109633"
+    }
+  ],
+  "gate": {
+    "status": "PASS",
+    "blockers": []
+  }
+}
