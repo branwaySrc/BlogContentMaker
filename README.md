@@ -1,6 +1,6 @@
 # BlogContentMaker
 
-`run content`와 `run content kr`는 한국장 기사를 한 단계씩 제작한다. 정상 경로는 **조사 → 집필 → SVG·검수·배포** 세 호출이다. [루트 라우터](workflow.json)에서 시장을 찾고 [한국장 진행 상태](markets/kr/workflow.json)의 첫 미완료 command 하나만 연다. 에이전트는 이 안내서를 매번 읽을 필요가 없다.
+`run content`와 `run content kr`는 한국장 기사를 한 단계씩 제작한다. 공통 진입점은 [AGENTS.md](AGENTS.md)다. 정상 경로는 **조사 → 집필 → SVG·검수·배포** 세 호출이다. [루트 라우터](workflow.json)에서 시장을 찾고 [한국장 진행 상태](markets/kr/workflow.json)의 첫 미완료 command 하나만 연다. 에이전트는 이 안내서를 매번 읽을 필요가 없다.
 
 ## 시장과 공통 엔진
 
