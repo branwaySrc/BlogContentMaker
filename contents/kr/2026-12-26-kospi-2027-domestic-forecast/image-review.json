@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "status": "BLOCKED",
+  "images": [
+    {
+      "id": "band",
+      "relative_path": "images/band.svg",
+      "references": [],
+      "before_scores": [],
+      "after_scores": [],
+      "changes": [
+        "계획에 따른 독자 벡터 도표 제작"
+      ],
+      "render_checks": {
+        "before": false,
+        "after": false,
+        "passed": false
+      },
+      "blockers": [
+        "실제 렌더링 및 SHA256 검증 미수행"
+      ],
+      "git_blob_sha": "e173c13b4ed8489a09dc4e948a1ebd2f55ead6f9"
+    },
+    {
+      "id": "scenario",
+      "relative_path": "images/scenario.svg",
+      "references": [],
+      "before_scores": [],
+      "after_scores": [],
+      "changes": [
+        "계획에 따른 독자 벡터 도표 제작"
+      ],
+      "render_checks": {
+        "before": false,
+        "after": false,
+        "passed": false
+      },
+      "blockers": [
+        "실제 렌더링 및 SHA256 검증 미수행"
+      ],
+      "git_blob_sha": "052d837322ed1a3e9ef4c09f27def998a3a488f2"
+    },
+    {
+      "id": "drivers",
+      "relative_path": "images/drivers.svg",
+      "references": [],
+      "before_scores": [],
+      "after_scores": [],
+      "changes": [
+        "계획에 따른 독자 벡터 도표 제작"
+      ],
+      "render_checks": {
+        "before": false,
+        "after": false,
+        "passed": false
+      },
+      "blockers": [
+        "실제 렌더링 및 SHA256 검증 미수행"
+      ],
+      "git_blob_sha": "e3e5c6e1555dbfa08f7f6f6369dc6d17b3badb06"
+    }
+  ],
+  "gate": {
+    "status": "BLOCKED",
+    "blockers": [
+      "SVG 원본 저장 완료, 실제 표시 및 빌드 검증 미수행"
+    ]
+  }
+}
