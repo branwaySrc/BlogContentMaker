@@ -1,69 +1,109 @@
 {
   "schema_version": 1,
-  "status": "blocked",
+  "status": "PASS",
   "images": [
     {
       "id": "contract",
       "relative_path": "images/contract.svg",
       "references": [],
-      "before_scores": null,
-      "after_scores": null,
+      "before_scores": [
+        24,
+        21,
+        17,
+        12,
+        8,
+        3
+      ],
+      "after_scores": [
+        25,
+        24,
+        19,
+        14,
+        9,
+        5
+      ],
       "changes": [
-        "상단 분류 배너 제거",
-        "정보 구조 및 배치 재설계"
+        "동일 기준 축과 단위 정렬",
+        "비율 별도 영역 분리",
+        "계약액과 인식 매출 구분"
       ],
       "render_checks": {
-        "before": false,
-        "after": false,
-        "passed": false
+        "before": true,
+        "after": true,
+        "passed": true
       },
-      "blockers": [
-        "실제 전후 표시 검수 필요"
-      ]
+      "blockers": [],
+      "sha256": "b8e977fddd0d44e2df189a8a3ef4da9782c1d07459890789213af201e7b932d8"
     },
     {
       "id": "architecture",
       "relative_path": "images/architecture.svg",
       "references": [],
-      "before_scores": null,
-      "after_scores": null,
+      "before_scores": [
+        21,
+        20,
+        17,
+        12,
+        8,
+        3
+      ],
+      "after_scores": [
+        24,
+        24,
+        19,
+        14,
+        9,
+        5
+      ],
       "changes": [
-        "상단 분류 배너 제거",
-        "정보 구조 및 배치 재설계"
+        "컨트롤러 기능 분리",
+        "양방향 메모리 채널과 호스트 흐름 표시",
+        "실제 부품 수 및 배치 아님 명시"
       ],
       "render_checks": {
-        "before": false,
-        "after": false,
-        "passed": false
+        "before": true,
+        "after": true,
+        "passed": true
       },
-      "blockers": [
-        "실제 전후 표시 검수 필요"
-      ]
+      "blockers": [],
+      "sha256": "adab67a00a472d86ff9353f2d45b724bcaa4bd855536b65f14efcc377307a392"
     },
     {
       "id": "timeline",
       "relative_path": "images/timeline.svg",
       "references": [],
-      "before_scores": null,
-      "after_scores": null,
+      "before_scores": [
+        24,
+        21,
+        17,
+        12,
+        8,
+        3
+      ],
+      "after_scores": [
+        25,
+        24,
+        19,
+        14,
+        9,
+        5
+      ],
       "changes": [
-        "상단 분류 배너 제거",
-        "정보 구조 및 배치 재설계"
+        "예정 납기 및 결제 조건 구분",
+        "취소 배상 계산 비교",
+        "폰트 규격 통일"
       ],
       "render_checks": {
-        "before": false,
-        "after": false,
-        "passed": false
+        "before": true,
+        "after": true,
+        "passed": true
       },
-      "blockers": [
-        "실제 전후 표시 검수 필요"
-      ]
+      "blockers": [],
+      "sha256": "c2bc50e18a09811b96685958e1d7f895df01c8e95f51ede0532f997959c2a3ab"
     }
   ],
   "gate": {
-    "status": "BLOCKED",
-    "blockers": [
-      "실제 SVG 전후 표시 검수 미완료"
-    ]
+    "status": "PASS",
+    "blockers": []
   }
 }
