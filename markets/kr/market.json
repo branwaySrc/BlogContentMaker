@@ -1,0 +1,13 @@
+{
+  "market": "kr",
+  "timezone": "Asia/Seoul",
+  "language": "ko",
+  "exchanges": ["KOSPI", "KOSDAQ"],
+  "lookback_hours": 24,
+  "candidate_limit": 5,
+  "max_secondary": 2,
+  "max_official": 2,
+  "max_related": 3,
+  "max_depth": 2,
+  "max_retries": 2
+}

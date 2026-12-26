@@ -1,36 +1,46 @@
 # BlogContentMaker
 
-`run content` 한 번에 기사 제작 단계 하나를 진행한다. 정상적으로 세 번 실행하면 마지막 호출 안에서 지정된 Vercel 프로젝트에 운영 배포를 요청하고 상태를 확인한다. 실제 네이버 발행은 별도다.
+`run content`와 `run content kr`는 한국장 기사를 한 단계씩 제작한다. 정상 경로는 **조사 → 집필 → SVG·검수·배포** 세 호출이다. [루트 라우터](workflow.json)에서 시장을 찾고 [한국장 진행 상태](markets/kr/workflow.json)의 첫 미완료 command 하나만 연다. 에이전트는 이 안내서를 매번 읽을 필요가 없다.
 
-## 실행 경로
+## 시장과 공통 엔진
 
-[AGENT.md](AGENT.md) → [workflow.json](workflow.json)에서 첫 `checked: false` → 그 항목의 `command` 하나만 읽는다. 진입할 때 이 안내서와 전체 지시서를 한꺼번에 읽을 필요가 없다. `mode host`는 [운영 규칙 변경](HOST.md), `mode content`는 제작 모드 전환이다.
+| 파일 | 역할 |
+| --- | --- |
+| [market.json](markets/kr/market.json) | 시간대·조사 범위·시도 횟수 |
+| [sources.json](markets/kr/sources.json) | 시작 매체와 보조 매체·공식 자료 |
+| [scoring.json](markets/kr/scoring.json) | 100점 가중치와 최저점 |
+| [events.json](markets/kr/events.json) | 기존 발행 사건과 제작 완료 건의 ID, 제목, 경로 |
+| [research.mjs](scripts/research.mjs) | 후보 필터, 점수, 출처와 관계 검증 |
+| [flow.mjs](scripts/flow.mjs) | 다음 명령, 중단 지점, 상태 저장 |
+| [build.mjs](scripts/build.mjs) | 기존 경로와 시장별 완료 글의 통합 빌드 |
 
-| 호출 | 여는 지시서 | 완료 조건 |
-| --- | --- | --- |
-| 1 | [조사와 기획](commands/01-research/run.md) | research.json, evidence.json 및 핵심 사실 검증 |
-| 2 | [원고와 근거 확정](commands/02-write/run.md) | 원고·HTML·이미지 계획·근거 등 6개 파일의 Git blob SHA 기록 |
-| 3 | [SVG와 배포](commands/03-svg/run.md) | 계획 순서대로 제작·고도화·직접 표시 검수 후 빌드, 저장, Vercel 확인 |
+시장별 상태는 독립적이다. 추가 시장은 별도 markets/코드 디렉터리에 설정·빈 사건 목록·초기 상태를 만들고 라우터에 등록한다. 실행 시 모든 로컬 명령에 `--market 코드`를 붙인다. 미등록 시장은 한국장으로 대체하지 않는다. 현재 운영 설정은 kr만 제공한다. 집필 문체와 구성은 현행을 유지한다.
 
-저장할 때만 [저장 규칙](commands/save.md)을 연다. 3단계에서 [이미지 검수](commands/03-svg/review.md), [특정 항목 복구](commands/03-svg/repair.md), [배포](commands/03-svg/deploy.md)는 각각 해당 작업에 진입할 때만 읽는다.
+## 호출별 작업
 
-## 중단 후 재개
+1. **조사**. 매일경제 증권·경제에서 최근 24시간 후보 최대 5건을 고른다. 중복 제거 후 75점 이상 중 하나를 선정한다. 타 매체 최대 2건, 공식 자료 최대 2건, 깊이 2 이내 연관 자료 최대 3건을 살핀다. 반론 검색 결과와 한계를 남긴다.
+2. **집필**. insight.json과 research.json에서 시작해 필요한 사실·관계 ID만 확인한다. 원고, HTML, 이미지 계획, 근거 등 6개 파일을 Git blob SHA로 고정한다.
+3. **시각화·배포**. 미완료 SVG부터 고도화하고 전후를 직접 표시해 검수한다. 검수 기록과 SHA-256이 맞으면 건너뛴다. 빌드 후 GitHub에 저장하고 같은 호출에서 해당 SHA의 Vercel production 배포를 확인한다. Git 자동 배포는 꺼져 있다. 실제 네이버 게시와 정기 실행 예약은 별도다.
 
-- 날짜가 바뀌어도 현재 경로를 유지한다. 두 workflow.json의 상태와 실제 결과물을 한 커밋으로 저장한다. 오류가 남아 있으면 해당 단계는 미완료다.
-- 원고와 계획은 2단계에서 경로까지 확정한다. 3단계는 변경된 파일이나 구체적인 사실 오류만 복구한다. 검수 결과와 파일 SHA-256이 일치한 SVG는 반복하지 않는다. 직접 확인하지 않은 렌더링을 통과 처리하지 않는다.
-- 세 단계가 true면 제작 완료다. 배포 성공은 별도로 Vercel에서 같은 프로젝트·production·커밋 SHA의 READY로 확인한다. 아직 배포되지 않았으면 배포만 이어간다. 다음 호출 시작 시 READY라면 기존 글을 보존하고 새 주제의 1단계를 진행한다.
-- Git 자동 배포는 꺼져 있다. GitHub 저장과 Vercel 요청은 에이전트가 수행한다. 아래 로컬 도구는 네트워크 요청, 사실 조사, 실제 화면 평가, 배포 상태 조회를 대신하지 않는다.
+### 조사 재개
+
+[후보](commands/01-research/01-discovery.md) → [선정](commands/01-research/02-scoring.md) → [교차 검증](commands/01-research/03-verification.md) → [연관 기사](commands/01-research/04-related.md) → [인사이트](commands/01-research/05-insight.md) 순서다. 각 advance는 로컬 상태를 저장하고 다음 명령 하나를 출력한다. 같은 호출에서 이어간다. GitHub에는 성공 또는 차단 시 해당 작업분을 한 커밋으로 저장한다. 로컬 저장 전에 세션이 종료되면 마지막으로 저장된 지점부터 재개한다.
+
+- 기사 후보는 시장별 inbox.json에 적는다. 제목과 URL, 최초 발행 시각만 모은 뒤 평가와 사건 ID를 붙인다. 동일 event_id, 정규화한 제목 또는 URL이 일치하면 중복으로 본다. 제목이 달라도 같은 사건이면 같은 ID를 써야 한다. 실질적 후속 정보는 별도 ID와 follow_up_of, update로 연결한다.
+- 평가 항목은 0~5 정수다. 최신성은 24시간을 5구간으로 나눠 자동 계산한다. 가중 합계를 반올림하고 동점이면 최신 발행 시각과 URL 순서로 정한다. 기준 미달이면 HOLD로 끝나고 다음 호출에서 새 후보를 찾는다.
+- 같은 공시의 전재는 하나의 origin이다. 핵심 사실은 공식 원문 또는 서로 다른 원천 2곳이 필요하다. 검증 불가 시 [복구](commands/01-research/blocked.md)를 따른다. 실패가 계속되면 보류 목록으로 옮기며 미완료 글은 보존한다.
+- 에이전트가 기사·이미지 조회, 의미 판단, 사실 확인, 실제 화면 평가, 원격 커밋 및 배포를 맡는다. 스크립트는 저장된 데이터의 형식과 연결, 점수, 진행 상태를 검증한다. Node가 없으면 [GitHub 절차](commands/01-research/manual.md)를 따른다.
 
 ## 로컬 확인
 
-저장소 루트에서 Node.js로 실행한다. 별도 패키지는 필요 없다.
+저장소 루트에서 별도 패키지 없이 실행한다.
 
 ```sh
-node scripts/flow.mjs next
+node scripts/flow.mjs next --market kr
 node --test scripts/flow.test.mjs
 node scripts/build.mjs
 ```
 
-`next`는 다음 지시서와 필요한 이미지 ID만 출력한다. 실제 산출물이 준비되면 `node scripts/flow.mjs finish 2`처럼 현재 번호를 지정해 상태 파일을 준비한다. 첫 글은 `finish 1 contents/YYYY-MM-DD-slug`, 다음 순환은 `finish 1 contents/YYYY-MM-DD-slug <이전_READY_SHA>`를 쓴다. SHA는 운영 배포를 직접 확인한 뒤 전달한다. Git 이력이 없는 환경은 저장 규칙의 GitHub 절차를 따른다.
+실제 산출물이 있을 때만 `node scripts/flow.mjs finish N`을 사용한다. 세 단계가 완료되면 [배포 지침](commands/03-svg/deploy.md)에서 READY와 커밋을 대조한다. 새 호출 시작부터 READY일 때만 `node scripts/flow.mjs start <READY_SHA>`로 다음 순환을 시작한다. 로컬 명령은 원격 배포를 직접 요청하거나 READY를 조회하지 않는다.
 
-Vercel은 루트의 [vercel.json](vercel.json)에 따라 dist를 사용한다. 완료된 contents와 tests만 아카이브에 포함한다. 과거 패키징 방식과 v2 SVG 검수 방식을 구분하며, v3은 단계 상태·근거·이미지 연결·검수 점수·렌더링 기록·파일 해시를 확인한다. 빈 이미지 계획에는 사유가 필요하다. 검수 파일과 조사 자료는 dist에 복사하지 않는다.
+기존 contents 및 tests의 주소를 보존한다. 신규 글은 contents/kr/YYYY-MM-DD-event-id에 저장한다. dist에는 완료 글의 HTML, 검수한 이미지와 아카이브만 복사한다. GitHub 저장소 자체는 공개이므로 원문 전문·개인정보·인증정보는 저장하지 않는다.

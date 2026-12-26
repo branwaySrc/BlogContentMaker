@@ -1,21 +1,30 @@
 import {cpSync,existsSync,mkdirSync,readdirSync,rmSync,writeFileSync} from 'node:fs';
 import {check,json,validateWorkflow,visualGate} from './checks.mjs';
+import {marketState,config,verifyInsight} from './research.mjs';
 import {isDeepStrictEqual} from 'node:util';
 
 const entries = [];
 const rootState = json('workflow.json');
-if (rootState.schema_version === 3) {
-  validateWorkflow(rootState);
-  if (rootState.active_content) {
-    const copy = json(rootState.active_content+'/workflow.json');
-    check(isDeepStrictEqual(rootState,copy), 'Workflow snapshots differ');
+const markets = Object.keys(rootState.markets);
+check(rootState.schema_version === 4 && markets.includes(rootState.default_market),'Invalid market router');
+for (const id of markets) {
+  const {w,dir} = marketState(rootState,id);
+  validateWorkflow(w);
+  if (w.active_content) {
+    check(isDeepStrictEqual(w,json(w.active_content+'/workflow.json')), 'Workflow snapshots differ');
+    if (w.stages[2].checked) {
+      verifyInsight(w.active_content,config(dir),2);
+      const lead = json(w.active_content+'/candidates.json').selected;
+      const records = json(dir+'/events.json').filter(e=>e.event_id === lead.event_id);
+      check(records.length === 1 && records[0].path === w.active_content,'Invalid release event');
+    }
   }
 }
 
 rmSync('dist',{recursive:true,force:true});
 mkdirSync('dist');
 cpSync('index.html','dist/index.html');
-for (const root of ['tests','contents']) {
+for (const root of ['tests','contents',...markets.map(id=>'contents/'+id)]) {
   if (!existsSync(root)) continue;
   for (const dir of readdirSync(root,{withFileTypes:true})) {
     if (!dir.isDirectory() || !/^[\w-]+$/.test(dir.name)) continue;
@@ -27,6 +36,9 @@ for (const root of ['tests','contents']) {
     const oldPackaging = w.schema_version == null && w.stages.length === 4
       && w.stages[3].task === 'quality_control_and_packaging';
     let images;
+    if (root.startsWith('contents/')) {
+      check(w.schema_version === 3 && root === 'contents/'+w.market,'Invalid market archive: '+base);
+    }
     if (w.schema_version === 3) {
       images = visualGate(base,w);
     } else if (w.schema_version === 2 || w.stages.some(s => s.id === 4) && !oldPackaging) {

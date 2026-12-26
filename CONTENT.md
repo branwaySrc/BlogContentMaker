@@ -1,3 +1,3 @@
-# 기존 진입점 호환
+# 이전 진입점
 
-`run content` → 최신 main의 [workflow.json](workflow.json) → 첫 미완료 단계의 `command` 하나. 모두 완료면 `release.command`만 연다. 호출당 제작 단계 하나. 다른 단계나 README를 미리 읽지 않는다. `mode content`만 입력하면 대기한다.
+`run content [시장]`은 [AGENT.md](AGENT.md)의 시장 분기를 사용한다. 과거 루트 상태와 다른 시장 지시서를 불러오지 않는다.

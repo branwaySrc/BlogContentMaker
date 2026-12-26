@@ -1,1 +1,1 @@
-`run content`는 최신 main의 workflow.json → 첫 checked=false의 command 하나만 읽고 실행한다. 전부 true면 release.command를 따른다. README와 다른 단계는 미리 읽지 않는다. 모드 전환이나 저장소 관리는 AGENT.md를 따른다.
+`run content [시장]`은 main의 workflow.json → markets[시장] 상태 → 첫 checked=false의 command 하나만 실행한다. 기본 시장은 default_market이다. 모두 완료면 release.command만 연다. 로컬은 `node scripts/flow.mjs next`로 같은 경로를 찾는다. 일반 제작과 모드 전환은 AGENT.md, 운영 변경은 HOST.md를 따른다. 다른 단계·README를 일괄 로드하지 않는다.

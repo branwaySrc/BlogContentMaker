@@ -20,7 +20,7 @@ export function validateWorkflow(w) {
     pending ||= !s.checked;
   }
   check(filled(w.release?.command), 'Missing release command');
-  check(/^contents\/\d{4}-\d{2}-\d{2}-[\w-]+$/.test(w.active_content)
+  check(/^contents\/(?:[a-z]{2}\/)?\d{4}-\d{2}-\d{2}-[\w-]+$/.test(w.active_content)
     || (w.active_content === null && !w.stages[0].checked), 'Invalid active_content');
 }
 

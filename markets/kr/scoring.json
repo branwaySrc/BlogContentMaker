@@ -1,0 +1,12 @@
+{
+  "minimum": 75,
+  "weights": {
+    "impact": 25,
+    "freshness": 15,
+    "scale": 15,
+    "connections": 15,
+    "credibility": 10,
+    "novelty": 10,
+    "continuity": 10
+  }
+}
