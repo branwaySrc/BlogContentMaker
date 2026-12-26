@@ -83,3 +83,6 @@ Stage 2에서 content.md, final.md, metadata.json, index.html, image-prompts.jso
 
 ## 시각 자료 조사 및 White Theme
 Stage 1은 기사 이미지와 별도 공식·기술 이미지 검색을 통해 실제 확인한 참고 자료를 research.json에 기록한다. Stage 2는 참고 자료별 모티브와 구성을 image-prompts.json에 연결하고 사실을 검증한다. Stage 3은 독자적 SVG를 제작하며 모든 신규 이미지는 흰색 #FFFFFF 배경을 필수로 한다. 접근 불가 자료는 확인했다고 표시하지 않으며 기존 콘텐츠는 보존한다. 상세 기준은 [CONTENT.md](CONTENT.md)를 따른다.
+
+## Evidence Gate 및 복구
+신규 제작은 evidence.json에 실제 조회 근거와 사실·이미지 검증 상태를 기록한다. Stage 1/2 완료 및 Stage 3 진입 시 근거를 확인한다. 접근 실패는 최대 2회 대체 시도하고 비핵심 정보는 제외, 이미지 실패는 독자적 도표로 대체한다. 이전 단계 오류는 현재 미완료 건만 복구하고 단일 커밋 후 종료하며 다음 호출에서 제작을 재개한다. 상세 규칙은 CONTENT.md를 따른다.
