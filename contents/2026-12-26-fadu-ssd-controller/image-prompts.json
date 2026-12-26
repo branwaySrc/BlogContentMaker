@@ -11,9 +11,9 @@
       "source_url": "https://www.fadu.io/product/ssd-controllers/",
       "image_url": null,
       "status": "CAPTION_ONLY",
-      "checked_at": "2026-12-26T01:26:55.671Z",
+      "checked_at": "2026-12-26T01:28:06.699Z",
       "method": "open text",
-      "result_id": "turn318518view0",
+      "result_id": "turn979654view0",
       "observed_features": null,
       "intended_use": "제품 설명만 사용",
       "rights_notes": "원본 이미지 미사용"
@@ -55,8 +55,7 @@
         "F03"
       ],
       "source_urls": [
-        "https://www.fadu.io/product/ssd-controllers/",
-        "https://www.fajournal.com/news/articleView.html?idxno=21788"
+        "https://www.fadu.io/product/ssd-controllers/"
       ],
       "factual_constraints": "일반적인 구조만 표시, 실제 파두 제품 배치 아님",
       "fallback": "독자적 도표 및 일반 개념도",

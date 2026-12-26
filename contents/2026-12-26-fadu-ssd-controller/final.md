@@ -62,8 +62,7 @@ NAND 메모리가 데이터를 저장하는 매체라면 컨트롤러는 호스�
 1. [사말아 공시 전재 표 (2026.12.24)](https://samara.kr/disclosure/20261224900125) · F01,F02,F05,F06
 2. [파이낸스투데이 (2026.12.24)](https://www.fntoday.co.kr/news/articleView.html?idxno=411270) · F01,F02,F05,F06
 3. [FADU 공식 제품 설명](https://www.fadu.io/product/ssd-controllers/) · F03
-4. [FA저널 (2026.12.24)](https://www.fajournal.com/news/articleView.html?idxno=21788) · F03
-5. [한국경제 (2026.12.24)](https://www.hankyung.com/article/202612240792i) · F04
+4. [한국경제 (2026.12.24)](https://www.hankyung.com/article/202612240792i) · F04
 
 공시 전재와 보도는 동일 공시를 기반으로 하므로 독립 원천으로 계산하지 않았다. DART 원문과 네이버증권 링크는 이번 단계에서 직접 확인하지 않았다. 이미지에는 실제 제품 사진 대신 일반 개념도를 사용한다. 기준일: 2026.12.26.
 
