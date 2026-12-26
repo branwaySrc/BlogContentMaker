@@ -5,5 +5,12 @@
     "url": "https://www.mk.co.kr/news/stock/12243136",
     "path": "contents/kr/2026-12-26-kospi-foreign-ownership-decline",
     "reason": "매일경제와 연합뉴스 본문 수치 일치하지만 동일 KRX 원천이며, 거래소 통계 화면에서 대상 날짜·기간 수치를 직접 조회하지 못함. 새 공식 자료 확보 필요."
+  },
+  {
+    "event_id": "samsung-micron-market-cap-comparison",
+    "title": "삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크론",
+    "url": "https://www.mk.co.kr/news/stock/12243168",
+    "path": "contents/kr/2026-12-26-samsung-micron-market-cap-comparison",
+    "reason": "12월 23일 삼성전자 보통주·우선주 합산 시총과 마이크론 시총의 동일 기준 비교를 공식 원문 또는 독립 원천 2곳으로 확인하지 못함. 삼성전자 및 마이크론 공식 영업실적은 확인했으나 회계기간도 다르므로 기사 비교 수치를 그대로 확정할 수 없음. 동일일 주식종류·환율·시총 원자료 확보 필요."
   }
 ]
