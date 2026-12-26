@@ -3,6 +3,7 @@ import {check,json,validateWorkflow,visualGate} from './checks.mjs';
 import {marketState,config,verifyInsight} from './research.mjs';
 import {isDeepStrictEqual} from 'node:util';
 
+check(!existsSync('.connector-partial'),'Fetch all files and run connector.mjs full before building');
 const entries = [];
 const rootState = json('workflow.json');
 const markets = Object.keys(rootState.markets);
