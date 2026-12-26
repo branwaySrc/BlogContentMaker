@@ -7,16 +7,40 @@
   ],
   "visual_references": [
     {
-      "id": "V02",
-      "source_url": "https://www.fadu.io/product/ssd-controllers/",
-      "image_url": null,
-      "status": "CAPTION_ONLY",
-      "checked_at": "2026-12-26T01:28:06.699Z",
-      "method": "open text",
-      "result_id": "turn979654view0",
-      "observed_features": null,
-      "intended_use": "제품 설명만 사용",
-      "rights_notes": "원본 이미지 미사용"
+      "id": "V03",
+      "result_id": "turn143045image0",
+      "source_url": "https://www.solidigm.com/products/data-center/d7/p5520.html",
+      "image_url": "https://www.solidigm.com/content/dam/solidigm/en/site/products/data-center/d7/p5520/thumbnails/P5520_Large_4.jpeg",
+      "observed_features": "금속 상하판과 녹색 PCB가 분리된 구조",
+      "status": "VISUAL_VERIFIED",
+      "checked_at": "2026-12-26T01:40:35.997Z",
+      "method": "image search returned pixels",
+      "intended_use": "일반 SSD 구조 모티브, 파두 실제 배치 아님",
+      "rights_notes": "원본 복제 및 재배포 금지"
+    },
+    {
+      "id": "V04",
+      "result_id": "turn143045image2",
+      "source_url": "https://hothardware.com/reviews/solidigm-d5-p5336-review-61tb-data-center-ssd",
+      "image_url": "https://images.hothardware.com/contentimages/article/3340/content/1x1_1200x1200_highres-solidigm-.d5-p5336-61tb-ssd.jpg",
+      "observed_features": "PCB 위 검은 패키지, 가장자리 커넥터",
+      "status": "VISUAL_VERIFIED",
+      "checked_at": "2026-12-26T01:40:35.997Z",
+      "method": "image search returned pixels",
+      "intended_use": "일반 SSD 구조 모티브, 파두 실제 배치 아님",
+      "rights_notes": "원본 복제 및 재배포 금지"
+    },
+    {
+      "id": "V05",
+      "result_id": "turn143045image3",
+      "source_url": "https://www.solidigm.com/products/data-center.html",
+      "image_url": "https://s7d9.scene7.com/is/image/Solidigm/solidigm-data-storage-solutions.-image?fmt=png-alpha",
+      "observed_features": "길쭉한 기판과 분리된 금속 외장",
+      "status": "VISUAL_VERIFIED",
+      "checked_at": "2026-12-26T01:40:35.997Z",
+      "method": "image search returned pixels",
+      "intended_use": "일반 SSD 구조 모티브, 파두 실제 배치 아님",
+      "rights_notes": "원본 복제 및 재배포 금지"
     }
   ],
   "images": [
@@ -50,7 +74,11 @@
       "visual_type": "technical illustration",
       "composition": "일반적인 구조만 표시, 실제 파두 제품 배치 아님",
       "motif": "독자적 정보 도형",
-      "reference_ids": [],
+      "reference_ids": [
+        "V03",
+        "V04",
+        "V05"
+      ],
       "fact_ids": [
         "F03"
       ],

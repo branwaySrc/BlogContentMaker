@@ -10,22 +10,22 @@
         {
           "url": "https://samara.kr/disclosure/20261224900125",
           "publisher": "사말아",
-          "result_id": "turn214729view0",
-          "evidence": "공시 전재 표: 47,239,216,640원, 92,419,333,233원, 51.11%, 기간, 외주생산, 선급금 없음, 취소 배상 조건",
+          "result_id": "turn366458view0",
+          "evidence": "공시 전재 92~120행: 계약금액, 매출액, 기간, 결제 및 취소 조건",
           "published": "2026-12-24",
-          "access": "FULL_TEXT",
-          "method": "open",
-          "checked_at": "2026-12-26T01:30:03.613Z"
+          "access": "RETURNED_BODY",
+          "method": "web",
+          "checked_at": "2026-12-26T01:40:35.997Z"
         },
         {
           "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411270",
           "publisher": "파이낸스투데이",
-          "result_id": "turn214729search3",
-          "evidence": "동일 공시 수치 및 납기 변경, 기존 동종 거래, 취소 조건",
+          "result_id": "turn366458search2",
+          "evidence": "동일 공시의 금액, 기간, 취소 조건 보도",
           "published": "2026-12-24",
           "access": "RETURNED_BODY",
-          "method": "search",
-          "checked_at": "2026-12-26T01:30:03.613Z"
+          "method": "web",
+          "checked_at": "2026-12-26T01:40:35.997Z"
         }
       ]
     },
@@ -38,22 +38,22 @@
         {
           "url": "https://samara.kr/disclosure/20261224900125",
           "publisher": "사말아",
-          "result_id": "turn214729view0",
-          "evidence": "공시 전재 표: 47,239,216,640원, 92,419,333,233원, 51.11%, 기간, 외주생산, 선급금 없음, 취소 배상 조건",
+          "result_id": "turn366458view0",
+          "evidence": "공시 전재 92~120행: 계약금액, 매출액, 기간, 결제 및 취소 조건",
           "published": "2026-12-24",
-          "access": "FULL_TEXT",
-          "method": "open",
-          "checked_at": "2026-12-26T01:30:03.613Z"
+          "access": "RETURNED_BODY",
+          "method": "web",
+          "checked_at": "2026-12-26T01:40:35.997Z"
         },
         {
           "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411270",
           "publisher": "파이낸스투데이",
-          "result_id": "turn214729search3",
-          "evidence": "동일 공시 수치 및 납기 변경, 기존 동종 거래, 취소 조건",
+          "result_id": "turn366458search2",
+          "evidence": "동일 공시의 금액, 기간, 취소 조건 보도",
           "published": "2026-12-24",
           "access": "RETURNED_BODY",
-          "method": "search",
-          "checked_at": "2026-12-26T01:30:03.613Z"
+          "method": "web",
+          "checked_at": "2026-12-26T01:40:35.997Z"
         }
       ]
     },
@@ -66,12 +66,12 @@
         {
           "url": "https://www.fadu.io/product/ssd-controllers/",
           "publisher": "FADU",
-          "result_id": "turn214729view1",
-          "evidence": "23~24행: 기업용 SSD 컨트롤러, AI 인프라, 성능·지연·전력 효율",
+          "result_id": "turn366458view1",
+          "evidence": "23~24행: AI 인프라용 기업 SSD 컨트롤러, 성능과 전력 효율",
           "published": null,
-          "access": "FULL_TEXT",
-          "method": "open",
-          "checked_at": "2026-12-26T01:30:03.613Z"
+          "access": "RETURNED_BODY",
+          "method": "web",
+          "checked_at": "2026-12-26T01:40:35.997Z"
         }
       ]
     },
@@ -84,22 +84,22 @@
         {
           "url": "https://samara.kr/disclosure/20261224900125",
           "publisher": "사말아",
-          "result_id": "turn214729view0",
-          "evidence": "공시 전재 표: 47,239,216,640원, 92,419,333,233원, 51.11%, 기간, 외주생산, 선급금 없음, 취소 배상 조건",
+          "result_id": "turn366458view0",
+          "evidence": "공시 전재 92~120행: 계약금액, 매출액, 기간, 결제 및 취소 조건",
           "published": "2026-12-24",
-          "access": "FULL_TEXT",
-          "method": "open",
-          "checked_at": "2026-12-26T01:30:03.613Z"
+          "access": "RETURNED_BODY",
+          "method": "web",
+          "checked_at": "2026-12-26T01:40:35.997Z"
         },
         {
           "url": "https://www.hankyung.com/article/202612240792i",
           "publisher": "한국경제",
-          "result_id": "turn214729search4",
-          "evidence": "공시 누적 수주 5000억원 초과 보도; 사말아 집계와 상이",
+          "result_id": "turn366458search6",
+          "evidence": "공시 기준 누적 5000억원 초과 보도; 사말아 4967억원 집계와 차이",
           "published": "2026-12-24",
           "access": "RETURNED_BODY",
-          "method": "search",
-          "checked_at": "2026-12-26T01:30:03.613Z"
+          "method": "web",
+          "checked_at": "2026-12-26T01:40:35.997Z"
         }
       ]
     },
@@ -112,22 +112,22 @@
         {
           "url": "https://samara.kr/disclosure/20261224900125",
           "publisher": "사말아",
-          "result_id": "turn214729view0",
-          "evidence": "공시 전재 표: 47,239,216,640원, 92,419,333,233원, 51.11%, 기간, 외주생산, 선급금 없음, 취소 배상 조건",
+          "result_id": "turn366458view0",
+          "evidence": "공시 전재 92~120행: 계약금액, 매출액, 기간, 결제 및 취소 조건",
           "published": "2026-12-24",
-          "access": "FULL_TEXT",
-          "method": "open",
-          "checked_at": "2026-12-26T01:30:03.613Z"
+          "access": "RETURNED_BODY",
+          "method": "web",
+          "checked_at": "2026-12-26T01:40:35.997Z"
         },
         {
           "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411270",
           "publisher": "파이낸스투데이",
-          "result_id": "turn214729search3",
-          "evidence": "동일 공시 수치 및 납기 변경, 기존 동종 거래, 취소 조건",
+          "result_id": "turn366458search2",
+          "evidence": "동일 공시의 금액, 기간, 취소 조건 보도",
           "published": "2026-12-24",
           "access": "RETURNED_BODY",
-          "method": "search",
-          "checked_at": "2026-12-26T01:30:03.613Z"
+          "method": "web",
+          "checked_at": "2026-12-26T01:40:35.997Z"
         }
       ]
     },
@@ -140,44 +140,68 @@
         {
           "url": "https://samara.kr/disclosure/20261224900125",
           "publisher": "사말아",
-          "result_id": "turn214729view0",
-          "evidence": "공시 전재 표: 47,239,216,640원, 92,419,333,233원, 51.11%, 기간, 외주생산, 선급금 없음, 취소 배상 조건",
+          "result_id": "turn366458view0",
+          "evidence": "공시 전재 92~120행: 계약금액, 매출액, 기간, 결제 및 취소 조건",
           "published": "2026-12-24",
-          "access": "FULL_TEXT",
-          "method": "open",
-          "checked_at": "2026-12-26T01:30:03.613Z"
+          "access": "RETURNED_BODY",
+          "method": "web",
+          "checked_at": "2026-12-26T01:40:35.997Z"
         },
         {
           "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411270",
           "publisher": "파이낸스투데이",
-          "result_id": "turn214729search3",
-          "evidence": "동일 공시 수치 및 납기 변경, 기존 동종 거래, 취소 조건",
+          "result_id": "turn366458search2",
+          "evidence": "동일 공시의 금액, 기간, 취소 조건 보도",
           "published": "2026-12-24",
           "access": "RETURNED_BODY",
-          "method": "search",
-          "checked_at": "2026-12-26T01:30:03.613Z"
+          "method": "web",
+          "checked_at": "2026-12-26T01:40:35.997Z"
         }
       ]
     }
   ],
   "visuals": [
     {
-      "id": "V02",
-      "source_url": "https://www.fadu.io/product/ssd-controllers/",
-      "image_url": null,
-      "status": "CAPTION_ONLY",
-      "checked_at": "2026-12-26T01:28:06.699Z",
-      "method": "open text",
-      "result_id": "turn979654view0",
-      "observed_features": null,
-      "intended_use": "제품 설명만 사용",
-      "rights_notes": "원본 이미지 미사용"
+      "id": "V03",
+      "result_id": "turn143045image0",
+      "source_url": "https://www.solidigm.com/products/data-center/d7/p5520.html",
+      "image_url": "https://www.solidigm.com/content/dam/solidigm/en/site/products/data-center/d7/p5520/thumbnails/P5520_Large_4.jpeg",
+      "observed_features": "금속 상하판과 녹색 PCB가 분리된 구조",
+      "status": "VISUAL_VERIFIED",
+      "checked_at": "2026-12-26T01:40:35.997Z",
+      "method": "image search returned pixels",
+      "intended_use": "일반 SSD 구조 모티브, 파두 실제 배치 아님",
+      "rights_notes": "원본 복제 및 재배포 금지"
+    },
+    {
+      "id": "V04",
+      "result_id": "turn143045image2",
+      "source_url": "https://hothardware.com/reviews/solidigm-d5-p5336-review-61tb-data-center-ssd",
+      "image_url": "https://images.hothardware.com/contentimages/article/3340/content/1x1_1200x1200_highres-solidigm-.d5-p5336-61tb-ssd.jpg",
+      "observed_features": "PCB 위 검은 패키지, 가장자리 커넥터",
+      "status": "VISUAL_VERIFIED",
+      "checked_at": "2026-12-26T01:40:35.997Z",
+      "method": "image search returned pixels",
+      "intended_use": "일반 SSD 구조 모티브, 파두 실제 배치 아님",
+      "rights_notes": "원본 복제 및 재배포 금지"
+    },
+    {
+      "id": "V05",
+      "result_id": "turn143045image3",
+      "source_url": "https://www.solidigm.com/products/data-center.html",
+      "image_url": "https://s7d9.scene7.com/is/image/Solidigm/solidigm-data-storage-solutions.-image?fmt=png-alpha",
+      "observed_features": "길쭉한 기판과 분리된 금속 외장",
+      "status": "VISUAL_VERIFIED",
+      "checked_at": "2026-12-26T01:40:35.997Z",
+      "method": "image search returned pixels",
+      "intended_use": "일반 SSD 구조 모티브, 파두 실제 배치 아님",
+      "rights_notes": "원본 복제 및 재배포 금지"
     }
   ],
   "gate": {
     "stage": 2,
     "status": "PASS",
-    "checked_at": "2026-12-26T01:30:03.613Z",
+    "checked_at": "2026-12-26T01:40:35.997Z",
     "blockers": [],
     "limitations": [
       "공시 전재 사용, DART 직접 열람 미실행",
@@ -192,56 +216,13 @@
     {
       "status": "completed",
       "attempts": [
-        {
-          "result_id": "turn318518search4",
-          "outcome": "RETURNED_BODY"
-        },
-        {
-          "result_id": "turn318518search3",
-          "outcome": "RETURNED_BODY"
-        },
-        {
-          "result_id": "turn318518view0",
-          "outcome": "FULL_TEXT"
-        },
-        {
-          "result_id": "turn318518search2",
-          "outcome": "RETURNED_BODY"
-        },
-        {
-          "result_id": "turn318518search5",
-          "outcome": "RETURNED_BODY"
-        }
+        "turn366458view0",
+        "turn366458view1",
+        "turn366458search2",
+        "turn366458search6"
       ],
       "changes": [
-        "기존 근거를 이번 실제 조회 결과로 교체",
-        "취소 조건 추가",
-        "미확인 링크 및 이미지 제외"
-      ]
-    },
-    {
-      "status": "completed",
-      "attempts": [
-        "turn122700view0",
-        "turn122700search1",
-        "turn979654view0",
-        "turn122700search3"
-      ],
-      "changes": [
-        "실제 조회 근거 갱신",
-        "접근 불가 FA저널 제외"
-      ]
-    },
-    {
-      "status": "completed",
-      "attempts": [
-        "turn214729view0",
-        "turn214729search3",
-        "turn214729view1",
-        "turn214729search4"
-      ],
-      "changes": [
-        "실제 반환 본문과 기존 주장 일치 확인; 식별자 갱신만 수행"
+        "기존 재현 불가 근거 기록을 실제 반환 자료로 교체"
       ]
     }
   ]
