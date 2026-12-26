@@ -30,6 +30,15 @@
       "outputs": [
         "images/*.svg"
       ]
+    },
+    {
+      "id": 4,
+      "task": "svg_visual_refinement_and_quality_gate",
+      "checked": false,
+      "outputs": [
+        "images/*.svg",
+        "image-review.json"
+      ]
     }
   ],
   "cycle": {
@@ -38,5 +47,6 @@
     "timezone": "Asia/Seoul",
     "preserve_completed_content": true,
     "allow_multiple_per_day": true
-  }
+  },
+  "schema_version": 2
 }

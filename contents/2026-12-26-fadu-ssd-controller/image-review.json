@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "status": "pending",
+  "images": [],
+  "gate": {
+    "status": "BLOCKED",
+    "blockers": [
+      "Stage 4 not executed"
+    ]
+  }
+}

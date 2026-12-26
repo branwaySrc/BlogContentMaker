@@ -65,16 +65,24 @@
 - Stage 2의 확정 원고와 image-prompts.json을 읽고 계획된 SVG만 공통 디자인 규격으로 제작하여 active_content/images/에 저장한다. 이관 건의 기존 SVG는 필요한 수정이 없는 경우 재사용한다.
 - content.md, final.md, index.html의 지정 위치에 상대 이미지 경로를 연결한다. HTML의 SVG 원본 링크는 target="_blank" 및 rel="noopener noreferrer"를 사용한다. image-prompts.json 상태를 generated로 갱신한다.
 - 이미지가 불필요한 경우 빈 계획을 허용하고 images/ 디렉터리의 보존용 .gitkeep을 저장한다.
-- 별도 SVG 검증, 렌더링, 사실 재검수, 원고 재작성, 추가 패키징 단계는 실행하지 않는다. 제작·저장·연결 및 상태 사본 저장 후 Stage 3을 완료하고 아래 배포 절차를 수행한 뒤 종료한다.
+- Stage 3은 기본 SVG 제작·저장·연결 후 종료한다. 렌더링 및 고도화는 Stage 4에서 수행하며 이 단계에서는 배포하지 않는다.
 - 모든 단계는 별도 승인 없이 GitHub에 즉시 반영한다. 기존 Vercel 아카이브는 모든 단계 완료 후에만 노출한다.
+
+## Stage 4 실행 프롬프트: SVG Visual Refinement
+- Stage 3은 초안 SVG 제작 및 연결까지만 수행하고 배포하지 않는다. 모든 신규 SVG에서 INDUSTRY BRIEF, 기업명 분류 배너, 반복적인 상단 카테고리 문구를 제거한다. 내용 제목과 필요한 출처는 유지한다. 흰색 #FFFFFF 배경, 1600×900 규격 유지.
+- 이미지마다 추가 레퍼런스 3~5개를 목표로 공식 제품 사진, 기술 문서, 분해도, 단면도, 산업 설비 및 전문 데이터 시각화를 조사한다. 실제 픽셀을 관찰한 자료만 형태 모티브로 활용하고 URL, 조회 결과, 관찰 특징, 적용 요소, 권리 제한을 기록한다. 수량 강제 및 허위 관찰 금지. 실패 시 최대 2회 대체 탐색 후 검증된 일반 개념도로 제한한다.
+- 기존 SVG와 개선 SVG를 실제 렌더링하여 비교한다. 제품 구조, 부품 관계, 공간 배치, 데이터 흐름, 선 굵기, 여백, 가독성을 검토하고 정보 유형에 따라 분해도·단면도·부분 확대·아이소메트릭·에디토리얼 차트를 선택한다. 장식만 추가하지 않는다. 원본 복제 금지, 미확인 실제 구조는 개념도 명시. 기존 확정 사실과 수치 변경 금지. 근거가 확인되지 않으면 Evidence Gate 복구 또는 중단한다.
+- image-review.json에 schema_version:1, status, images 배열(각 id, relative_path, references, before_scores, after_scores, changes, render_checks, blockers), gate를 저장한다. 평가 배점은 기술 정확성25, 구조적 구체성25, 정보 전달력20, 시각 완성도15, 레퍼런스 활용10, 디자인 일관성5. 이미지별 85점 이상, 개선 후 점수 상승 및 실제 렌더링 확인을 요구한다. 이미 우수한 초안은 근거를 기록하고 동점 유지 허용. 사실 오류, 잘림, 겹침, 깨진 링크, 흰색 배경 위반은 점수와 무관하게 실패. 최대 개선 2회. 렌더링 도구가 없으면 BLOCKED로 기록하고 완료 금지. 빈 이미지 계획은 명시적 사유와 빈 images 배열로 허용.
+- gate.status는 실제 검수 통과 시에만 PASS, 그 외 BLOCKED. 각 이미지의 after_scores는 6개 항목의 숫자 배열, render_checks는 {before:true,after:true,passed:true} 형식으로 기록한다. 점수는 평가자의 판단이며 객관적 측정으로 주장하지 않는다. evidence.json 및 image-prompts.json의 실제 참조와 일치시킨다.
+- 기존 SVG 파일명과 링크를 유지하고 개선 SVG, 검수 기록, 계획 및 근거 변경, 양쪽 workflow 상태를 단일 커밋으로 저장한다. Stage 4 완료 후에만 production 배포한다. 기존 3단계 완료 콘텐츠는 보존한다. 예외로 사용자 승인된 파두 콘텐츠만 Stage 4 테스트 대상으로 이관한다. 이관 중 기존 운영 배포는 유지하고 새 배포는 검수 통과 후 수행한다.
 
 ## 정식 운영
 - 루트 workflow.json은 현재 제작 건의 상태를 관리한다. active_content가 null이면 Stage 1에서 주제에 맞는 고유한 contents/YYYY-MM-DD-slug 경로를 선정하고 기록한다. 기본 주제는 workflow.json의 topic을 따른다.
 - Stage 1은 최신 헤드라인 조사, 출처 및 날짜 검증, 관련 기업과 종목 링크 확인, research.json 저장을 수행한다.
-- Stage 2는 상세 원고, 사실·출처·링크 최종 검수, 이미지 위치 지정 및 최종 패키징을 통합 수행한다. Stage 3은 SVG 제작·저장·연결 및 기존 배포 절차를 수행하고 종료한다.
+- Stage 2는 상세 원고, 사실·출처·링크 최종 검수, 이미지 위치 지정 및 최종 패키징을 통합 수행한다. Stage 3은 기본 SVG 제작·저장·연결, Stage 4는 시각 고도화·검수 및 배포를 수행한다.
 - 각 단계의 산출물은 active_content 경로 아래 저장한다. 정식 운영에서는 drafts/ 대신 해당 경로의 content.md를 초안으로 사용한다. metadata.json에는 date, title, test:false를 포함한다.
 - 단계 완료 시 해당 콘텐츠 디렉터리에도 workflow.json 상태 사본을 저장한다. 루트 상태는 실제 산출물과 사본 저장이 확인된 뒤 갱신한다. 모든 단계 완료 후에는 다음 `run content` 호출까지 완료 상태를 유지한다.
-- 완성된 HTML은 기존 Vercel Git 연동 빌드의 아카이브 대상이며 Stage 3까지 완료된 경우에만 노출된다. 공개 저장소 및 자동 배포에 적합한 자료만 저장하며 네이버 블로그 발행은 별도 작업이다.
+- 완성된 HTML은 기존 Vercel Git 연동 빌드의 아카이브 대상이며 신규 4단계 제작은 Stage 4까지 완료된 경우에만 노출된다. 공개 저장소 및 자동 배포에 적합한 자료만 저장하며 네이버 블로그 발행은 별도 작업이다.
 - tests/는 기존 비교용 자료로 보존한다. 정식 제작에서 테스트 자료를 수정하지 않는다.
 
 ## 자동 순환 규칙
@@ -91,6 +99,6 @@
 ## GitHub 커밋 및 Vercel 배포 규칙
 - 단계별 산출물과 루트 및 콘텐츠 workflow.json을 하나의 Git tree/commit으로 저장하고 main을 비강제 expected_sha 조건으로 갱신한다. 개별 파일 커밋 금지. 신규 순환 초기화도 Stage 1 커밋에 통합한다.
 - 저장 전 최신 main HEAD를 확인하고 저장 후 HEAD 및 산출물을 확인한다. 충돌 시 중단한다.
-- vercel.json의 git.deploymentEnabled=false로 자동 Git 배포를 차단한다. Stage 1/2는 배포를 요청하지 않는다. Stage 3 완료 후 지정된 운영 프로젝트에 정확한 main 커밋 SHA의 production 배포가 있는지 확인하고, 없으면 요청한다. 동일 SHA의 기존 배포를 먼저 조회하여 중복 요청을 피한다.
+- vercel.json의 git.deploymentEnabled=false로 자동 Git 배포를 차단한다. Stage 1~3은 배포를 요청하지 않는다. Stage 4 완료 후 지정된 운영 프로젝트에 정확한 main 커밋 SHA의 production 배포가 있는지 확인하고, 없으면 요청한다. 동일 SHA의 기존 배포를 먼저 조회하여 중복 요청을 피한다.
 - 운영 프로젝트는 blogcontentmaker (prj_R67PU4oE2QyNrJzjqwyZq9v3qze2), team_9pqrrqkFXpmTY9vGpTrBxWBd 로 고정한다. 다른 프로젝트에 배포하지 않는다. 배포 상태 READY 및 커밋 SHA와 production 대상 일치를 확인한다. ERROR/CANCELED/권한/한도 문제는 보고하고 다음 run content에서 배포부터 재시도한다. 진행 중이면 중복 배포하지 않는다. 제작 완료와 배포 완료를 구분한다.
-- 실제 사이트 표시 확인은 사용자가 수행한다. 브라우저 렌더링 및 공개 URL 확인은 수행하지 않는다. 네이버 발행은 별도다.
+- 실제 사이트 표시 확인은 사용자가 수행한다. 공개 사이트 브라우저 확인은 수행하지 않는다. Stage 4의 SVG 자체 렌더링은 필수다. 네이버 발행은 별도다.
