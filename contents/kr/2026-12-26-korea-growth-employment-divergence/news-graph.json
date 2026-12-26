@@ -1,0 +1,26 @@
+{
+  "root": "korea-growth-employment-divergence",
+  "nodes": [
+    {
+      "id": "N1",
+      "parent": "korea-growth-employment-divergence",
+      "relation": "CONFIRMS",
+      "fact_id": "F5",
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156793960",
+      "summary": "월간 업종별 고용 증가와 감소가 동시에 관찰되어 성장의 전달이 균일하지 않음을 보여준다. 연간 전망과 직접 동일시하지 않는다."
+    },
+    {
+      "id": "N2",
+      "parent": "korea-growth-employment-divergence",
+      "relation": "RISKS",
+      "fact_id": "F4",
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156789757",
+      "summary": "AI 인프라 투자 의존에 따른 성장률 변동성과 수요 확대에 따른 상방 가능성 모두 존재한다."
+    }
+  ],
+  "counter_search": {
+    "query": "2026 한국 반도체 성장 고용 내수 파급 2027 전망 위험 AI 투자 KDI 2026 11월",
+    "result": "KDI는 2027년 고용 개선과 AI 수요 확대에 따른 성장률 상회 가능성도 제시했다. 따라서 고용 격차의 영구화나 성장 둔화를 단정할 수 없다.",
+    "node": "N2"
+  }
+}

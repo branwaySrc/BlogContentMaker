@@ -1,13 +1,13 @@
 [
   {
-    "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
-    "url": "https://www.mk.co.kr/news/stock/12243088",
-    "published_at": "2026-12-26T06:35:00+09:00",
-    "event_id": "kosdaq-market-reform-delay",
-    "reason": "시장 개편 지연과 자금 배분 변화가 혁신기업의 성장자금 조달에 영향을 줄 수 있다.",
+    "title": "올 경제 3.8% 성장해도 고용창출 뚝",
+    "url": "https://www.mk.co.kr/news/economy/12243035",
+    "published_at": "2026-12-25T17:34:00+09:00",
+    "event_id": "korea-growth-employment-divergence",
+    "reason": "반도체 중심 성장과 고용·내수 격차가 업종별 매출 및 투자 환경에 영향을 준다.",
     "ratings": {
       "impact": 5,
-      "scale": 4,
+      "scale": 5,
       "connections": 5,
       "credibility": 4,
       "novelty": 5,
@@ -19,59 +19,59 @@
     "url": "https://www.mk.co.kr/news/stock/12243148",
     "published_at": "2026-12-26T11:06:00+09:00",
     "event_id": "kospi-2027-domestic-forecast",
-    "reason": "반도체 실적과 가치평가 가정 변화가 증시 기대에 영향을 준다.",
+    "reason": "증권사 이익 및 가치평가 가정 변화가 시장 기대에 영향을 준다.",
     "ratings": {
       "impact": 5,
       "scale": 4,
       "connections": 5,
       "credibility": 4,
-      "novelty": 3,
+      "novelty": 2,
+      "continuity": 3
+    }
+  },
+  {
+    "title": "이제 ETF도 안 사는 개미들…순매수액 연초 10분의 1로 떨어졌다",
+    "url": "https://www.mk.co.kr/news/stock/12243076",
+    "published_at": "2026-12-25T22:06:00+09:00",
+    "event_id": "retail-etf-net-buying-slowdown",
+    "reason": "개인투자자의 ETF 매수 둔화가 증시 수급에 영향을 줄 수 있다.",
+    "ratings": {
+      "impact": 4,
+      "scale": 4,
+      "connections": 4,
+      "credibility": 4,
+      "novelty": 4,
       "continuity": 4
     }
   },
   {
-    "title": "4년간 안 오른 가정용 전기료, 인상 검토…식당·카페 등 일반용은 제외",
-    "url": "https://www.mk.co.kr/news/economy/12242792",
-    "published_at": "2026-12-25T14:10:00+09:00",
-    "event_id": "kepco-household-tariff-review",
-    "reason": "전기료 검토는 한전 재무구조와 가계 부담, 전력망 투자에 영향을 줄 수 있다.",
+    "title": "공공기관 2차 이전 발표했지만 지원법 늦어져 '고용공백' 우려",
+    "url": "https://www.mk.co.kr/news/economy/12242997",
+    "published_at": "2026-12-25T17:15:00+09:00",
+    "event_id": "public-institution-relocation-employment-gap",
+    "reason": "지방 이전과 지역 고용 지원 간 시차가 지역경제에 영향을 줄 수 있다.",
     "ratings": {
-      "impact": 5,
-      "scale": 5,
-      "connections": 5,
+      "impact": 4,
+      "scale": 4,
+      "connections": 4,
       "credibility": 4,
       "novelty": 4,
       "continuity": 5
     }
   },
   {
-    "title": "주식도 ETF도 개미 발길 끊겼네",
-    "url": "https://www.mk.co.kr/news/stock/12242959",
-    "published_at": "2026-12-25T17:09:00+09:00",
-    "event_id": "retail-etf-net-buying-slowdown",
-    "reason": "개인 ETF 순매수 둔화가 시장 수급에 영향을 줄 수 있다.",
+    "title": "HRCap, AI 채용 엔진 美 특허 따냈다",
+    "url": "https://www.mk.co.kr/news/economy/12243072",
+    "published_at": "2026-12-25T21:51:00+09:00",
+    "event_id": "hrcap-ai-recruiting-patent",
+    "reason": "채용 AI의 투명성 기술이 인사 서비스 시장에 영향을 줄 수 있다.",
     "ratings": {
-      "impact": 4,
-      "scale": 4,
-      "connections": 4,
-      "credibility": 4,
-      "novelty": 3,
-      "continuity": 3
-    }
-  },
-  {
-    "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
-    "url": "https://www.mk.co.kr/news/stock/12243092",
-    "published_at": "2026-12-26T07:02:00+09:00",
-    "event_id": "kosdaq-year-end-seasonality",
-    "reason": "계절성과 반도체 설비투자에 따른 중소형주 수급 전망이다.",
-    "ratings": {
-      "impact": 3,
+      "impact": 2,
       "scale": 2,
-      "connections": 4,
-      "credibility": 4,
-      "novelty": 3,
-      "continuity": 2
+      "connections": 3,
+      "credibility": 3,
+      "novelty": 4,
+      "continuity": 3
     }
   }
 ]

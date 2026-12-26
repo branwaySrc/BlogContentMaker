@@ -1,6 +1,6 @@
 {
   "mode": "production",
-  "active_content": "contents/kr/2026-12-26-kosdaq-market-reform-delay",
+  "active_content": "contents/kr/2026-12-26-korea-growth-employment-divergence",
   "topic": "주식 및 산업 관련 주요 헤드라인",
   "stages": [
     {
@@ -19,7 +19,7 @@
     {
       "id": 2,
       "task": "write_package_and_lock_evidence",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "content.md",
         "image-prompts.json",
@@ -33,7 +33,7 @@
     {
       "id": 3,
       "task": "svg_refine_review_and_deploy",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "images/*.svg",
         "image-review.json"
@@ -52,13 +52,5 @@
   "release": {
     "command": "commands/03-svg/deploy.md"
   },
-  "market": "kr",
-  "editorial_blobs": {
-    "content.md": "db5521833d25ac26c5b4f0df6cb9c509f95ba462",
-    "final.md": "2a3357ac1b88fc3dbb5b3f5d9a7c76c68cf859ab",
-    "index.html": "7d73f7715e6dad9fc0c382fd4e63d939ca1088c1",
-    "image-prompts.json": "79ca67201428380a38595f70514f927e0483488e",
-    "metadata.json": "2aa32bf9c37ce784494282bdfc7dec7c0987c8cf",
-    "evidence.json": "d0e8e20cc7cff101df849a870328e058abfb1a93"
-  }
+  "market": "kr"
 }

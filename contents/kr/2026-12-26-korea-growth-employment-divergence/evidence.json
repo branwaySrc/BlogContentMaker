@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "정부는 2026년 실질 GDP 성장률 3.8%, 2027년 3.9%를 전망했다. 이는 확정 실적이 아니다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "primary",
+          "origin": "mk-growth-employment-analysis-20261225",
+          "url": "https://www.mk.co.kr/news/economy/12243035",
+          "publisher": "매일경제",
+          "published": "2026-12-25T17:34:00+09:00",
+          "checked_at": "2026-12-26T14:12:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "2026년 성장률 3.8% 전망, 성장률 1%p당 취업자 증가폭 약 3.2만명 추산, 2027년 3.9% 및 22만명 전망 보도.",
+          "result_id": "turn201235view4"
+        },
+        {
+          "role": "official",
+          "origin": "government-2027-economic-policy",
+          "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156794975",
+          "publisher": "재정경제부 관계부처 합동브리핑",
+          "published": "2026-12-22",
+          "checked_at": "2026-12-26T14:12:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "2026년 3.8%, 2027년 3.9% 성장 및 내년 일자리 22만 증가 전망; 반도체 집중과 내수 파급 한계 설명.",
+          "result_id": "turn809155view0"
+        },
+        {
+          "role": "secondary",
+          "origin": "government-2027-economic-policy",
+          "url": "https://www.yna.co.kr/view/AKR20261221126900002?section=economy/all",
+          "publisher": "연합뉴스",
+          "published": "2026-12-22T10:29:00+09:00",
+          "checked_at": "2026-12-26T14:12:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "정부 전망 2026년 취업자 12만명 증가, 2027년 22만명 증가, 민간소비 개선 전망과 제약 요인 보도.",
+          "result_id": "turn809155view1"
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "claim": "2026년 취업자 증가폭 전망 12만명과 실질 성장률 전망 3.8%를 단순 나누면 성장률 1%p당 약 3.16만명이다. 매일경제의 약 3.2만명 추산과 일치한다. 고용탄력성이나 인과적 고용 효과는 아니다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "primary",
+          "origin": "mk-growth-employment-analysis-20261225",
+          "url": "https://www.mk.co.kr/news/economy/12243035",
+          "publisher": "매일경제",
+          "published": "2026-12-25T17:34:00+09:00",
+          "checked_at": "2026-12-26T14:12:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "2026년 성장률 3.8% 전망, 성장률 1%p당 취업자 증가폭 약 3.2만명 추산, 2027년 3.9% 및 22만명 전망 보도.",
+          "result_id": "turn201235view4"
+        },
+        {
+          "role": "official",
+          "origin": "kdi-2026-h2-economic-outlook",
+          "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156789757",
+          "publisher": "한국개발연구원(KDI)",
+          "published": "2026-11-18",
+          "checked_at": "2026-12-26T14:12:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "2026년 성장률 3.8%, 취업자 증가 12만명; 2027년 3.9%, 20만명 전망. AI 투자 축소 하방·수요 확대 상방 위험 제시.",
+          "result_id": "turn466281view0"
+        },
+        {
+          "role": "secondary",
+          "origin": "government-2027-economic-policy",
+          "url": "https://www.yna.co.kr/view/AKR20261221126900002?section=economy/all",
+          "publisher": "연합뉴스",
+          "published": "2026-12-22T10:29:00+09:00",
+          "checked_at": "2026-12-26T14:12:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "정부 전망 2026년 취업자 12만명 증가, 2027년 22만명 증가, 민간소비 개선 전망과 제약 요인 보도.",
+          "result_id": "turn809155view1"
+        }
+      ]
+    },
+    {
+      "id": "F3",
+      "claim": "2027년 정부는 취업자 22만명 증가, KDI는 약 20만명 증가를 전망했다. 동일한 3.9% 성장률 전망에도 취업자 증가폭 전망은 다르다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "official",
+          "origin": "government-2027-economic-policy",
+          "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156794975",
+          "publisher": "재정경제부 관계부처 합동브리핑",
+          "published": "2026-12-22",
+          "checked_at": "2026-12-26T14:12:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "2026년 3.8%, 2027년 3.9% 성장 및 내년 일자리 22만 증가 전망; 반도체 집중과 내수 파급 한계 설명.",
+          "result_id": "turn809155view0"
+        },
+        {
+          "role": "official",
+          "origin": "kdi-2026-h2-economic-outlook",
+          "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156789757",
+          "publisher": "한국개발연구원(KDI)",
+          "published": "2026-11-18",
+          "checked_at": "2026-12-26T14:12:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "2026년 성장률 3.8%, 취업자 증가 12만명; 2027년 3.9%, 20만명 전망. AI 투자 축소 하방·수요 확대 상방 위험 제시.",
+          "result_id": "turn466281view0"
+        },
+        {
+          "role": "secondary",
+          "origin": "government-2027-economic-policy",
+          "url": "https://www.yna.co.kr/view/AKR20261221126900002?section=economy/all",
+          "publisher": "연합뉴스",
+          "published": "2026-12-22T10:29:00+09:00",
+          "checked_at": "2026-12-26T14:12:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "정부 전망 2026년 취업자 12만명 증가, 2027년 22만명 증가, 민간소비 개선 전망과 제약 요인 보도.",
+          "result_id": "turn809155view1"
+        }
+      ]
+    },
+    {
+      "id": "F4",
+      "claim": "정부는 반도체 등 일부 부문에 성장 성과가 집중된 점을 지적했고, KDI는 글로벌 AI 인프라 투자 축소와 반대로 수요·공급의 예상보다 빠른 확대를 성장률 하방·상방 요인으로 제시했다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "official",
+          "origin": "government-2027-economic-policy",
+          "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156794975",
+          "publisher": "재정경제부 관계부처 합동브리핑",
+          "published": "2026-12-22",
+          "checked_at": "2026-12-26T14:12:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "2026년 3.8%, 2027년 3.9% 성장 및 내년 일자리 22만 증가 전망; 반도체 집중과 내수 파급 한계 설명.",
+          "result_id": "turn809155view0"
+        },
+        {
+          "role": "official",
+          "origin": "kdi-2026-h2-economic-outlook",
+          "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156789757",
+          "publisher": "한국개발연구원(KDI)",
+          "published": "2026-11-18",
+          "checked_at": "2026-12-26T14:12:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "2026년 성장률 3.8%, 취업자 증가 12만명; 2027년 3.9%, 20만명 전망. AI 투자 축소 하방·수요 확대 상방 위험 제시.",
+          "result_id": "turn466281view0"
+        }
+      ]
+    },
+    {
+      "id": "F5",
+      "claim": "2026년 11월 취업자는 전년동월 대비 9.4만명 증가했다. 보건·사회복지 +23만명, 전문과학기술 +6.5만명, 건설 -5.9만명, 숙박음식 -5.7만명으로 업종별 방향이 달랐다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "related",
+          "origin": "national-data-employment-202611",
+          "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156793960",
+          "publisher": "국가데이터처",
+          "published": "2026-12-16",
+          "checked_at": "2026-12-26T14:12:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "11월 취업자 전년동월 대비 9.4만명 증가. 보건복지 +23만, 전문과학기술 +6.5만, 건설 -5.9만, 숙박음식 -5.7만; 청년 고용률 43.2%(-1.1%p).",
+          "result_id": "turn466281view1"
+        }
+      ]
+    },
+    {
+      "id": "F6",
+      "claim": "2026년 11월 청년층 고용률은 43.2%로 전년동월보다 1.1%p 낮았으나 15~64세 고용률은 70.5%로 0.3%p 높았다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "related",
+          "origin": "national-data-employment-202611",
+          "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156793960",
+          "publisher": "국가데이터처",
+          "published": "2026-12-16",
+          "checked_at": "2026-12-26T14:12:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "11월 취업자 전년동월 대비 9.4만명 증가. 보건복지 +23만, 전문과학기술 +6.5만, 건설 -5.9만, 숙박음식 -5.7만; 청년 고용률 43.2%(-1.1%p).",
+          "result_id": "turn466281view1"
+        }
+      ]
+    }
+  ],
+  "visuals": [],
+  "recovery": [],
+  "gate": {
+    "stage": 1,
+    "status": "PASS",
+    "checked_at": "2026-12-26T14:12:00+09:00",
+    "blockers": []
+  }
+}
