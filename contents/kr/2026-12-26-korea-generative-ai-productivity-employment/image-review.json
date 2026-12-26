@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "images": [
+    {
+      "id": "gdp-scenarios",
+      "relative_path": "images/gdp-scenarios.svg",
+      "references": [],
+      "before_scores": [],
+      "after_scores": [],
+      "changes": [
+        "공통 0~7% 축과 직접 수치 라벨 적용",
+        "총요소생산성 별도 주석"
+      ],
+      "render_checks": {
+        "before": false,
+        "after": false,
+        "passed": false
+      },
+      "review_skipped": true,
+      "blockers": []
+    },
+    {
+      "id": "productivity-employment",
+      "relative_path": "images/productivity-employment.svg",
+      "references": [],
+      "before_scores": [],
+      "after_scores": [],
+      "changes": [
+        "기업 생산성과 거시 고용의 독립 축 구성",
+        "회귀 추정 한계 명시"
+      ],
+      "render_checks": {
+        "before": false,
+        "after": false,
+        "passed": false
+      },
+      "review_skipped": true,
+      "blockers": []
+    },
+    {
+      "id": "industry-employment",
+      "relative_path": "images/industry-employment.svg",
+      "references": [],
+      "before_scores": [],
+      "after_scores": [],
+      "changes": [
+        "동일 축으로 증가·감소 표시",
+        "제조업 수치 확대 없이 직접 표기"
+      ],
+      "render_checks": {
+        "before": false,
+        "after": false,
+        "passed": false
+      },
+      "review_skipped": true,
+      "blockers": []
+    },
+    {
+      "id": "domestic-value-chain",
+      "relative_path": "images/domestic-value-chain.svg",
+      "references": [],
+      "before_scores": [],
+      "after_scores": [],
+      "changes": [
+        "국내외 공급 흐름 및 조건부 고용 방향 표시",
+        "수요 위축 위험 경로 분리"
+      ],
+      "render_checks": {
+        "before": false,
+        "after": false,
+        "passed": false
+      },
+      "review_skipped": true,
+      "blockers": []
+    }
+  ],
+  "gate": {
+    "status": "PASS",
+    "blockers": []
+  }
+}
