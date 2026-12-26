@@ -1,0 +1,77 @@
+[
+  {
+    "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
+    "url": "https://www.mk.co.kr/news/stock/12243136",
+    "published_at": "2026-12-26T10:27:00+09:00",
+    "event_id": "kospi-foreign-ownership-decline",
+    "reason": "외국인 매도 집중이 반도체와 지수 수급에 영향을 준다.",
+    "ratings": {
+      "impact": 5,
+      "scale": 5,
+      "connections": 5,
+      "credibility": 4,
+      "novelty": 4,
+      "continuity": 4
+    }
+  },
+  {
+    "title": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
+    "url": "https://www.mk.co.kr/news/stock/12243148",
+    "published_at": "2026-12-26T11:06:00+09:00",
+    "event_id": "kospi-2027-domestic-forecast",
+    "reason": "이익과 밸류에이션 전망 변화가 시장 기대에 영향을 준다.",
+    "ratings": {
+      "impact": 5,
+      "scale": 4,
+      "connections": 5,
+      "credibility": 4,
+      "novelty": 3,
+      "continuity": 4
+    }
+  },
+  {
+    "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
+    "url": "https://www.mk.co.kr/news/stock/12243088",
+    "published_at": "2026-12-26T06:35:00+09:00",
+    "event_id": "kosdaq-market-reform-delay",
+    "reason": "시장 개편 지연이 혁신기업 자금조달에 영향을 준다.",
+    "ratings": {
+      "impact": 5,
+      "scale": 4,
+      "connections": 4,
+      "credibility": 4,
+      "novelty": 4,
+      "continuity": 5
+    }
+  },
+  {
+    "title": "이제 ETF도 안 사는 개미들…순매수액 연초 10분의 1로 떨어졌다",
+    "url": "https://www.mk.co.kr/news/stock/12243076",
+    "published_at": "2026-12-25T22:06:00+09:00",
+    "event_id": "retail-etf-net-buying-slowdown",
+    "reason": "개인 ETF 매수 둔화가 시장 수급을 약화시킬 수 있다.",
+    "ratings": {
+      "impact": 5,
+      "scale": 5,
+      "connections": 4,
+      "credibility": 4,
+      "novelty": 4,
+      "continuity": 4
+    }
+  },
+  {
+    "title": "올 경제 3.8% 성장해도 고용창출 뚝",
+    "url": "https://www.mk.co.kr/news/economy/12243035",
+    "published_at": "2026-12-25T17:34:00+09:00",
+    "event_id": "korea-growth-employment-divergence",
+    "reason": "반도체 중심 성장과 고용 간 격차가 내수 전망에 영향을 준다.",
+    "ratings": {
+      "impact": 4,
+      "scale": 3,
+      "connections": 4,
+      "credibility": 4,
+      "novelty": 4,
+      "continuity": 4
+    }
+  }
+]

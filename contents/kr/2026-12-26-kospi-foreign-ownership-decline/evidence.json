@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "facts": [],
+  "visuals": [],
+  "recovery": [
+    {
+      "id": "krx-foreign-ownership-and-net-selling",
+      "attempts": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261225019100008",
+          "checked_at": "2026-12-26T12:33:21+09:00",
+          "result": "동일 KRX 원천으로 독립 근거 아님"
+        },
+        {
+          "url": "https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT022",
+          "checked_at": "2026-12-26T12:33:21+09:00",
+          "result": "기간합계 조회 결과 미반환"
+        },
+        {
+          "url": "https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT037",
+          "checked_at": "2026-12-26T12:33:21+09:00",
+          "result": "대상 날짜 및 시장 전체 보유 비중 확인 불가"
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "stage": 1,
+    "status": "BLOCKED",
+    "checked_at": "2026-12-26T12:33:21+09:00",
+    "blockers": [
+      "krx-foreign-ownership-and-net-selling"
+    ]
+  }
+}
