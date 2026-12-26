@@ -3,7 +3,7 @@
   "facts": [
     {
       "id": "F01",
-      "claim": "계약 조건 및 공시일",
+      "claim": "계약 조건",
       "critical": true,
       "status": "VERIFIED",
       "sources": [
@@ -11,151 +11,95 @@
           "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=501881",
           "publisher": "스페셜타임스",
           "published": "2026-12-23",
-          "result_id": "turn388851view0",
-          "evidence": "공시 접수 20261223800588; 6195억원, 3.6%, PC, 2026-12-22~2031-04-30, 계약 상대 및 지급조건, 변경 가능 (111~143행)",
+          "result_id": "turn557213view0",
+          "evidence": "111–137행: 6195억원, 3.6%, PC, 2026-12-22~2031-04-30, 상대·지역·지급조건 및 변경 가능",
           "access": "FULL_TEXT",
-          "checked_at": "2026-12-26T01:09:28.459Z",
-          "method": "open"
+          "method": "open",
+          "checked_at": "2026-12-26T01:22:26.644Z"
         },
         {
-          "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725066",
-          "publisher": "디지털투데이",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308562",
+          "publisher": "파이낸셜포스트",
           "published": "2026-12-23",
-          "result_id": "turn388851search1",
-          "evidence": "동일 공시 계약 조건 및 코스피 034020",
+          "result_id": "turn557213search2",
+          "evidence": "계약 조건 및 110MW, 11기 계획",
           "access": "RETURNED_BODY",
-          "checked_at": "2026-12-26T01:09:28.459Z",
-          "method": "search"
+          "method": "search",
+          "checked_at": "2026-12-26T01:22:26.644Z"
+        },
+        {
+          "url": "https://dartbrief.com/disclosures/20261223800588",
+          "publisher": "공시한입",
+          "published": "2026-12-23",
+          "result_id": "turn557213search3",
+          "evidence": "034020 코스피 및 동일 공시 계약 조건",
+          "access": "RETURNED_BODY",
+          "method": "search",
+          "checked_at": "2026-12-26T01:22:26.644Z"
         }
       ]
     },
     {
       "id": "F02",
-      "claim": "110MW 및 10MW급 11기 계획",
+      "claim": "110MW 및 11기",
       "critical": true,
       "status": "VERIFIED",
       "sources": [
         {
-          "url": "https://www.smedaily.co.kr/news/articleView.html?idxno=368000",
-          "publisher": "중소기업신문",
-          "published": "2026-12-23",
-          "result_id": "turn388851search4",
-          "evidence": "110MW, 10MW급 11기, 주민 참여, 동서발전 컨소시엄, 2025년 입찰 선정, 2026-04-30 허가",
+          "url": "https://www.alioplus.go.kr/news/newsDetail.do?brdSeq=30106",
+          "publisher": "한국동서발전",
+          "published": "2026-06-18",
+          "result_id": "turn557213search1",
+          "evidence": "110MW, 10MW급 11기, 4월 30일 허가, 공공주도 및 지역 이익 공유",
           "access": "RETURNED_BODY",
-          "checked_at": "2026-12-26T01:09:28.459Z",
-          "method": "search"
+          "method": "search",
+          "checked_at": "2026-12-26T01:22:26.644Z"
         },
         {
-          "url": "https://www.jejuenergy.or.kr/business-solar",
-          "publisher": "제주에너지공사",
-          "published": null,
-          "result_id": "turn107219view3",
-          "evidence": "공공 관리기관 및 한동·평대 110MW (18~37행)",
-          "access": "FULL_TEXT",
-          "checked_at": "2026-12-26T01:09:28.459Z",
-          "method": "open"
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308562",
+          "publisher": "파이낸셜포스트",
+          "published": "2026-12-23",
+          "result_id": "turn557213search2",
+          "evidence": "계약 조건 및 110MW, 11기 계획",
+          "access": "RETURNED_BODY",
+          "method": "search",
+          "checked_at": "2026-12-26T01:22:26.644Z"
         }
       ]
     },
     {
       "id": "F03",
-      "claim": "공공주도 주민참여 및 4월 30일 발전사업허가",
+      "claim": "공공주도 및 허가",
       "critical": false,
       "status": "VERIFIED",
       "sources": [
         {
-          "url": "https://www.smedaily.co.kr/news/articleView.html?idxno=368000",
-          "publisher": "중소기업신문",
-          "published": "2026-12-23",
-          "result_id": "turn388851search4",
-          "evidence": "110MW, 10MW급 11기, 주민 참여, 동서발전 컨소시엄, 2025년 입찰 선정, 2026-04-30 허가",
+          "url": "https://www.alioplus.go.kr/news/newsDetail.do?brdSeq=30106",
+          "publisher": "한국동서발전",
+          "published": "2026-06-18",
+          "result_id": "turn557213search1",
+          "evidence": "110MW, 10MW급 11기, 4월 30일 허가, 공공주도 및 지역 이익 공유",
           "access": "RETURNED_BODY",
-          "checked_at": "2026-12-26T01:09:28.459Z",
-          "method": "search"
-        },
-        {
-          "url": "https://www.jejuenergy.or.kr/business-solar",
-          "publisher": "제주에너지공사",
-          "published": null,
-          "result_id": "turn107219view3",
-          "evidence": "공공 관리기관 및 한동·평대 110MW (18~37행)",
-          "access": "FULL_TEXT",
-          "checked_at": "2026-12-26T01:09:28.459Z",
-          "method": "open"
-        }
-      ]
-    },
-    {
-      "id": "F04",
-      "claim": "2025년 고정가격 경쟁입찰 선정",
-      "critical": false,
-      "status": "VERIFIED",
-      "sources": [
-        {
-          "url": "https://www.smedaily.co.kr/news/articleView.html?idxno=368000",
-          "publisher": "중소기업신문",
-          "published": "2026-12-23",
-          "result_id": "turn388851search4",
-          "evidence": "110MW, 10MW급 11기, 주민 참여, 동서발전 컨소시엄, 2025년 입찰 선정, 2026-04-30 허가",
-          "access": "RETURNED_BODY",
-          "checked_at": "2026-12-26T01:09:28.459Z",
-          "method": "search"
+          "method": "search",
+          "checked_at": "2026-12-26T01:22:26.644Z"
         }
       ]
     },
     {
       "id": "F06",
-      "claim": "코스피 034020 및 종목 링크",
+      "claim": "종목코드",
       "critical": false,
       "status": "VERIFIED",
       "sources": [
         {
-          "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725066",
-          "publisher": "디지털투데이",
+          "url": "https://dartbrief.com/disclosures/20261223800588",
+          "publisher": "공시한입",
           "published": "2026-12-23",
-          "result_id": "turn388851search1",
-          "evidence": "동일 공시 계약 조건 및 코스피 034020",
+          "result_id": "turn557213search3",
+          "evidence": "034020 코스피 및 동일 공시 계약 조건",
           "access": "RETURNED_BODY",
-          "checked_at": "2026-12-26T01:09:28.459Z",
-          "method": "search"
-        },
-        {
-          "url": "https://finance.naver.com/item/main.naver?code=034020",
-          "publisher": "네이버증권",
-          "published": null,
-          "result_id": "turn107219view2",
-          "evidence": "두산에너빌리티 제목 및 034020 리디렉션; 시세 사용 안 함",
-          "access": "FULL_TEXT",
-          "checked_at": "2026-12-26T01:09:28.459Z",
-          "method": "open"
-        }
-      ]
-    },
-    {
-      "id": "F07",
-      "claim": "동서발전 컨소시엄 및 제주에너지공사 참여",
-      "critical": false,
-      "status": "VERIFIED",
-      "sources": [
-        {
-          "url": "https://www.smedaily.co.kr/news/articleView.html?idxno=368000",
-          "publisher": "중소기업신문",
-          "published": "2026-12-23",
-          "result_id": "turn388851search4",
-          "evidence": "110MW, 10MW급 11기, 주민 참여, 동서발전 컨소시엄, 2025년 입찰 선정, 2026-04-30 허가",
-          "access": "RETURNED_BODY",
-          "checked_at": "2026-12-26T01:09:28.459Z",
-          "method": "search"
-        },
-        {
-          "url": "https://www.jejuenergy.or.kr/business-solar",
-          "publisher": "제주에너지공사",
-          "published": null,
-          "result_id": "turn107219view3",
-          "evidence": "공공 관리기관 및 한동·평대 110MW (18~37행)",
-          "access": "FULL_TEXT",
-          "checked_at": "2026-12-26T01:09:28.459Z",
-          "method": "open"
+          "method": "search",
+          "checked_at": "2026-12-26T01:22:26.644Z"
         }
       ]
     }
@@ -203,31 +147,26 @@
   "gate": {
     "stage": 2,
     "status": "PASS",
-    "checked_at": "2026-12-26T01:09:28.459Z",
+    "checked_at": "2026-12-26T01:22:26.644Z",
     "blockers": [],
     "limitations": [
-      "DART 직접 접근 실패; 공시 전재 확인",
-      "알리오플러스 및 KB 투자자 페이지 접근 실패; 미확인 투자 정보 삭제",
-      "이미지 미열람: 독자적 개념도"
+      "공시 전재와 공식 보도자료 검색 본문 사용; DART 직접 확인 및 종목 링크 확인은 이번에 수행하지 않음",
+      "미확인 입찰 및 기관 역할 세부 정보 삭제",
+      "실제 사진 미사용"
     ]
   },
   "recovery": [
     {
       "status": "completed",
       "attempts": [
-        "turn388851view0 공시 전재 본문",
-        "turn388851search1 동일 공시",
-        "turn388851search4 사업 보도",
-        "turn107219view3 공식 사업 안내",
-        "turn107219view2 종목 링크",
-        "turn388851view1 알리오플러스 실패",
-        "turn107219view0 DART 실패",
-        "turn107219view1 KB 실패"
+        "turn557213view0",
+        "turn557213search1",
+        "turn557213search2",
+        "turn557213search3"
       ],
       "changes": [
-        "이전 근거 기록 전체 교체",
-        "미확인 투자금 및 2029년 일정 삭제",
-        "실제 확인 출처로 교체"
+        "근거 전체 교체",
+        "미확인 비핵심 주장 및 링크 삭제"
       ]
     }
   ]
