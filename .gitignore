@@ -1,4 +1,0 @@
-dist/
-.terminal-*.lock/
-__pycache__/
-.connector-partial

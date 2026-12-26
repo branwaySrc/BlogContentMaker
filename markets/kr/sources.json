@@ -1,9 +1,16 @@
 {
-  "primary": {
-    "name": "매일경제",
-    "domain": "mk.co.kr",
-    "sections": ["https://www.mk.co.kr/news/stock/", "https://www.mk.co.kr/news/economy/"]
-  },
-  "secondary": ["한국경제", "연합뉴스"],
-  "official": ["DART", "KRX KIND", "한국은행", "관계 부처", "발행사 IR"]
+  "primary": [
+    "https://www.mk.co.kr/news/stock/",
+    "https://www.mk.co.kr/news/economy/",
+    "https://www.hankyung.com/finance"
+  ],
+  "secondary": [
+    "https://www.yna.co.kr/economy/index",
+    "https://www.hankyung.com/economy"
+  ],
+  "official": [
+    "https://dart.fss.or.kr/",
+    "https://kind.krx.co.kr/",
+    "https://www.bok.or.kr/"
+  ]
 }

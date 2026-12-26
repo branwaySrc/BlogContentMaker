@@ -1,64 +1,26 @@
 {
-  "mode": "production",
-  "active_content": "contents/kr/2026-12-26-korea-generative-ai-productivity-employment",
-  "topic": "주식 및 산업 관련 주요 헤드라인",
+  "market": "kr",
+  "active_content": null,
   "stages": [
     {
       "id": 1,
-      "task": "research_and_strategy",
-      "checked": true,
-      "outputs": [
-        "candidates.json",
-        "research.json",
-        "evidence.json",
-        "news-graph.json",
-        "insight.json"
-      ],
-      "command": "commands/01-research/01-discovery.md"
+      "command": "commands/research.md",
+      "checked": false
     },
     {
       "id": 2,
-      "task": "write_package_and_lock_evidence",
-      "checked": true,
-      "outputs": [
-        "content.md",
-        "image-prompts.json",
-        "final.md",
-        "metadata.json",
-        "index.html",
-        "evidence.json"
-      ],
-      "command": "commands/02-write/run.md"
+      "command": "commands/writing.md",
+      "checked": false
     },
     {
       "id": 3,
-      "task": "svg_refine_review_and_deploy",
-      "checked": true,
-      "outputs": [
-        "images/*.svg",
-        "image-review.json"
-      ],
-      "command": "commands/03-svg/run.md"
+      "command": "commands/visual.md",
+      "checked": false
+    },
+    {
+      "id": 4,
+      "command": "commands/publish.md",
+      "checked": false
     }
-  ],
-  "cycle": {
-    "enabled": true,
-    "trigger": "previous_release_ready",
-    "timezone": "Asia/Seoul",
-    "preserve_completed_content": true,
-    "allow_multiple_per_day": true
-  },
-  "schema_version": 3,
-  "release": {
-    "command": "commands/03-svg/deploy.md"
-  },
-  "market": "kr",
-  "editorial_blobs": {
-    "content.md": "10a5d9f07af79a978d01f72f82be451d4f6d3b69",
-    "final.md": "0a577c77a8cbf26b4b2391ea9b0c77e5a2f1538c",
-    "index.html": "9d996ec24cf036a39fbbc3948900cd4afdfafcf2",
-    "metadata.json": "e8ba38067a90637c3d2f4ce19381fe7c43cdd8a1",
-    "image-prompts.json": "7144280b94af6cc9d95cdf0e2d546444d59d4777",
-    "evidence.json": "ac42ee5155c0f01fab24cd1122aec450c6b0e0ac"
-  }
+  ]
 }

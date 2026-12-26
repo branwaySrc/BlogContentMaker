@@ -1,8 +1,11 @@
 {
   "framework": null,
-  "buildCommand": "node scripts/build.mjs",
-  "outputDirectory": "dist",
+  "buildCommand": "",
+  "outputDirectory": "public",
   "git": {
-    "deploymentEnabled": false
+    "deploymentEnabled": {
+      "work": false,
+      "main": false
+    }
   }
 }
