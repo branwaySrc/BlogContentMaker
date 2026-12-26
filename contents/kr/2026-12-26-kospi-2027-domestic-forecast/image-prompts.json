@@ -1,0 +1,64 @@
+{
+  "status": "planned",
+  "theme": "white",
+  "images": [
+    {
+      "id": "band",
+      "position": 1,
+      "relative_path": "images/band.svg",
+      "alt": "국내 증권사 전망 범위",
+      "visual_type": "editorial diagram",
+      "composition": "동일 pt 축에 하단 집계 4300~5100과 상단 집계 7500~9000을 별도 수평 구간으로 표시. 개별 회사 밴드처럼 연결하지 않음",
+      "motif": "흰 배경, 동일한 한글 글꼴 규격, 세부 축·주석·범례, 충분한 여백",
+      "fact_ids": [
+        "F2"
+      ],
+      "factual_constraints": "동일 pt 축에 하단 집계 4300~5100과 상단 집계 7500~9000을 별도 수평 구간으로 표시. 개별 회사 밴드처럼 연결하지 않음",
+      "source_urls": [
+        "https://www.mk.co.kr/news/stock/12243148",
+        "https://www.yna.co.kr/view/AKR20261222137600008?section=issue/index"
+      ],
+      "reference_ids": [],
+      "fallback": "검증된 텍스트 기반 독자 도표"
+    },
+    {
+      "id": "scenario",
+      "position": 2,
+      "relative_path": "images/scenario.svg",
+      "alt": "KB증권 조건부 전망",
+      "visual_type": "editorial diagram",
+      "composition": "5100~9000 전망 범위와 1057조원 순이익 추정, 20% 감익·PER 불변 시 7500을 별도 카드로 표현. 확률이나 방어선으로 표현 금지",
+      "motif": "흰 배경, 동일한 한글 글꼴 규격, 세부 축·주석·범례, 충분한 여백",
+      "fact_ids": [
+        "F1",
+        "F3"
+      ],
+      "factual_constraints": "5100~9000 전망 범위와 1057조원 순이익 추정, 20% 감익·PER 불변 시 7500을 별도 카드로 표현. 확률이나 방어선으로 표현 금지",
+      "source_urls": [
+        "https://rdata.kbsec.com/pdf_data/20261030172030640K.pdf#page=6"
+      ],
+      "reference_ids": [],
+      "fallback": "검증된 텍스트 기반 독자 도표"
+    },
+    {
+      "id": "drivers",
+      "position": 3,
+      "relative_path": "images/drivers.svg",
+      "alt": "이익과 가치평가의 관계",
+      "visual_type": "editorial diagram",
+      "composition": "EPS × PER 개념도와 메모리 수요, AI 투자 수익성, 금리, 주주환원 변수 연결. 인과 확정 및 수치 추가 금지",
+      "motif": "흰 배경, 동일한 한글 글꼴 규격, 세부 축·주석·범례, 충분한 여백",
+      "fact_ids": [
+        "F3",
+        "F4"
+      ],
+      "factual_constraints": "EPS × PER 개념도와 메모리 수요, AI 투자 수익성, 금리, 주주환원 변수 연결. 인과 확정 및 수치 추가 금지",
+      "source_urls": [
+        "https://www.yna.co.kr/view/AKR20261222137600008?section=issue/index",
+        "https://rdata.kbsec.com/pdf_data/20261030172030640K.pdf#page=6"
+      ],
+      "reference_ids": [],
+      "fallback": "검증된 텍스트 기반 독자 도표"
+    }
+  ]
+}

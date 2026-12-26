@@ -197,9 +197,9 @@
   "visuals": [],
   "recovery": [],
   "gate": {
-    "stage": 1,
+    "stage": 2,
     "status": "PASS",
-    "checked_at": "2026-12-26T15:35:16+09:00",
+    "checked_at": "2026-12-26T06:43:39.092Z",
     "blockers": []
   }
 }
