@@ -124,14 +124,54 @@
           "result_id": "turn615591view0"
         }
       ]
+    },
+    {
+      "id": "F6",
+      "claim": "알테오젠(196170)은 2026년 7월 16일 코스피 이전상장을 잠정 유보한다고 밝혔다. 항암제 피하주사 제형 상업화와 후속 파이프라인 개발을 추진한다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "related",
+          "origin": "alteogen-20260716-announcement",
+          "url": "https://www.yna.co.kr/view/AKR20260716157700017",
+          "publisher": "연합뉴스",
+          "published": "2026-07-16T15:55:00+09:00",
+          "checked_at": "2026-12-26T12:59:47+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "FULL_TEXT",
+          "evidence": "이전상장 유보, 시장 환경과 정책 고려, SC 제형 및 후속 개발.",
+          "result_id": "turn928420view0"
+        }
+      ]
+    },
+    {
+      "id": "F7",
+      "claim": "HPSP(403870)는 코스닥 상장 반도체 장비 기업으로 고압 수소 어닐링 장비를 개발·공급한다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "related",
+          "origin": "hpsp-20261007-shareholder-notice",
+          "url": "https://samara.kr/disclosure/20261007000264",
+          "publisher": "사말아! (HPSP 공시 원문 전재)",
+          "published": "2026-10-07",
+          "checked_at": "2026-12-26T12:59:47+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "FULL_TEXT",
+          "evidence": "공시 본문 및 종목 정보에서 시장, 코드와 고압 수소 어닐링 장비 사업 확인.",
+          "result_id": "turn851145view0"
+        }
+      ]
     }
   ],
   "visuals": [],
   "recovery": [],
   "gate": {
-    "stage": 1,
+    "stage": 2,
     "status": "PASS",
-    "checked_at": "2026-12-26T12:56:39+09:00",
+    "checked_at": "2026-12-26T12:59:47+09:00",
     "blockers": []
   }
 }

@@ -1,0 +1,75 @@
+{
+  "status": "planned",
+  "theme": "white",
+  "images": [
+    {
+      "id": "policy-timeline",
+      "position": "핵심 요약 직후",
+      "alt": "2026년 코스닥 승강제 추진 과정과 2027년 상반기 세부안 관전 일정",
+      "visual_type": "정책 타임라인",
+      "composition": "1600×900, 흰 배경. 좌상단 제목·부제, 중앙 수평 시간축에 3월 정책 발표, 6월 업계 우려, 10월 연기 보도, 11월 간담회, 12월 정책방향 보도, 2027년 상반기 세부안 관전 순서. 하단 출처·기준일. 확정과 보도를 색과 선 스타일로 구분.",
+      "motif": "정책 문서, 달력, 의견 말풍선, 점선 미래 구간",
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "factual_constraints": "2027년 상반기는 연합뉴스 보도상 세부안 마련 시기이며 시행일 아님. 2027년 1월은 당초 목표로 보도됨. 미확인 지수 등락률 사용 금지.",
+      "source_urls": [
+        "https://fsc.go.kr/no010101/86493?curPage=40&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+        "https://www.mk.co.kr/news/stock/12243088",
+        "https://www.hankyung.com/article/2026100209581",
+        "https://www.yna.co.kr/view/AKR20261221157300002",
+        "https://www.fsc.go.kr/po010105/88139?curPage=&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+        "https://www.yna.co.kr/view/AKR20260615076551030"
+      ],
+      "reference_ids": [],
+      "fallback": "독자 제작 타임라인",
+      "relative_path": "images/policy-timeline.svg"
+    },
+    {
+      "id": "capital-transmission",
+      "position": "2절 상세 해설 뒤",
+      "alt": "대표지수와 ETF를 통한 기관자금 유입 및 기업 자금조달의 조건부 경로",
+      "visual_type": "자금 전달 경로 개념도",
+      "composition": "1600×900 흰 배경. 왼쪽 기관·투자자, 중앙 대표지수와 ETF 및 2차 시장, 오른쪽 기업의 후속 자금조달. 실선은 투자금 이동, 점선은 조건부 간접 효과. 하단에 ETF 매수금이 기업에 직접 지급되지 않는다는 구분 표시.",
+      "motif": "기관 건물, 지수 바스켓, ETF, 거래소, 기업 연구시설",
+      "fact_ids": [
+        "F1",
+        "F4"
+      ],
+      "factual_constraints": "개념도이며 실측 자금 흐름이 아님. 신규 순유입과 기존 자금 재배분 구분. 매출·주가 상승 단정 금지.",
+      "source_urls": [
+        "https://fsc.go.kr/no010101/86493?curPage=40&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+        "https://www.fsc.go.kr/po010105/88139?curPage=&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText="
+      ],
+      "reference_ids": [],
+      "fallback": "독자 제작 자금 흐름 개념도",
+      "relative_path": "images/capital-transmission.svg"
+    },
+    {
+      "id": "opportunity-risk",
+      "position": "3절 상세 해설 뒤",
+      "alt": "승강제의 시장 신뢰 개선 기대와 성장기업 낙인 위험 비교",
+      "visual_type": "양면 시나리오 비교",
+      "composition": "1600×900 흰 배경. 좌측 청록 계열 신뢰·장기자금, 우측 주황 계열 낙인·자금 편중, 중앙 평가 기준과 승급 경로를 저울 형태로 표현. 하단 검증 조건 세 항목. 여백 충분히, 제목·본문 폰트 크기 전 이미지 공통.",
+      "motif": "저울, 연구개발 실험실, 자본 흐름, 단계 상승 계단",
+      "fact_ids": [
+        "F1",
+        "F4",
+        "F5"
+      ],
+      "factual_constraints": "기대 및 우려를 실제 결과로 표현하지 않음. 기업 등급이나 수혜 확정 금지. 수치 없는 정성 비교.",
+      "source_urls": [
+        "https://fsc.go.kr/no010101/86493?curPage=40&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+        "https://www.fsc.go.kr/po010105/88139?curPage=&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+        "https://www.yna.co.kr/view/AKR20260615076551030"
+      ],
+      "reference_ids": [],
+      "fallback": "독자 제작 양면 비교 도표",
+      "relative_path": "images/opportunity-risk.svg"
+    }
+  ]
+}
