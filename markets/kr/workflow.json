@@ -19,7 +19,7 @@
     {
       "id": 2,
       "task": "write_package_and_lock_evidence",
-      "checked": false,
+      "checked": true,
       "outputs": [
         "content.md",
         "image-prompts.json",
@@ -52,5 +52,13 @@
   "release": {
     "command": "commands/03-svg/deploy.md"
   },
-  "market": "kr"
+  "market": "kr",
+  "editorial_blobs": {
+    "content.md": "c04e15329e6e41cbac268d3e4792db87c1bb352d",
+    "final.md": "d23fc468e4539e229ac7651bbb7aeedd00ea92e4",
+    "index.html": "7bddf075621d96a5eaedf2b30cf2745f1c9e834a",
+    "image-prompts.json": "98d08f4bc03e43be6f498651bbd794bfa617613c",
+    "metadata.json": "ed6fc3cd310d2eb4b5f67de8803f4ac46aaeeba9",
+    "evidence.json": "42a1341a80e87a673ec13d7b723bb427864633fb"
+  }
 }

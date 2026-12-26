@@ -204,14 +204,54 @@
           "result_id": "turn466281view1"
         }
       ]
+    },
+    {
+      "id": "F7",
+      "claim": "삼성전자(005930)는 메모리와 시스템 반도체 및 완제품 사업을, SK하이닉스(000660)는 DRAM·NAND 등 메모리 반도체 사업을 영위한다. 두 회사는 유가증권시장 상장사다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "related",
+          "origin": "kyobo-securities-20260731-disclosure",
+          "url": "https://kind.krx.co.kr/external/2026/07/31/000226/20260731000357/10603.htm",
+          "publisher": "교보증권 공시(KIND)",
+          "published": "2026-07-31",
+          "checked_at": "2026-12-26T14:15:40+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "기초자산 발행사 개요 및 종목코드, 반도체 사업 확인.",
+          "result_id": "turn526685view3"
+        }
+      ]
+    },
+    {
+      "id": "F8",
+      "claim": "이마트(139480)는 대형마트 및 유통사업을 영위하며 온라인 경쟁, 소비 구조 변화와 비용 효율화를 사업 변수로 설명한다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "related",
+          "origin": "emart-20260814-half-year-report",
+          "url": "https://samara.kr/disclosure/20260814002794",
+          "publisher": "이마트 반기보고서(사말아! 전재)",
+          "published": "2026-08-14",
+          "checked_at": "2026-12-26T14:15:40+09:00",
+          "method": "웹 본문 직접 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "대형마트·유통 사업과 소비 변화, 온라인 경쟁 관련 본문 확인.",
+          "result_id": "turn842142view0"
+        }
+      ]
     }
   ],
   "visuals": [],
   "recovery": [],
   "gate": {
-    "stage": 1,
+    "stage": 2,
     "status": "PASS",
-    "checked_at": "2026-12-26T14:12:00+09:00",
+    "checked_at": "2026-12-26T14:15:40+09:00",
     "blockers": []
   }
 }
