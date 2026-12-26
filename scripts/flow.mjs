@@ -3,6 +3,7 @@ import {execFileSync} from 'node:child_process';
 import {dirname} from 'node:path';
 import {isDeepStrictEqual} from 'node:util';
 import {read,json,check,validateWorkflow,editorial,checkLock,fingerprints,imagePassed,visualGate} from './checks.mjs';
+import {packageNotice} from './disclaimer.mjs';
 import {marketState,config,instruction,discover,selection,verify,graph,verifyInsight} from './research.mjs';
 
 function persist(ctx,extra={},build=false) {
@@ -15,7 +16,7 @@ function persist(ctx,extra={},build=false) {
     for (const [name,data] of Object.entries(files)) {
       mkdirSync(dirname(name),{recursive:true});
       backup.set(name,existsSync(name) ? read(name) : null);
-      writeFileSync(name,JSON.stringify(data,null,2)+'\n');
+      writeFileSync(name,typeof data === 'string' ? data : JSON.stringify(data,null,2)+'\n');
     }
     if (build) execFileSync(process.execPath,['scripts/build.mjs'],{stdio:'inherit'});
   } catch (error) {
@@ -115,8 +116,9 @@ function finish(ctx,number) {
     w.stages[0].command = instruction('discovery');
   } else if (number === 2) {
     verifyInsight(base,config(dir),2);
-    editorial(base);
-    w.editorial_blobs = fingerprints(base);
+    Object.assign(extra,packageNotice(dir,base));
+    editorial(base,extra);
+    w.editorial_blobs = fingerprints(base,extra);
   } else {
     visualGate(base,w);
     const events = json(dir+'/events.json');

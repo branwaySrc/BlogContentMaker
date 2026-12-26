@@ -9,6 +9,7 @@
 | [market.json](markets/kr/market.json) | 시간대·조사 범위·시도 횟수 |
 | [sources.json](markets/kr/sources.json) | 시작 매체와 보조 매체·공식 자료 |
 | [scoring.json](markets/kr/scoring.json) | 100점 가중치와 최저점 |
+| [writing.json](markets/kr/writing.json) | 제목 아래 투자 안내의 표시 여부와 문구 |
 | [events.json](markets/kr/events.json) | 기존 발행 사건과 제작 완료 건의 ID, 제목, 경로 |
 | [research.mjs](scripts/research.mjs) | 후보 필터, 점수, 출처와 관계 검증 |
 | [flow.mjs](scripts/flow.mjs) | 다음 명령, 중단 지점, 상태 저장 |
@@ -19,7 +20,7 @@
 ## 호출별 작업
 
 1. **조사**. 매일경제 증권·경제에서 최근 24시간 후보 최대 5건을 고른다. 중복 제거 후 75점 이상 중 하나를 선정한다. 타 매체 최대 2건, 공식 자료 최대 2건, 깊이 2 이내 연관 자료 최대 3건을 살핀다. 반론 검색 결과와 한계를 남긴다.
-2. **집필**. insight.json과 research.json에서 시작해 필요한 사실·관계 ID만 확인한다. 원고, HTML, 이미지 계획, 근거 등 6개 파일을 Git blob SHA로 고정한다.
+2. **집필**. insight.json과 research.json에서 시작해 필요한 사실·관계 ID만 확인한다. `finish 2`에서 선정 기사의 발행일을 시장 시간대로 변환하고 final.md와 index.html의 제목 아래에 안내문을 한 번 삽입한다. 초안은 그대로 두고 최종 검사를 거쳐 6개 파일을 Git blob SHA로 고정한다.
 3. **시각화·배포**. 미완료 SVG부터 고도화하고 전후를 직접 표시해 검수한다. 검수 기록과 SHA-256이 맞으면 건너뛴다. 빌드 후 GitHub에 저장하고 같은 호출에서 해당 SHA의 Vercel production 배포를 확인한다. Git 자동 배포는 꺼져 있다. 실제 네이버 게시와 정기 실행 예약은 별도다.
 
 ### 조사 재개

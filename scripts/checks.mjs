@@ -24,9 +24,10 @@ export function validateWorkflow(w) {
     || (w.active_content === null && !w.stages[0].checked), 'Invalid active_content');
 }
 
-export function fingerprints(base) {
+export function fingerprints(base, edits = {}) {
   return Object.fromEntries(locked.map(file => {
-    const bytes = readFileSync(base+'/'+file);
+    const path = base+'/'+file;
+    const bytes = Object.hasOwn(edits,path) ? Buffer.from(edits[path]) : readFileSync(path);
     const sha = createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
     return [file,sha];
   }));
@@ -83,12 +84,12 @@ export function checkSourceLinks(draft,final,html) {
     'Source links differ across article files');
 }
 
-export function editorial(base) {
+export function editorial(base, edits = {}) {
   const e = evidence(base, 2);
   const plan = json(base+'/image-prompts.json');
   const meta = json(base+'/metadata.json');
   check(meta.test === false && filled(meta.title) && /^\d{4}-\d{2}-\d{2}$/.test(meta.date), 'Invalid metadata');
-  const [draft,final,html] = ['content.md','final.md','index.html'].map(f => read(base+'/'+f));
+  const [draft,final,html] = ['content.md','final.md','index.html'].map(f => edits[base+'/'+f] ?? read(base+'/'+f));
   check([draft,final,html].every(filled), 'Empty article');
   checkSourceLinks(draft,final,html);
   check(plan.theme === 'white' && Array.isArray(plan.images) && (plan.images.length || filled(plan.empty_reason)), 'Invalid image plan');

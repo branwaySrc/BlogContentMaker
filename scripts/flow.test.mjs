@@ -7,6 +7,7 @@ import {join} from 'node:path';
 import {execFileSync,spawnSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 
+import {formatNotice} from './disclaimer.mjs';
 import {checkSourceLinks} from './checks.mjs';
 import {rank,discover,config} from './research.mjs';
 const date = new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date());
@@ -73,8 +74,8 @@ function fixture(t) {
     write('image-prompts.json',{theme:'white',images:ids.map(image),empty_reason:ids.length ? undefined : 'text only'});
     write('metadata.json',{date,title:'Example',test:false});
     const links = ids.map(id=>image(id).relative_path);
-    for (const f of ['content.md','final.md']) write(f,'article'+links.map(p=>'![demo]('+p+')').join('')+'\n## 출처\n\n[매체]('+lead.url+')');
-    write('index.html','article'+links.map(p=>'<a href="'+p+'"><img src="'+p+'" alt="demo"></a>').join('')+'<h2>출처</h2><p><a href="'+lead.url+'">매체</a></p>');
+    for (const f of ['content.md','final.md']) write(f,'# Example\n\narticle'+links.map(p=>'![demo]('+p+')').join('')+'\n## 출처\n\n[매체]('+lead.url+')');
+    write('index.html','<h1>Example</h1>article'+links.map(p=>'<a href="'+p+'"><img src="'+p+'" alt="demo"></a>').join('')+'<h2>출처</h2><p><a href="'+lead.url+'">매체</a></p>');
     run('finish','2');
   }
   function inspect(ids=['a','b']) {
@@ -291,4 +292,36 @@ test('reader copy keeps real F1 names and matching source links, never internal 
   assert.throws(()=>checkSourceLinks(md,md,html.replace('매체','다른 매체')),/differ/);
   assert.throws(()=>checkSourceLinks(md,md+' · [매체](https://example.org/?a=1&b=2)',html),/Duplicate/);
   assert.throws(()=>checkSourceLinks(md,md,html.replace('<p>','<ul>')),/publisher links/);
+});
+
+test('packaging inserts one notice below the title using the selected article local date',()=>{
+  const settings = JSON.parse(readFileSync('markets/kr/writing.json')).disclaimer;
+  const md = '# Example\n\nBody';
+  const html = '<h1 class="title">Example</h1><p>Body</p>';
+  const stamp = '2026-12-31T15:01:00Z';
+  const apply = (m,h) => formatNotice(settings,stamp,'Asia/Seoul',m,h);
+  const first = apply(md,html);
+  assert.match(first.markdown,/^# Example\n\n<!-- market-disclaimer -->\n\n> \*\*2027\.01\.01 기준/);
+  assert.match(first.html,/<\/h1><!-- market-disclaimer --><aside[^>]*><strong[^>]*>2027\.01\.01 기준/);
+  assert.ok(first.html.includes(settings.body));
+  assert.deepEqual(apply(first.markdown,first.html),first);
+  const changed = formatNotice({...settings,body:'Updated'},stamp,'Asia/Seoul',first.markdown,first.html);
+  assert.ok(!changed.markdown.includes(settings.body) && !changed.html.includes(settings.body));
+  assert.deepEqual(formatNotice({enabled:false},null,null,first.markdown,first.html),{markdown:md,html});
+  for (const bad of [undefined,'2026-12-26','2026-02-30T10:00:00Z']) {
+    assert.throws(()=>formatNotice(settings,bad,'Asia/Seoul',md,html),/published_at/);
+  }
+});
+
+test('stage 2 locks formatted files, keeps the draft clean and publishes one copy',t=>{
+  const {cwd,prepare,inspect,run}=fixture(t);
+  prepare();
+  const read = name=>readFileSync(join(cwd,name),'utf8');
+  assert.ok(!read(path+'/content.md').includes('market-disclaimer'));
+  assert.ok(read(path+'/final.md').includes('경제 뉴스 및 공개 자료 기반 인사이트'));
+  inspect();
+  run('finish','3');
+  const html = read('dist/'+path+'/index.html');
+  assert.equal(html,read(path+'/index.html'));
+  assert.equal(html.split('투자를 권유하지 않습니다.').length,2);
 });
