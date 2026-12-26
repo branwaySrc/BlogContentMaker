@@ -80,3 +80,6 @@ Stage 2에서 content.md, final.md, metadata.json, index.html, image-prompts.jso
 - vercel.json의 git.deploymentEnabled=false로 자동 Git 배포를 차단한다. Stage 1/2는 배포를 요청하지 않는다. Stage 3 완료 후 지정된 운영 프로젝트에 정확한 main 커밋 SHA의 production 배포가 있는지 확인하고, 없으면 요청한다. 동일 SHA의 기존 배포를 먼저 조회하여 중복 요청을 피한다.
 - 운영 프로젝트는 blogcontentmaker (prj_R67PU4oE2QyNrJzjqwyZq9v3qze2), team_9pqrrqkFXpmTY9vGpTrBxWBd 로 고정한다. 다른 프로젝트에 배포하지 않는다. 배포 상태 READY 및 커밋 SHA와 production 대상 일치를 확인한다. ERROR/CANCELED/권한/한도 문제는 보고하고 다음 run content에서 배포부터 재시도한다. 진행 중이면 중복 배포하지 않는다. 제작 완료와 배포 완료를 구분한다.
 - 실제 사이트 표시 확인은 사용자가 수행한다. 브라우저 렌더링 및 공개 URL 확인은 수행하지 않는다. 네이버 발행은 별도다.
+
+## 시각 자료 조사 및 White Theme
+Stage 1은 기사 이미지와 별도 공식·기술 이미지 검색을 통해 실제 확인한 참고 자료를 research.json에 기록한다. Stage 2는 참고 자료별 모티브와 구성을 image-prompts.json에 연결하고 사실을 검증한다. Stage 3은 독자적 SVG를 제작하며 모든 신규 이미지는 흰색 #FFFFFF 배경을 필수로 한다. 접근 불가 자료는 확인했다고 표시하지 않으며 기존 콘텐츠는 보존한다. 상세 기준은 [CONTENT.md](CONTENT.md)를 따른다.
