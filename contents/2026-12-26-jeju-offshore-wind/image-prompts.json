@@ -11,26 +11,38 @@
       "source_url": "https://www.kepco-enc.com/portal/selectBbsNttView.do?bbsNo=244&key=1456&nttNo=42125",
       "image_url": "https://www.kepco-enc.com/imageView.do?fileNm=202309150129148650.png&program=editor",
       "publisher": "한국전력기술",
-      "access_status": "image_search_visual_inspected",
-      "observed_features": "항공 시점, 흰색 터빈, 설치선 갑판과 크레인",
-      "rights_notes": "제주한림 별개 사업, 형태만 참고"
+      "access_status": "UNVERIFIED",
+      "observed_features": null,
+      "rights_notes": "원본 미사용",
+      "status": "UNVERIFIED",
+      "checked_at": "2026-12-26T01:06:07.864Z",
+      "method": "not visually retrieved in recovery",
+      "intended_use": "excluded"
     },
     {
       "id": "v2",
       "source_url": "https://www.wind-turbine-models.com/turbines/2576-doosan-winds5500",
       "image_url": "https://data.wind-turbine-models.com/fotos/1080/turbine-doosan_winds5500-LlDXtbQEsql.jpg",
       "publisher": "Wind Turbine Models",
-      "access_status": "image_search_visual_inspected",
-      "observed_features": "3개 블레이드, 설치 플랫폼, 크레인과 하부 구조",
-      "rights_notes": "별개 기종, 복제 금지"
+      "access_status": "UNVERIFIED",
+      "observed_features": null,
+      "rights_notes": "원본 미사용",
+      "status": "UNVERIFIED",
+      "checked_at": "2026-12-26T01:06:07.864Z",
+      "method": "not visually retrieved in recovery",
+      "intended_use": "excluded"
     },
     {
       "id": "v5",
       "source_url": "https://www.mt.co.kr/industry/2024/09/12/2024091210194927849",
       "publisher": "머니투데이",
-      "access_status": "image_search_visual_inspected",
-      "observed_features": "나셀 근접 시점, 뒤쪽 터빈의 원근",
-      "rights_notes": "별개 시설, 형태만 참고"
+      "access_status": "UNVERIFIED",
+      "observed_features": null,
+      "rights_notes": "원본 미사용",
+      "status": "UNVERIFIED",
+      "checked_at": "2026-12-26T01:06:07.864Z",
+      "method": "not visually retrieved in recovery",
+      "intended_use": "excluded"
     }
   ],
   "images": [
@@ -39,67 +51,64 @@
       "filename": "contract.svg",
       "position": "계약의 핵심 조건",
       "visual_type": "editorial data visualization",
-      "reference_ids": [
-        "v5"
-      ],
-      "motif": "나셀과 블레이드 실루엣",
+      "reference_ids": [],
+      "motif": "독자적 일반 풍력 설비 개념 도형",
       "composition": "좌측 핵심 계약 숫자와 기간, 우측 독자적 터빈 실루엣",
       "alt": "계약금액과 기간",
       "factual_constraints": "6195억원, 3.6%, 2026.12.22~2031.04.30; 실제 설비 아님",
       "source_urls": [
-        "https://www.specialtimes.co.kr/news/articleView.html?idxno=501881",
-        "https://www.mt.co.kr/industry/2024/09/12/2024091210194927849"
+        "https://www.specialtimes.co.kr/news/articleView.html?idxno=501881"
       ],
       "relative_path": "images/contract.svg",
       "theme": "white",
-      "fallback": "검증된 정보 기반 독자적 도표",
-      "background": "#FFFFFF"
+      "fallback": "독자적 데이터 시각화 및 일반 개념도; 실제 사진 참조 없음",
+      "background": "#FFFFFF",
+      "fact_ids": [
+        "F01"
+      ]
     },
     {
       "id": "farm",
       "filename": "farm.svg",
       "position": "110MW 해상풍력과 공급망",
       "visual_type": "isometric",
-      "reference_ids": [
-        "v4",
-        "v5"
-      ],
-      "motif": "항공 시점과 터빈 원근",
+      "reference_ids": [],
+      "motif": "독자적 일반 풍력 설비 개념 도형",
       "composition": "밝은 해역의 독자적 개념도와 110MW 및 11기 계획 표기",
       "alt": "해상풍력단지 개념도",
       "factual_constraints": "실제 배치 아님, 10MW급 11기 계획",
       "source_urls": [
         "https://www.alioplus.go.kr/news/newsDetail.do?brdSeq=30106",
-        "https://www.kepco-enc.com/portal/selectBbsNttView.do?bbsNo=244&key=1456&nttNo=42125",
-        "https://www.mt.co.kr/industry/2024/09/12/2024091210194927849"
+        "https://www.jejuenergy.or.kr/business-solar"
       ],
       "relative_path": "images/farm.svg",
       "theme": "white",
-      "fallback": "검증된 정보 기반 독자적 도표",
-      "background": "#FFFFFF"
+      "fallback": "독자적 데이터 시각화 및 일반 개념도; 실제 사진 참조 없음",
+      "background": "#FFFFFF",
+      "fact_ids": [
+        "F02"
+      ]
     },
     {
       "id": "installation",
       "filename": "installation.svg",
       "position": "공사 일정과 사업 리스크",
       "visual_type": "technical illustration",
-      "reference_ids": [
-        "v2",
-        "v4"
-      ],
-      "motif": "설치선 갑판, 크레인, 타워",
+      "reference_ids": [],
+      "motif": "독자적 일반 풍력 설비 개념 도형",
       "composition": "독자적 설치 개념도와 기상·조달·계통 리스크 주석",
       "alt": "해상풍력 설치 공정 개념도",
       "factual_constraints": "일반 공정, 실제 장비 및 공법 미확인",
       "source_urls": [
-        "https://www.specialtimes.co.kr/news/articleView.html?idxno=501881",
-        "https://www.kepco-enc.com/portal/selectBbsNttView.do?bbsNo=244&key=1456&nttNo=42125",
-        "https://www.wind-turbine-models.com/turbines/2576-doosan-winds5500"
+        "https://www.specialtimes.co.kr/news/articleView.html?idxno=501881"
       ],
       "relative_path": "images/installation.svg",
       "theme": "white",
-      "fallback": "검증된 정보 기반 독자적 도표",
-      "background": "#FFFFFF"
+      "fallback": "독자적 데이터 시각화 및 일반 개념도; 실제 사진 참조 없음",
+      "background": "#FFFFFF",
+      "fact_ids": [
+        "F01"
+      ]
     }
   ]
 }
