@@ -1,6 +1,6 @@
 {
   "mode": "production",
-  "active_content": "contents/kr/2026-12-26-kospi-foreign-ownership-decline",
+  "active_content": null,
   "topic": "주식 및 산업 관련 주요 헤드라인",
   "stages": [
     {
@@ -14,7 +14,7 @@
         "news-graph.json",
         "insight.json"
       ],
-      "command": "commands/01-research/03-verification.md"
+      "command": "commands/01-research/01-discovery.md"
     },
     {
       "id": 2,
@@ -54,12 +54,6 @@
   },
   "market": "kr",
   "research": {
-    "step": "verification",
-    "failure": {
-      "id": "krx-foreign-ownership-and-net-selling",
-      "reason": "매일경제와 연합뉴스 본문 수치 일치하지만 동일 KRX 원천이며, 거래소 통계 화면에서 대상 날짜·기간 수치를 직접 조회하지 못함. 새 공식 자료 확보 필요.",
-      "count": 3,
-      "exhausted": true
-    }
+    "step": "discovery"
   }
 }
