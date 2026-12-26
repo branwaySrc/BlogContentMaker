@@ -1,12 +1,12 @@
 {
   "mode": "production",
-  "active_content": "contents/kr/2026-12-26-korea-growth-employment-divergence",
+  "active_content": "contents/kr/2026-12-26-samsung-micron-market-cap-comparison",
   "topic": "주식 및 산업 관련 주요 헤드라인",
   "stages": [
     {
       "id": 1,
       "task": "research_and_strategy",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "candidates.json",
         "research.json",
@@ -14,12 +14,12 @@
         "news-graph.json",
         "insight.json"
       ],
-      "command": "commands/01-research/01-discovery.md"
+      "command": "commands/01-research/03-verification.md"
     },
     {
       "id": 2,
       "task": "write_package_and_lock_evidence",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "content.md",
         "image-prompts.json",
@@ -33,7 +33,7 @@
     {
       "id": 3,
       "task": "svg_refine_review_and_deploy",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "images/*.svg",
         "image-review.json"
@@ -53,12 +53,13 @@
     "command": "commands/03-svg/deploy.md"
   },
   "market": "kr",
-  "editorial_blobs": {
-    "content.md": "c04e15329e6e41cbac268d3e4792db87c1bb352d",
-    "final.md": "d23fc468e4539e229ac7651bbb7aeedd00ea92e4",
-    "index.html": "7bddf075621d96a5eaedf2b30cf2745f1c9e834a",
-    "image-prompts.json": "98d08f4bc03e43be6f498651bbd794bfa617613c",
-    "metadata.json": "ed6fc3cd310d2eb4b5f67de8803f4ac46aaeeba9",
-    "evidence.json": "42a1341a80e87a673ec13d7b723bb427864633fb"
+  "research": {
+    "step": "verification",
+    "failure": {
+      "id": "samsung-micron-comparable-market-cap",
+      "reason": "12월 23일 삼성전자 보통주·우선주 합산 시총과 마이크론 시총의 동일 기준 비교를 공식 원문 또는 독립 원천 2곳으로 확인하지 못함. 삼성전자 및 마이크론 공식 영업실적은 확인했으나 회계기간도 다르므로 기사 비교 수치를 그대로 확정할 수 없음. 동일일 주식종류·환율·시총 원자료 확보 필요.",
+      "count": 3,
+      "exhausted": true
+    }
   }
 }

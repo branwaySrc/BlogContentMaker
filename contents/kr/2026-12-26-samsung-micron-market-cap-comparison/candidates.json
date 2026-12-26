@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-26",
+  "selected": {
+    "title": "삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크론",
+    "url": "https://www.mk.co.kr/news/stock/12243168",
+    "published_at": "2026-12-26T13:59:00+09:00",
+    "event_id": "samsung-micron-market-cap-comparison",
+    "reason": "메모리 반도체 대표 기업의 이익과 시장 평가 차이는 국내 증시의 가치평가와 반도체 산업 전망에 영향을 준다.",
+    "ratings": {
+      "impact": 5,
+      "scale": 5,
+      "connections": 5,
+      "credibility": 4,
+      "novelty": 5,
+      "continuity": 4,
+      "freshness": 5
+    },
+    "score": 96
+  },
+  "ranked": [
+    {
+      "title": "삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크론",
+      "url": "https://www.mk.co.kr/news/stock/12243168",
+      "published_at": "2026-12-26T13:59:00+09:00",
+      "event_id": "samsung-micron-market-cap-comparison",
+      "reason": "메모리 반도체 대표 기업의 이익과 시장 평가 차이는 국내 증시의 가치평가와 반도체 산업 전망에 영향을 준다.",
+      "ratings": {
+        "impact": 5,
+        "scale": 5,
+        "connections": 5,
+        "credibility": 4,
+        "novelty": 5,
+        "continuity": 4,
+        "freshness": 5
+      },
+      "score": 96
+    },
+    {
+      "title": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
+      "url": "https://www.mk.co.kr/news/stock/12243148",
+      "published_at": "2026-12-26T11:06:00+09:00",
+      "event_id": "kospi-2027-domestic-forecast",
+      "reason": "이익 및 밸류에이션 전망의 변화가 주식시장 기대에 영향을 준다.",
+      "ratings": {
+        "impact": 5,
+        "scale": 4,
+        "connections": 5,
+        "credibility": 4,
+        "novelty": 3,
+        "continuity": 4,
+        "freshness": 5
+      },
+      "score": 89
+    },
+    {
+      "title": "“주식 왜했나, 내가 밉네요”…예금 이자보다 못한 종목 얼마나 되나",
+      "url": "https://www.mk.co.kr/news/stock/12243159",
+      "published_at": "2026-12-26T13:15:00+09:00",
+      "event_id": "korea-equity-market-breadth-2026",
+      "reason": "지수와 개별 종목의 수익률 격차는 시장 집중도 및 투자 수급의 위험을 보여준다.",
+      "ratings": {
+        "impact": 5,
+        "scale": 4,
+        "connections": 4,
+        "credibility": 4,
+        "novelty": 4,
+        "continuity": 4,
+        "freshness": 5
+      },
+      "score": 88
+    },
+    {
+      "title": "주식도 ETF도 개미 발길 끊겼네",
+      "url": "https://www.mk.co.kr/news/stock/12242959",
+      "published_at": "2026-12-25T17:09:00+09:00",
+      "event_id": "retail-etf-net-buying-slowdown",
+      "reason": "개인 ETF 순매수 둔화가 시장 유동성에 영향을 줄 수 있다.",
+      "ratings": {
+        "impact": 4,
+        "scale": 4,
+        "connections": 4,
+        "credibility": 4,
+        "novelty": 4,
+        "continuity": 4,
+        "freshness": 1
+      },
+      "score": 71
+    }
+  ]
+}

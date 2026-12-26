@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "삼성전자의 2026년 1~3분기 누계 영업이익은 254.1657조 원이며 3분기 영업이익은 107.4405조 원으로 10월 29일 잠정 공정공시했다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "primary",
+          "origin": "mk-20261226-valuation-report",
+          "url": "https://www.mk.co.kr/news/stock/12243168",
+          "publisher": "매일경제",
+          "published": "2026-12-26T13:59:00+09:00",
+          "checked_at": "2026-12-26T15:29:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "삼성전자 1~3분기 영업이익 약 254조원 및 12월 23일 삼성전자·마이크론 시총 비교 보도. 시총 수치는 독립 확인 미완료.",
+          "result_id": "turn771347view0"
+        },
+        {
+          "role": "official",
+          "origin": "samsung-20261029-earnings",
+          "url": "https://www.samsung.com/sec/ir/reports-disclosures/public-disclosure/4081/",
+          "publisher": "삼성전자 IR",
+          "published": "2026-10-29",
+          "checked_at": "2026-12-26T15:29:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "1~3분기 누계 영업이익 2,541,657억원, 3분기 1,074,405억원. 잠정 공정공시.",
+          "result_id": "turn338961view0"
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "claim": "마이크론의 2026 회계연도는 9월 3일 종료됐으며 GAAP 연간 영업이익은 993.40억 달러, 4분기 영업이익은 437.51억 달러다. 삼성전자 1~3분기 누계와 동일 기간이 아니다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "official",
+          "origin": "micron-20260930-results",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/?aff_unique2=unknown&code=unknown",
+          "publisher": "Micron Technology IR",
+          "published": "2026-09-30",
+          "checked_at": "2026-12-26T15:29:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "2026 회계연도 영업이익 99,340백만 달러, 4분기 43,751백만 달러, 회계연도 종료 9월 3일. GAAP 기준.",
+          "result_id": "turn134107view0"
+        }
+      ]
+    },
+    {
+      "id": "F3",
+      "claim": "연합뉴스는 12월 23일 삼성전자 종가 180,800원을 보도했다. 양사의 동일일 시총을 독립적으로 확인한 자료는 아니다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "secondary",
+          "origin": "yna-20261223-market-report",
+          "url": "https://www.yna.co.kr/view/AKR20261223037651008?section=economy/all",
+          "publisher": "연합뉴스",
+          "published": "2026-12-23T15:48:00+09:00",
+          "checked_at": "2026-12-26T15:29:00+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "삼성전자 12월 23일 종가 180,800원 확인. 미국 직전 거래일 마이크론 주가 하락 보도. 양사 동일 기준 시총 수치 미제공.",
+          "result_id": "turn134107view1"
+        }
+      ]
+    }
+  ],
+  "visuals": [],
+  "recovery": [
+    {
+      "id": "samsung-micron-comparable-market-cap",
+      "attempts": [
+        {
+          "checked_at": "2026-12-26T15:29:00+09:00",
+          "query": "삼성전자 마이크론 시가총액 1181조 1167조 2026년 12월 23일",
+          "result": "삼성전자 보통주 시총 보조 자료 및 공식 실적 자료 확인. 양사 동일 기준 시총 미확인."
+        },
+        {
+          "checked_at": "2026-12-26T15:29:00+09:00",
+          "query": "한국경제·연합뉴스 마이크론 삼성전자 시총 12월 2026",
+          "result": "다른 기준일의 시총 기사 및 12월 23일 주가 기사 확인. 해당 날짜 합산 시총·환율 비교 미확인."
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "stage": 1,
+    "status": "BLOCKED",
+    "checked_at": "2026-12-26T15:29:00+09:00",
+    "blockers": [
+      "samsung-micron-comparable-market-cap"
+    ]
+  }
+}
