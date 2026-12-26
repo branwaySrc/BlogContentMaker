@@ -1,0 +1,98 @@
+{
+  "status": "planned",
+  "theme": "white",
+  "images": [
+    {
+      "id": "gdp-scenarios",
+      "position": "1. 2035년 GDP 시나리오",
+      "alt": "AI 미도입 대비 2035년 GDP 수준: 제한적 1.6%, 상당한 3.2%, 급진적 6.94%",
+      "visual_type": "horizontal-bar-chart",
+      "composition": "동일 0~7% 가로축에 세 막대, 값 직접 표기. 제목 아래 기준과 시점, 오른쪽 하단 별도 주석에 급진적 총요소생산성 7.11%.",
+      "motif": "공통 기준선과 세 단계의 생산성 시나리오",
+      "fact_ids": [
+        "F1"
+      ],
+      "factual_constraints": [
+        "GDP 수준 차이이며 연간 성장률이 아님",
+        "제한적·상당한 수치는 약값",
+        "총요소생산성은 GDP와 동일 지표가 아님"
+      ],
+      "source_urls": [
+        "https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9621&key=2507040045"
+      ],
+      "reference_ids": [],
+      "fallback": "공식 수치만 사용한 독자 벡터 도표",
+      "relative_path": "images/gdp-scenarios.svg"
+    },
+    {
+      "id": "productivity-employment",
+      "position": "2. 생산성과 총고용",
+      "alt": "AI 활용기업 노동생산성 약 4.5%와 총고용 추정 기본 -0.04%, 급진적 -0.25%의 서로 다른 비교 기준",
+      "visual_type": "two-panel-metric-diagram",
+      "composition": "왼쪽 기업 단위 노동생산성 비교, 오른쪽 2035년 총고용 추정 두 막대. 패널마다 별도 축과 모집단·시점 명시. 가운데 구분선으로 직접 비교 금지.",
+      "motif": "기업 생산성과 거시 고용의 서로 다른 측정 단위",
+      "fact_ids": [
+        "F2",
+        "F4"
+      ],
+      "factual_constraints": [
+        "4.5%는 회귀 추정 결과, 인과 확정 아님",
+        "총고용은 AI 미도입 대비 수준 차이",
+        "두 지표를 같은 축에 배치하지 않음"
+      ],
+      "source_urls": [
+        "https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9621&key=2507040045"
+      ],
+      "reference_ids": [],
+      "fallback": "분리된 두 지표의 독자 도식",
+      "relative_path": "images/productivity-employment.svg"
+    },
+    {
+      "id": "industry-employment",
+      "position": "3. 산업별 고용 변화",
+      "alt": "기본모형 국내 AI 전량 공급 가정: 정보통신업 +9.34%, 금융보험업 -3.04%, 제조업 -0.09%",
+      "visual_type": "diverging-bar-chart",
+      "composition": "공통 0축 좌우 발산 막대, -4~10% 동일 눈금. 제조업의 작은 값은 확대 없이 직접 라벨로 표시. 하단 가정 명기.",
+      "motif": "업종별 노동수요의 방향 차이",
+      "fact_ids": [
+        "F3"
+      ],
+      "factual_constraints": [
+        "2035년 AI 미도입 대비",
+        "기본모형 및 국내 전량 공급 가정",
+        "개별 기업 고용 예측 아님"
+      ],
+      "source_urls": [
+        "https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9621&key=2507040045"
+      ],
+      "reference_ids": [],
+      "fallback": "독자 발산형 막대 도표",
+      "relative_path": "images/industry-employment.svg"
+    },
+    {
+      "id": "domestic-value-chain",
+      "position": "4. 국내 공급과 해외 공급",
+      "alt": "AI 도입 기업에서 국내 또는 해외 AI 공급자로 지출이 이어지고 국내 부가가치와 고용 경로가 달라지는 개념도",
+      "visual_type": "conceptual-flow-diagram",
+      "composition": "중앙 AI 도입기업에서 상하 분기로 국내 모델·클라우드·운영과 해외 모델·서비스로 연결. 각 분기 끝에 국내 정보통신 고용 방향을 조건부 표기. 하단에 소비 위축 등 별도 위험 경로.",
+      "motif": "공급망 내 가치 귀속과 수요 피드백",
+      "fact_ids": [
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "factual_constraints": [
+        "개념도, 비용 비율이나 실제 계약을 의미하지 않음",
+        "해외 전량 공급 시 국내 정보통신 고용 감소 가능성",
+        "수요 위축은 기본모형 미반영"
+      ],
+      "source_urls": [
+        "https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9621&key=2507040045",
+        "https://www.hani.co.kr/arti/economy/economy_general/1293693.html"
+      ],
+      "reference_ids": [],
+      "fallback": "검증된 조건만 사용한 독자 흐름도",
+      "relative_path": "images/domestic-value-chain.svg"
+    }
+  ]
+}
