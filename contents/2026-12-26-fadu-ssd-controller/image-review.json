@@ -6,7 +6,7 @@
   "gate": {
     "status": "BLOCKED",
     "blockers": [
-      "SVG 전후 렌더링 검수 필요"
+      "SVG 고도화 및 실제 전후 표시 검수 미완료"
     ]
   }
 }

@@ -10,22 +10,12 @@
         {
           "url": "https://samara.kr/disclosure/20261224900125",
           "publisher": "사말아",
-          "result_id": "turn251016view0",
-          "evidence": "92~120행: 계약액, 매출액, 기간, 결제 및 취소 조건",
+          "result_id": "turn946133view0",
+          "evidence": "96~120행: 계약금액, 매출, 계약기간 및 이행 조건",
           "published": "2026-12-24",
           "access": "RETURNED_BODY",
           "method": "web",
-          "checked_at": "2026-12-26T01:54:37.563Z"
-        },
-        {
-          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502075",
-          "publisher": "스페셜타임스",
-          "result_id": "turn251016search4",
-          "evidence": "공시 전문 전재: 계약 조건 및 금액",
-          "published": "2026-12-24",
-          "access": "RETURNED_BODY",
-          "method": "web",
-          "checked_at": "2026-12-26T01:54:37.563Z"
+          "checked_at": "2026-12-26"
         }
       ]
     },
@@ -38,22 +28,12 @@
         {
           "url": "https://samara.kr/disclosure/20261224900125",
           "publisher": "사말아",
-          "result_id": "turn251016view0",
-          "evidence": "92~120행: 계약액, 매출액, 기간, 결제 및 취소 조건",
+          "result_id": "turn946133view0",
+          "evidence": "96~120행: 계약금액, 매출, 계약기간 및 이행 조건",
           "published": "2026-12-24",
           "access": "RETURNED_BODY",
           "method": "web",
-          "checked_at": "2026-12-26T01:54:37.563Z"
-        },
-        {
-          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502075",
-          "publisher": "스페셜타임스",
-          "result_id": "turn251016search4",
-          "evidence": "공시 전문 전재: 계약 조건 및 금액",
-          "published": "2026-12-24",
-          "access": "RETURNED_BODY",
-          "method": "web",
-          "checked_at": "2026-12-26T01:54:37.563Z"
+          "checked_at": "2026-12-26"
         }
       ]
     },
@@ -66,12 +46,12 @@
         {
           "url": "https://www.fadu.io/product/ssd-controllers/",
           "publisher": "FADU",
-          "result_id": "turn251016view1",
-          "evidence": "23~24행 기업용 SSD 컨트롤러 및 AI 인프라 설명",
+          "result_id": "turn946133view1",
+          "evidence": "23~24행: 기업용 SSD 컨트롤러와 AI 인프라",
           "published": null,
           "access": "RETURNED_BODY",
           "method": "web",
-          "checked_at": "2026-12-26T01:54:37.563Z"
+          "checked_at": "2026-12-26"
         }
       ]
     },
@@ -84,22 +64,12 @@
         {
           "url": "https://samara.kr/disclosure/20261224900125",
           "publisher": "사말아",
-          "result_id": "turn251016view0",
-          "evidence": "92~120행: 계약액, 매출액, 기간, 결제 및 취소 조건",
+          "result_id": "turn946133view0",
+          "evidence": "10~13행: 코스닥 440110",
           "published": "2026-12-24",
           "access": "RETURNED_BODY",
           "method": "web",
-          "checked_at": "2026-12-26T01:54:37.563Z"
-        },
-        {
-          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502075",
-          "publisher": "스페셜타임스",
-          "result_id": "turn251016search4",
-          "evidence": "공시 전문 전재: 계약 조건 및 금액",
-          "published": "2026-12-24",
-          "access": "RETURNED_BODY",
-          "method": "web",
-          "checked_at": "2026-12-26T01:54:37.563Z"
+          "checked_at": "2026-12-26"
         }
       ]
     },
@@ -112,22 +82,12 @@
         {
           "url": "https://samara.kr/disclosure/20261224900125",
           "publisher": "사말아",
-          "result_id": "turn251016view0",
-          "evidence": "92~120행: 계약액, 매출액, 기간, 결제 및 취소 조건",
+          "result_id": "turn946133view0",
+          "evidence": "120행: 취소액 0.5%와 불가피한 직접비용 중 작은 금액",
           "published": "2026-12-24",
           "access": "RETURNED_BODY",
           "method": "web",
-          "checked_at": "2026-12-26T01:54:37.563Z"
-        },
-        {
-          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502075",
-          "publisher": "스페셜타임스",
-          "result_id": "turn251016search4",
-          "evidence": "공시 전문 전재: 계약 조건 및 금액",
-          "published": "2026-12-24",
-          "access": "RETURNED_BODY",
-          "method": "web",
-          "checked_at": "2026-12-26T01:54:37.563Z"
+          "checked_at": "2026-12-26"
         }
       ]
     }
@@ -136,7 +96,7 @@
   "gate": {
     "stage": 2,
     "status": "PASS",
-    "checked_at": "2026-12-26T01:54:37.563Z",
+    "checked_at": "2026-12-26",
     "blockers": [],
     "limitations": [
       "공시 전재 사용, DART 직접 열람 미실행",
@@ -151,13 +111,12 @@
     {
       "status": "completed",
       "attempts": [
-        "turn251016view0",
-        "turn251016view1",
-        "turn251016search4"
+        "turn946133view0",
+        "turn946133view1",
+        "turn946133search2"
       ],
       "changes": [
-        "실제 반환된 근거로 교체",
-        "미검증 비핵심 누계 주장 및 출처 삭제"
+        "실제 반환 본문으로 근거 교체"
       ]
     }
   ]
