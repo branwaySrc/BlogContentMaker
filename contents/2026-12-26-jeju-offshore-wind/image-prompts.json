@@ -15,8 +15,8 @@
       "observed_features": null,
       "rights_notes": "원본 미사용",
       "status": "UNVERIFIED",
-      "checked_at": "2026-12-26T01:06:07.864Z",
-      "method": "not visually retrieved in recovery",
+      "checked_at": "2026-12-26T01:09:28.459Z",
+      "method": "not visually inspected; excluded",
       "intended_use": "excluded"
     },
     {
@@ -28,8 +28,8 @@
       "observed_features": null,
       "rights_notes": "원본 미사용",
       "status": "UNVERIFIED",
-      "checked_at": "2026-12-26T01:06:07.864Z",
-      "method": "not visually retrieved in recovery",
+      "checked_at": "2026-12-26T01:09:28.459Z",
+      "method": "not visually inspected; excluded",
       "intended_use": "excluded"
     },
     {
@@ -40,8 +40,8 @@
       "observed_features": null,
       "rights_notes": "원본 미사용",
       "status": "UNVERIFIED",
-      "checked_at": "2026-12-26T01:06:07.864Z",
-      "method": "not visually retrieved in recovery",
+      "checked_at": "2026-12-26T01:09:28.459Z",
+      "method": "not visually inspected; excluded",
       "intended_use": "excluded"
     }
   ],
@@ -78,7 +78,7 @@
       "alt": "해상풍력단지 개념도",
       "factual_constraints": "실제 배치 아님, 10MW급 11기 계획",
       "source_urls": [
-        "https://www.alioplus.go.kr/news/newsDetail.do?brdSeq=30106",
+        "https://www.smedaily.co.kr/news/articleView.html?idxno=368000",
         "https://www.jejuenergy.or.kr/business-solar"
       ],
       "relative_path": "images/farm.svg",
