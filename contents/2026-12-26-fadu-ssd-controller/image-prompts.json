@@ -1,0 +1,89 @@
+{
+  "status": "planned",
+  "theme": "white",
+  "size": [
+    1600,
+    900
+  ],
+  "visual_references": [
+    {
+      "id": "V02",
+      "source_url": "https://www.fadu.io/product/ssd-controllers/",
+      "image_url": null,
+      "status": "CAPTION_ONLY",
+      "checked_at": "2026-12-26T01:26:55.671Z",
+      "method": "open text",
+      "result_id": "turn318518view0",
+      "observed_features": null,
+      "intended_use": "제품 설명만 사용",
+      "rights_notes": "원본 이미지 미사용"
+    }
+  ],
+  "images": [
+    {
+      "id": "contract",
+      "position": "계약의 핵심 조건",
+      "filename": "contract.svg",
+      "relative_path": "images/contract.svg",
+      "alt": "계약액과 전년도 매출 비교",
+      "visual_type": "editorial bar chart",
+      "composition": "924.19억원 대비 472.39억원, 51.11%; 서로 다른 지표임을 명시",
+      "motif": "독자적 정보 도형",
+      "reference_ids": [],
+      "fact_ids": [
+        "F01"
+      ],
+      "source_urls": [
+        "https://samara.kr/disclosure/20261224900125",
+        "https://www.fntoday.co.kr/news/articleView.html?idxno=411270"
+      ],
+      "factual_constraints": "924.19억원 대비 472.39억원, 51.11%; 서로 다른 지표임을 명시",
+      "fallback": "독자적 도표 및 일반 개념도",
+      "theme": "white"
+    },
+    {
+      "id": "architecture",
+      "position": "SSD 컨트롤러는 왜 중요한가",
+      "filename": "architecture.svg",
+      "relative_path": "images/architecture.svg",
+      "alt": "호스트와 컨트롤러 및 NAND 데이터 흐름 개념도",
+      "visual_type": "technical illustration",
+      "composition": "일반적인 구조만 표시, 실제 파두 제품 배치 아님",
+      "motif": "독자적 정보 도형",
+      "reference_ids": [],
+      "fact_ids": [
+        "F03"
+      ],
+      "source_urls": [
+        "https://www.fadu.io/product/ssd-controllers/",
+        "https://www.fajournal.com/news/articleView.html?idxno=21788"
+      ],
+      "factual_constraints": "일반적인 구조만 표시, 실제 파두 제품 배치 아님",
+      "fallback": "독자적 도표 및 일반 개념도",
+      "theme": "white"
+    },
+    {
+      "id": "timeline",
+      "position": "수주와 매출 사이의 위험",
+      "filename": "timeline.svg",
+      "relative_path": "images/timeline.svg",
+      "alt": "발주·납품·결제 및 취소 조건",
+      "visual_type": "timeline",
+      "composition": "2026.12.23 발주, 2027.09.30 예정 납기, 납품 후 30일 이내 결제; 변경 가능, 취소 배상 조건",
+      "motif": "독자적 정보 도형",
+      "reference_ids": [],
+      "fact_ids": [
+        "F01",
+        "F02",
+        "F06"
+      ],
+      "source_urls": [
+        "https://samara.kr/disclosure/20261224900125",
+        "https://www.fntoday.co.kr/news/articleView.html?idxno=411270"
+      ],
+      "factual_constraints": "2026.12.23 발주, 2027.09.30 예정 납기, 납품 후 30일 이내 결제; 변경 가능, 취소 배상 조건",
+      "fallback": "독자적 도표 및 일반 개념도",
+      "theme": "white"
+    }
+  ]
+}
