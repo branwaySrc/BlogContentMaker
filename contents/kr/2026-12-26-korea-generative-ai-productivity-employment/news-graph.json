@@ -1,0 +1,26 @@
+{
+  "root": "korea-generative-ai-productivity-employment",
+  "nodes": [
+    {
+      "id": "N1",
+      "parent": "korea-generative-ai-productivity-employment",
+      "relation": "IMPACTS",
+      "fact_id": "F5",
+      "url": "https://www.hani.co.kr/arti/economy/economy_general/1293693.html",
+      "summary": "AI 서비스 국내 공급 비중이 국내 IT 고용의 방향을 좌우할 수 있다."
+    },
+    {
+      "id": "N2",
+      "parent": "korea-generative-ai-productivity-employment",
+      "relation": "RISKS",
+      "fact_id": "F6",
+      "url": "https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9621&key=2507040045",
+      "summary": "노동소득 감소와 수요 위축을 포함하면 GDP 상승 효과가 약해질 수 있다."
+    }
+  ],
+  "counter_search": {
+    "query": "생성형 AI 국회예산정책처 2035 수입 의존 소비 위축 고용 생산성 한계 2026 12",
+    "result": "공식 자료와 관련 보도에서 해외 공급 의존 및 소비 위축이 결과를 바꿀 수 있음을 확인.",
+    "node": "N2"
+  }
+}

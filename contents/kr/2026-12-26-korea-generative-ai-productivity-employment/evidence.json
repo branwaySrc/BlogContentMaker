@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "2035년 AI 미도입 대비 실질 GDP 수준은 제한적 확산 약 1.6%, 상당한 확산 약 3.2%, 급진적 확산 6.94% 높게 추정된다. 급진적 확산 총요소생산성은 7.11% 증가한다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "official",
+          "origin": "NABO-2026-12-23-111",
+          "url": "https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9621&key=2507040045",
+          "publisher": "국회예산정책처",
+          "published": "2026-12-23",
+          "checked_at": "2026-12-26T21:05:10+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "보도자료의 시나리오별 GDP 및 총요소생산성 추정치",
+          "result_id": "turn662818view0"
+        },
+        {
+          "role": "primary",
+          "origin": "NABO-2026-12-23-111",
+          "url": "https://www.mk.co.kr/news/economy/12243189",
+          "publisher": "매일경제",
+          "published": "2026-12-26T15:19:00+09:00",
+          "checked_at": "2026-12-26T21:05:10+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "급진적 확산 GDP 6.94%, 총요소생산성 7.11%",
+          "result_id": "turn205247view0"
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "claim": "2035년 총고용은 AI 미도입 대비 기본모형 약 0.04%, 급진적 확산 0.25% 감소할 것으로 추정된다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "official",
+          "origin": "NABO-2026-12-23-111",
+          "url": "https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9621&key=2507040045",
+          "publisher": "국회예산정책처",
+          "published": "2026-12-23",
+          "checked_at": "2026-12-26T21:05:10+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "기본 및 급진적 확산의 총고용 추정치",
+          "result_id": "turn662818view0"
+        },
+        {
+          "role": "primary",
+          "origin": "NABO-2026-12-23-111",
+          "url": "https://www.mk.co.kr/news/economy/12243189",
+          "publisher": "매일경제",
+          "published": "2026-12-26T15:19:00+09:00",
+          "checked_at": "2026-12-26T21:05:10+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "기본 및 급진적 확산의 고용 변화",
+          "result_id": "turn205247view0"
+        }
+      ]
+    },
+    {
+      "id": "F3",
+      "claim": "기본모형에서 AI 서비스를 국내 정보통신업이 전량 공급한다는 조건하에 정보통신업 고용은 9.34% 증가, 금융보험업은 3.04% 감소, 제조업은 0.09% 감소한다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "official",
+          "origin": "NABO-2026-12-23-111",
+          "url": "https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9621&key=2507040045",
+          "publisher": "국회예산정책처",
+          "published": "2026-12-23",
+          "checked_at": "2026-12-26T21:05:10+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "국내 전량 공급 가정의 산업별 고용 추정",
+          "result_id": "turn662818view0"
+        },
+        {
+          "role": "primary",
+          "origin": "NABO-2026-12-23-111",
+          "url": "https://www.mk.co.kr/news/economy/12243189",
+          "publisher": "매일경제",
+          "published": "2026-12-26T15:19:00+09:00",
+          "checked_at": "2026-12-26T21:05:10+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "정보통신업 및 금융보험업 기본모형 추정",
+          "result_id": "turn205247view0"
+        }
+      ]
+    },
+    {
+      "id": "F4",
+      "claim": "패널회귀모형에서 AI 활용기업의 평균 노동생산성은 미활용 기업 대비 약 4.5% 높게 추정되었다.",
+      "critical": false,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "official",
+          "origin": "NABO-2026-12-23-111",
+          "url": "https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9621&key=2507040045",
+          "publisher": "국회예산정책처",
+          "published": "2026-12-23",
+          "checked_at": "2026-12-26T21:05:10+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "근로자당 부가가치의 패널회귀 추정치",
+          "result_id": "turn662818view0"
+        },
+        {
+          "role": "primary",
+          "origin": "NABO-2026-12-23-111",
+          "url": "https://www.mk.co.kr/news/economy/12243189",
+          "publisher": "매일경제",
+          "published": "2026-12-26T15:19:00+09:00",
+          "checked_at": "2026-12-26T21:05:10+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "2017~2024 기업활동조사 분석",
+          "result_id": "turn205247view0"
+        }
+      ]
+    },
+    {
+      "id": "F5",
+      "claim": "AI 서비스를 전량 해외에서 공급하면 국내 정보통신업 고용이 AI 미도입 대비 오히려 감소할 가능성이 있다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "official",
+          "origin": "NABO-2026-12-23-111",
+          "url": "https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9621&key=2507040045",
+          "publisher": "국회예산정책처",
+          "published": "2026-12-23",
+          "checked_at": "2026-12-26T21:05:10+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "해외 전량 공급 가정의 고용 방향",
+          "result_id": "turn662818view0"
+        },
+        {
+          "role": "related",
+          "origin": "NABO-2026-12-23-111",
+          "url": "https://www.hani.co.kr/arti/economy/economy_general/1293693.html",
+          "publisher": "한겨레",
+          "published": "2026-12-25",
+          "checked_at": "2026-12-26T21:05:10+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "국내 공급 비중에 따른 고용 차이",
+          "result_id": "turn308526view0"
+        }
+      ]
+    },
+    {
+      "id": "F6",
+      "claim": "기본모형은 소득분배 악화 및 수요 위축의 부정적 충격을 배제했으며 이를 포함하면 성장 효과는 낮아질 수 있다.",
+      "critical": true,
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "role": "official",
+          "origin": "NABO-2026-12-23-111",
+          "url": "https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9621&key=2507040045",
+          "publisher": "국회예산정책처",
+          "published": "2026-12-23",
+          "checked_at": "2026-12-26T21:05:10+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "기본모형의 부정적 수요충격 배제",
+          "result_id": "turn662818view0"
+        },
+        {
+          "role": "related",
+          "origin": "NABO-2026-12-23-111",
+          "url": "https://www.hani.co.kr/arti/economy/economy_general/1293693.html",
+          "publisher": "한겨레",
+          "published": "2026-12-25",
+          "checked_at": "2026-12-26T21:05:10+09:00",
+          "method": "웹 본문 조회",
+          "access": "RETURNED_BODY",
+          "evidence": "소득분배·소비 위축 미반영 한계",
+          "result_id": "turn308526view0"
+        }
+      ]
+    }
+  ],
+  "visuals": [],
+  "recovery": {
+    "secondary_unavailable": "지정 보조 매체 한국경제·연합뉴스 검색에서 해당 보도 본문을 확인하지 못함. 공식 발표기관 원문으로 검증하고 한겨레 본문은 관련 기사로만 사용함."
+  },
+  "gate": {
+    "stage": 1,
+    "status": "PASS",
+    "checked_at": "2026-12-26T21:05:10+09:00",
+    "blockers": []
+  }
+}

@@ -1,6 +1,6 @@
 {
   "mode": "production",
-  "active_content": "contents/kr/2026-12-26-kospi-2027-domestic-forecast",
+  "active_content": "contents/kr/2026-12-26-korea-generative-ai-productivity-employment",
   "topic": "주식 및 산업 관련 주요 헤드라인",
   "stages": [
     {
@@ -19,7 +19,7 @@
     {
       "id": 2,
       "task": "write_package_and_lock_evidence",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "content.md",
         "image-prompts.json",
@@ -33,7 +33,7 @@
     {
       "id": 3,
       "task": "svg_refine_review_and_deploy",
-      "checked": true,
+      "checked": false,
       "outputs": [
         "images/*.svg",
         "image-review.json"
@@ -52,13 +52,5 @@
   "release": {
     "command": "commands/03-svg/deploy.md"
   },
-  "market": "kr",
-  "editorial_blobs": {
-    "content.md": "02c326b64cb28eb8aa96f2f644f1ecbc9cc5c84a",
-    "final.md": "3f1c6f5da11d358f748aa90548d58c8fe560292e",
-    "index.html": "5232d4eaa0db3177bf1128327085f32269dd2baa",
-    "metadata.json": "fb591463330ecb36d137502e55e3ed50736a10c2",
-    "image-prompts.json": "dcf8357c5b3b2ef1d2dc4647dbd1ca0ad4677bc3",
-    "evidence.json": "3c0e218e940d1204bc7af832b3c8a9ace5de2fb5"
-  }
+  "market": "kr"
 }

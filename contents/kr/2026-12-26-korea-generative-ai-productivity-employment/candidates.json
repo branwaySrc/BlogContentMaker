@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-26",
+  "selected": {
+    "title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소",
+    "url": "https://www.mk.co.kr/news/economy/12243189",
+    "published_at": "2026-12-26T15:19:00+09:00",
+    "event_id": "korea-generative-ai-productivity-employment",
+    "reason": "AI 도입에 따른 생산성과 산업별 노동수요의 재배분은 국내 IT 및 금융 산업의 중장기 비용·수익 구조에 영향을 줄 수 있다.",
+    "ratings": {
+      "impact": 5,
+      "scale": 5,
+      "connections": 5,
+      "credibility": 5,
+      "novelty": 4,
+      "continuity": 5
+    },
+    "freshness": 4,
+    "score": 95
+  },
+  "ranked": [
+    {
+      "title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소",
+      "url": "https://www.mk.co.kr/news/economy/12243189",
+      "published_at": "2026-12-26T15:19:00+09:00",
+      "event_id": "korea-generative-ai-productivity-employment",
+      "reason": "AI 도입에 따른 생산성과 산업별 노동수요의 재배분은 국내 IT 및 금융 산업의 중장기 비용·수익 구조에 영향을 줄 수 있다.",
+      "ratings": {
+        "impact": 5,
+        "scale": 5,
+        "connections": 5,
+        "credibility": 5,
+        "novelty": 4,
+        "continuity": 5
+      },
+      "freshness": 4,
+      "score": 95
+    },
+    {
+      "title": "“주식 왜했나, 내가 밉네요”…예금 이자보다 못한 종목 얼마나 되나",
+      "url": "https://www.mk.co.kr/news/stock/12243159",
+      "published_at": "2026-12-26T13:15:00+09:00",
+      "event_id": "korea-stock-return-concentration",
+      "reason": "지수와 개별 종목의 성과 괴리는 시장 내 수급 집중과 분산 위험을 설명한다.",
+      "ratings": {
+        "impact": 4,
+        "scale": 4,
+        "connections": 4,
+        "credibility": 4,
+        "novelty": 3,
+        "continuity": 4
+      },
+      "freshness": 4,
+      "score": 78
+    },
+    {
+      "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
+      "url": "https://www.mk.co.kr/news/stock/12243092",
+      "published_at": "2026-12-26T07:02:00+09:00",
+      "event_id": "kosdaq-year-end-seasonality",
+      "reason": "연말 수급 계절성에 관한 증권사 분석은 중소형주 변동성을 이해하는 데 참고가 된다.",
+      "ratings": {
+        "impact": 3,
+        "scale": 3,
+        "connections": 3,
+        "credibility": 3,
+        "novelty": 2,
+        "continuity": 2
+      },
+      "freshness": 3,
+      "score": 56
+    }
+  ]
+}

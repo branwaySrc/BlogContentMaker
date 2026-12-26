@@ -1,77 +1,17 @@
 [
   {
-    "title": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
-    "url": "https://www.mk.co.kr/news/stock/12243148",
-    "published_at": "2026-12-26T11:06:00+09:00",
-    "event_id": "kospi-2027-domestic-forecast",
-    "reason": "기업 이익과 가치평가 가정 변화가 시장 전반에 영향을 준다.",
-    "ratings": {
-      "impact": 5,
-      "scale": 4,
-      "connections": 5,
-      "credibility": 4,
-      "novelty": 3,
-      "continuity": 4
-    }
+    "title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소",
+    "url": "https://www.mk.co.kr/news/economy/12243189",
+    "published_at": "2026-12-26T15:19:00+09:00"
   },
   {
     "title": "“주식 왜했나, 내가 밉네요”…예금 이자보다 못한 종목 얼마나 되나",
     "url": "https://www.mk.co.kr/news/stock/12243159",
-    "published_at": "2026-12-26T13:15:00+09:00",
-    "event_id": "korea-equity-market-breadth-2026",
-    "reason": "대형주 집중과 개별 종목 수익률 차이가 시장 위험을 드러낸다.",
-    "ratings": {
-      "impact": 5,
-      "scale": 4,
-      "connections": 4,
-      "credibility": 4,
-      "novelty": 4,
-      "continuity": 4
-    }
-  },
-  {
-    "title": "주식도 ETF도 개미 발길 끊겼네",
-    "url": "https://www.mk.co.kr/news/stock/12242959",
-    "published_at": "2026-12-25T17:09:00+09:00",
-    "event_id": "retail-etf-net-buying-slowdown",
-    "reason": "ETF 순매수 둔화가 시장 유동성에 영향을 줄 수 있다.",
-    "ratings": {
-      "impact": 4,
-      "scale": 4,
-      "connections": 4,
-      "credibility": 4,
-      "novelty": 4,
-      "continuity": 4
-    }
-  },
-  {
-    "title": "공공기관 2차 이전 발표했지만 지원법 늦어져 '고용공백' 우려",
-    "url": "https://www.mk.co.kr/news/economy/12242997",
-    "published_at": "2026-12-25T17:15:00+09:00",
-    "event_id": "public-institution-relocation-employment-gap",
-    "reason": "지방 이전과 지역 고용 지원의 시차가 지역경제에 영향을 줄 수 있다.",
-    "ratings": {
-      "impact": 4,
-      "scale": 4,
-      "connections": 4,
-      "credibility": 4,
-      "novelty": 4,
-      "continuity": 5
-    }
+    "published_at": "2026-12-26T13:15:00+09:00"
   },
   {
     "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
     "url": "https://www.mk.co.kr/news/stock/12243092",
-    "published_at": "2026-12-26T07:02:00+09:00",
-    "event_id": "kosdaq-year-end-seasonality",
-    "reason": "연말 계절적 수급과 반도체 투자에 따른 중소형주 영향 전망이다.",
-    "ratings": {
-      "impact": 3,
-      "scale": 2,
-      "connections": 4,
-      "credibility": 4,
-      "novelty": 3,
-      "continuity": 2
-    }
+    "published_at": "2026-12-26T07:02:00+09:00"
   }
 ]
