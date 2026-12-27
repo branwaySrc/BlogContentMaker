@@ -1,6 +1,6 @@
 # 2 · 집필
 
-B의 insight.yaml, evidence.yaml, writing-profile.yaml와 candidates.yaml의 선정 기사 발행일을 읽는다. 기존 사실을 다시 검색하지 않는다. [키워드 선택](keywords.md)을 한 번만 수행한다.
+실제 work에서 선택된 Stage 2와 Stage 1 완료 상태를 확인한다. B의 insight.yaml, evidence.yaml, writing-profile.yaml와 candidates.yaml의 선정 기사 발행일을 읽는다. 필수 입력 누락은 MISSING_STAGE1_INPUT 및 누락 경로를 보고한다. 기존 사실을 다시 검색하지 않는다. [키워드 선택](keywords.md)을 한 번만 수행한다.
 
 - content.md 한 벌만 쓴다. 제목 → 도입 → 핵심 요약 → 소제목별 해설 → 선택 기업 → 관전 포인트 → 결론 → 출처 → 해시태그 순이다. 설정의 문체와 개수를 지킨다. 내부 ID는 본문에 쓰지 않는다.
 - 수치·기준일·단위를 대조하고 전망과 사실을 구분한다. 확인된 기업만 넣는다. 한국은 확인된 네이버증권 링크, 미국은 해당 기업 공식 IR 링크만 사용한다. 거래 권유는 금지한다.

@@ -1,26 +1,26 @@
 {
   "market": "kr",
-  "active_content": "contents/kr/2026-12-27-paper-carton-separate-recycling",
+  "active_content": null,
   "stages": [
     {
       "id": 1,
       "command": "commands/research.md",
-      "checked": true
+      "checked": false
     },
     {
       "id": 2,
       "command": "commands/writing.md",
-      "checked": true
+      "checked": false
     },
     {
       "id": 3,
       "command": "commands/visual.md",
-      "checked": true
+      "checked": false
     },
     {
       "id": 4,
       "command": "commands/publish.md",
-      "checked": true
+      "checked": false
     }
   ]
 }
