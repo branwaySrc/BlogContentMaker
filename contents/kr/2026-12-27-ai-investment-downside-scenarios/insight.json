@@ -34,5 +34,35 @@
         "F6"
       ]
     }
-  ]
+  ],
+  "keywords": {
+    "candidates": [
+      {
+        "keyword": "AI 거품",
+        "score": 3,
+        "signal_type": null,
+        "signal_value": null
+      },
+      {
+        "keyword": "2027년 한국 경제성장률",
+        "score": 3,
+        "signal_type": null,
+        "signal_value": null
+      },
+      {
+        "keyword": "AI 투자 감소 반도체 수출",
+        "score": 3,
+        "signal_type": null,
+        "signal_value": null
+      }
+    ],
+    "primary": "AI 거품",
+    "related": [
+      "AI 투자 감소 반도체 수출",
+      "2027년 한국 경제성장률"
+    ],
+    "source": null,
+    "checked_at": "2026-12-27T10:05:23+09:00",
+    "note": "네이버 자동완성 핵심어 1회 조회 접근 실패. 검색량·상대지수·제안어 확인 불가. 점수는 주제 일치·질문 직접 답변·범위 일치의 합이며, 동점은 독자 질문과 자연스러운 제목 표현으로 결정."
+  }
 }
