@@ -1,0 +1,41 @@
+sources:
+  - id: S1
+    media: 연합뉴스
+    url: https://www.yna.co.kr/view/AKR20261226047400002
+    date: "2026-12-27"
+    origin: 한국은행 의원실 제출 자료
+  - id: S2
+    media: 한국경제
+    url: https://www.hankyung.com/article/2026122737297
+    date: "2026-12-27"
+    origin: S1과 동일
+  - id: S3
+    media: 한국은행
+    url: https://www.bok.or.kr/portal/bbs/P0000593/view.do?menuNo=200769&nttId=11068040
+    date: "2026-12-23"
+    origin: 금융안정보고서 참고 1
+facts:
+  - id: F1
+    claim: 자영업자 대출 잔액 1097.4
+    unit: 조원
+    period: "2026년 3분기 말"
+    sources: [S1, S2, S3]
+  - id: F2
+    claim: 변동금리 비중 70.2
+    unit: "%"
+    period: "2026년 3분기 말"
+    sources: [S1, S2, S3]
+  - id: F3
+    claim: "대출금리 0.25%p 상승 시 연간 이자 증가액 약 1.9 (1097.4 × 0.702 × 0.0025 = 1.926)"
+    unit: 조원
+    period: "2026년 3분기 말 기준 조건부 시산"
+    sources: [S1, S2, S3]
+  - id: F4
+    claim: 취약 자영업자 연체율 12.54
+    unit: "%"
+    period: "2026년 3분기 말"
+    sources: [S3]
+counter_evidence:
+  - 대출 증가율은 전년동기 대비 0.4%로 둔화했고 취약차주 연체율은 전분기 12.71%보다 하락했다.
+  - 금리 상승 시산은 전망이 아니며 변동금리 대출에 전액 전가된다는 가정이다.
+  - 의원실 제출 원본은 미확보이며 두 보도는 동일 원천이다. 핵심 총액은 공식 보고서 수치로 재계산했다.
