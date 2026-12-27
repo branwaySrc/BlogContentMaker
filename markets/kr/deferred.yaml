@@ -1,0 +1,24 @@
+- event_id: kospi-foreign-ownership-decline
+  title: “새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저
+  url: https://www.mk.co.kr/news/stock/12243136
+  path: contents/kr/2026-12-26-kospi-foreign-ownership-decline
+  reason: 매일경제와 연합뉴스 본문 수치 일치하지만 동일 KRX 원천이며, 거래소 통계 화면에서 대상 날짜·기간 수치를 직접 조회하지 못함. 새 공식 자료 확보 필요.
+- event_id: samsung-micron-market-cap-comparison
+  title: 삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크론
+  url: https://www.mk.co.kr/news/stock/12243168
+  path: contents/kr/2026-12-26-samsung-micron-market-cap-comparison
+  reason: 12월 23일 삼성전자 보통주·우선주 합산 시총과 마이크론 시총의 동일 기준 비교를 공식 원문 또는 독립 원천 2곳으로 확인하지 못함. 삼성전자 및 마이크론 공식 영업실적은 확인했으나 회계기간도 다르므로 기사 비교 수치를 그대로 확정할 수 없음. 동일일 주식종류·환율·시총 원자료 확보 필요.
+- event_id: korea-margin-loans-rebound
+  title: 외국인 팔자에도 ‘빚투’ 증가 조짐…신용융자잔고 15거래일 연속 증가
+  url: https://www.mk.co.kr/news/stock/12243402
+  path: contents/kr/2026-12-27-korea-margin-loans-rebound
+  reason: 매일경제(2026-12-26 22:48 KST)와 연합뉴스(2026-12-26 07:00 KST)에서 12월 23일 양 시장 합산 26조372억원 및 15거래일 증가를 확인했으나 동일 금융투자협회 원천이며 보도 내용도 유사함. 금융투자협회 종합통계 포털은 프레임만 반환하여 대상 기간의 일별 수치 직접 확인 불가. 기사 소제목은 코스닥 단독으로 표기되어 본문과 불일치. 공식 일별 잔고 원자료 확인 필요.
+  secondary_url: https://www.yna.co.kr/view/AKR20261225017700008
+  official_url: https://freesis.kofia.or.kr/
+- event_id: korea-retail-top-ten-drawdowns
+  title: “1억 넣었으면 5천만원 넘게 날라갔다”…160%는 더 수익내야 ‘본전’
+  url: https://www.mk.co.kr/news/stock/12243437
+  published_at: '2026-12-27T08:07:00+09:00'
+  path: contents/kr/2026-12-27-korea-retail-top-ten-drawdowns
+  reason: 2026-12-27 09:26 KST 기준 primary 기사 5건 조회 중 4건은 최초 발행 24시간 초과, 한경 금융 목록 접근 오류. 유효 후보 1건의 평점(impact 4, freshness 5, scale 4, connections 4, credibility 4, novelty 4, continuity 5), 가중 점수 85. 매일경제 본문은 1월 첫 거래일~12월 23일 개인 순매수 상위 10개 종목 평균 고점 대비 하락률 57.94%, 원금 회복 필요 상승률 평균 161.78%를 제시하나 KRX 조회 화면은 선택 기간·시장·투자자별 결과가 비어 있었음. 연합뉴스·한국경제 검색에서 동일 모집단·기준일·장중 고점 자료를 독립 검증할 보도를 찾지 못함. 순매수 순위와 10개 종목의 가격 원자료 확보 필요. 평균 고점 하락률과 평균 개별 회복률은 다른 통계이며 실제 개인 계좌 손실률도 아님.
+  official_url: https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT024
