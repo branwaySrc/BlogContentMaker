@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<title id="title">중국발 국제선, 한국행과 일본행 공급 변화</title>
+<desc id="desc">2025년과 2026년 12월 중국발 편도 예정 공급 좌석 비교. 한국행 30.0% 증가, 일본행 17.2% 감소. 실제 탑승객 수가 아니다.</desc>
+<g font-family="Pretendard, Noto Sans KR, Malgun Gothic, sans-serif" fill="#0F172A">
+<text x="80" y="108" font-size="52" font-weight="700">중국발 국제선, 한국행과 일본행 공급 변화</text>
+<text x="80" y="153" font-size="24" fill="#475569">12월 전년 동월 비교 · 중국발 편도 예정 좌석</text>
+<path d="M80 190H1520" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="420" y="211" width="36" height="24" rx="16" fill="#CBD5E1"/><text x="470" y="232" font-size="24" fill="#475569">2025년 12월</text>
+<rect x="690" y="211" width="36" height="24" rx="16" fill="#2563EB"/><text x="740" y="232" font-size="24" fill="#475569">2026년 12월</text>
+<text x="1415" y="232" font-size="24" text-anchor="middle" fill="#475569">전년 동월 대비</text>
+<path d="M420 275V282M420 342V348M420 408V431M420 460V468M420 527V533M420 593V649" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M610 275V282M610 342V348M610 408V431M610 460V468M610 527V533M610 593V649" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M800 275V282M800 342V348M800 408V431M800 460V468M800 527V533M800 593V649" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M990 275V282M990 342V348M990 408V431M990 460V468M990 527V533M990 593V649" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1180 275V282M1180 342V348M1180 408V431M1180 460V468M1180 527V533M1180 593V649" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+<g>
+<text x="80" y="310" font-size="36" font-weight="700">한국행</text>
+<g transform="translate(92 332)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 36l48-10L78 0l13 3-19 30 36 14-4 9-44-6-19 21-9-2 9-25-33 2z" fill="#F1F5F9"/>
+<rect x="122" y="8" width="113" height="65" rx="12" fill="#F1F5F9"/>
+<path d="M198 9v63" stroke-dasharray="4 6"/><path d="M137 23h44m-44 13h30m-30 12h38m34-25v35m6-35v35m8-35v35"/>
+</g>
+<text x="397" y="324" font-size="24" text-anchor="end" fill="#475569">2025</text><rect x="420" y="290" width="502.1871" height="45" rx="16" fill="#CBD5E1"/><text x="938.1871" y="323" font-size="28" font-weight="700">792,927석</text>
+<text x="397" y="389" font-size="24" text-anchor="end" fill="#475569">2026</text><rect x="420" y="355" width="652.8634333333333" height="45" rx="16" fill="#2563EB"/><text x="1088.8634333333334" y="388" font-size="28" font-weight="700" fill="#2563EB">1,030,837석</text>
+<text x="1415" y="362" font-size="36" text-anchor="middle" font-weight="700" fill="#2563EB">+30.0%</text>
+</g>
+
+<g>
+<text x="80" y="495" font-size="36" font-weight="700">일본행</text>
+<g transform="translate(92 517)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 36l48-10L78 0l13 3-19 30 36 14-4 9-44-6-19 21-9-2 9-25-33 2z" fill="#F1F5F9"/>
+<rect x="122" y="8" width="113" height="65" rx="12" fill="#F1F5F9"/>
+<path d="M198 9v63" stroke-dasharray="4 6"/><path d="M137 23h44m-44 13h30m-30 12h38m34-25v35m6-35v35m8-35v35"/>
+</g>
+<text x="397" y="509" font-size="24" text-anchor="end" fill="#475569">2025</text><rect x="420" y="475" width="467.3113333333333" height="45" rx="16" fill="#CBD5E1"/><text x="903.3113333333333" y="508" font-size="28" font-weight="700">737,860석</text>
+<text x="397" y="574" font-size="24" text-anchor="end" fill="#475569">2026</text><rect x="420" y="540" width="386.96349999999995" height="45" rx="16" fill="#2563EB"/><text x="822.9635" y="573" font-size="28" font-weight="700" fill="#2563EB">610,995석</text>
+<text x="1415" y="547" font-size="36" text-anchor="middle" font-weight="700" fill="#475569">−17.2%</text>
+</g>
+<path d="M80 448H1520" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M420 649H1180" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="420" y="682" font-size="24" text-anchor="middle" fill="#475569">0</text>
+<text x="610" y="682" font-size="24" text-anchor="middle" fill="#475569">30만</text>
+<text x="800" y="682" font-size="24" text-anchor="middle" fill="#475569">60만</text>
+<text x="990" y="682" font-size="24" text-anchor="middle" fill="#475569">90만</text>
+<text x="1180" y="682" font-size="24" text-anchor="middle" fill="#475569">120만</text>
+<text x="1280" y="682" font-size="20" text-anchor="end" fill="#475569">단위: 석</text>
+<rect x="80" y="709" width="1440" height="49" rx="16" fill="#F1F5F9"/>
+<text x="104" y="742" font-size="28" font-weight="700">한국행은 중국발 목적지별 공급 좌석 규모 1위 (2026년 12월)</text>
+<text x="80" y="789" font-size="20" fill="#475569">※ 예정 공급 좌석이며 실제 탑승객, 왕복 합계 또는 여행지 전환 인원이 아닙니다.</text>
+<text x="80" y="819" font-size="20" fill="#475569">출처: OAG China Aviation Market(2026년 12월 자료), 한국경제(2026.12.27)</text>
+</g>
+</svg>

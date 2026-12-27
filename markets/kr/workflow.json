@@ -20,7 +20,7 @@
     {
       "id": 4,
       "command": "commands/publish.md",
-      "checked": false
+      "checked": true
     }
   ]
 }
