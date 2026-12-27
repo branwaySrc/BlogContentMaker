@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<title id="title">외국인 관광 소비, 어느 분야에서 늘었을까?</title>
+<desc id="desc">2026년 1~11월 전체 외국인 관광 카드 결제액 약 19조 9천억 원, 전년 동기 대비 44.7% 증가. 업종별 및 지역별 증가율을 동일 축으로 비교한다.</desc>
+<g font-family="Pretendard, Noto Sans KR, Malgun Gothic, sans-serif" fill="#0F172A">
+<text x="80" y="108" font-size="52" font-weight="700">외국인 관광 소비, 어느 분야에서 늘었을까?</text>
+<text x="80" y="153" font-size="24" fill="#475569">2026년 1~11월 누적 · 전체 외국인 관광 분야 카드 결제액</text>
+<rect x="80" y="190" width="1440" height="112" rx="16" fill="#F1F5F9"/>
+<text x="108" y="224" font-size="24" fill="#475569">관광 분야 카드 결제 총액</text>
+<text x="108" y="279" font-size="52" font-weight="700">약 19조 9천억 원</text>
+<path d="M840 210V282" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="890" y="224" font-size="24" fill="#475569">전년 동기 대비</text>
+<text x="890" y="279" font-size="52" font-weight="700" fill="#2563EB">+44.7%</text>
+<path d="M800 329V752" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+<text x="80" y="345" font-size="36" font-weight="700">업종별 증가율</text>
+<g transform="translate(84 386) scale(.7)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17h42l5 43H3z" fill="#F1F5F9"/><path d="M17 23V12a12 12 0 0 1 24 0v11M17 42h24"/></g>
+<text x="142" y="406" font-size="28" font-weight="700">쇼핑업</text>
+<rect x="90" y="422" width="439.2" height="32" rx="16" fill="#2563EB"/>
+<text x="541.2" y="448" font-size="28" font-weight="700" fill="#2563EB">54.9%</text>
+<g transform="translate(84 491) scale(.7)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 1v21q0 11 12 11t12-11V1M21 1v58M49 1q-12 13-12 30h12v28"/></g>
+<text x="142" y="511" font-size="28" font-weight="700">식음료업</text>
+<rect x="90" y="527" width="435.2" height="32" rx="16" fill="#2563EB"/>
+<text x="537.2" y="553" font-size="28" font-weight="700" fill="#2563EB">54.4%</text>
+<g transform="translate(84 596) scale(.7)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="54" height="54" rx="12" fill="#F1F5F9"/><path d="M24 14h12v10h10v12H36v10H24V36H14V24h10z" fill="#FFFFFF"/></g>
+<text x="142" y="616" font-size="28" font-weight="700">의료·웰니스업</text>
+<rect x="90" y="632" width="372.8" height="32" rx="16" fill="#2563EB"/>
+<text x="474.8" y="658" font-size="28" font-weight="700" fill="#2563EB">46.6%</text>
+<path d="M90 710h480" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M90 704v12" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="90" y="744" font-size="24" text-anchor="middle" fill="#475569">0%</text>
+<path d="M250 704v12" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="250" y="744" font-size="24" text-anchor="middle" fill="#475569">20%</text>
+<path d="M410 704v12" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="410" y="744" font-size="24" text-anchor="middle" fill="#475569">40%</text>
+<path d="M570 704v12" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="570" y="744" font-size="24" text-anchor="middle" fill="#475569">60%</text>
+
+
+<text x="850" y="345" font-size="36" font-weight="700">지역별 증가율</text>
+<g transform="translate(854 386) scale(.7)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M1 31 29 8l28 23M8 27v31h42V27M24 58V40h11v18" fill="#F1F5F9"/><path d="M3 9h13m-6-6v12"/></g>
+<text x="912" y="406" font-size="28" font-weight="700">비수도권</text>
+<rect x="860" y="422" width="422.4" height="32" rx="16" fill="#2563EB"/>
+<text x="1294.4" y="448" font-size="28" font-weight="700" fill="#2563EB">52.8%</text>
+<g transform="translate(854 491) scale(.7)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 58V24h21v34M24 58V4h31v54M0 58h60" fill="#F1F5F9"/><path d="M10 33h7m-7 10h7M33 15h13m-13 11h13m-13 11h13m-13 11h13"/></g>
+<text x="912" y="511" font-size="28" font-weight="700">수도권</text>
+<rect x="860" y="527" width="371.2" height="32" rx="16" fill="#2563EB"/>
+<text x="1243.2" y="553" font-size="28" font-weight="700" fill="#2563EB">46.4%</text>
+<path d="M860 710h480" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M860 704v12" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="860" y="744" font-size="24" text-anchor="middle" fill="#475569">0%</text>
+<path d="M1020 704v12" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="1020" y="744" font-size="24" text-anchor="middle" fill="#475569">20%</text>
+<path d="M1180 704v12" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="1180" y="744" font-size="24" text-anchor="middle" fill="#475569">40%</text>
+<path d="M1340 704v12" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="1340" y="744" font-size="24" text-anchor="middle" fill="#475569">60%</text>
+
+<text x="850" y="644" font-size="24" fill="#475569">업종별·지역별은 별도 분류입니다.</text>
+<text x="850" y="674" font-size="24" fill="#475569">증가율을 합산하지 않습니다.</text>
+<text x="80" y="786" font-size="20" fill="#475569">※ 결제액 증가율이며 점유율, 개별 업종·점포의 전체 매출 또는 이익 증가율이 아닙니다.</text>
+<text x="80" y="814" font-size="20" fill="#475569">※ 중국인만의 결제액이 아니며 12월 중국발 예정 항공 좌석과 기간·대상이 다릅니다.</text>
+<text x="80" y="840" font-size="20" fill="#475569">출처: 문화체육관광부 2026년 11월 방한 관광 동향(2026.12.24), 연합뉴스(2026.12.24)</text>
+</g>
+</svg>
