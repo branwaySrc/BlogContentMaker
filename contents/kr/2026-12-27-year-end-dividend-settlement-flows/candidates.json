@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-27",
+  "as_of": "2026-12-27T09:33:15+09:00",
+  "ranked": [
+    {
+      "event_id": "year-end-dividend-settlement-flows",
+      "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
+      "url": "https://www.hankyung.com/article/2026122402796",
+      "published_at": "2026-12-27T09:00:00+09:00",
+      "ratings": {
+        "impact": 5,
+        "freshness": 5,
+        "scale": 4,
+        "connections": 5,
+        "credibility": 4,
+        "novelty": 4,
+        "continuity": 4
+      },
+      "score": 91,
+      "reason": "연말 결제·배당·세제 일정이 겹치는 시장 전체 수급 변수. 공식 일정과 국세청 기준, 독립 전문가 견해 대조 가능."
+    },
+    {
+      "event_id": "retirement-pension-elb-issuance-pause",
+      "title": "똑같이 5000만원 넣었는데…만기일에 퇴직금 계좌 보고 '깜짝' [김연지의 연금빌드업]",
+      "url": "https://www.hankyung.com/article/2026122411176",
+      "published_at": "2026-12-27T07:00:00+09:00",
+      "ratings": {
+        "impact": 3,
+        "freshness": 5,
+        "scale": 3,
+        "connections": 4,
+        "credibility": 3,
+        "novelty": 4,
+        "continuity": 3
+      },
+      "score": 71,
+      "reason": "퇴직연금 상품 공급 변화의 생활경제 영향. 조사 의혹과 확정 사실 구분 및 상품별 조건 검증 필요."
+    }
+  ],
+  "selected": "year-end-dividend-settlement-flows",
+  "reader_question": "연말 주식 거래에서 12월 28일과 29일은 왜 중요하고, 세금과 배당 일정이 수급에 어떤 영향을 줄 수 있을까?",
+  "excluded": [
+    {
+      "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
+      "url": "https://www.mk.co.kr/news/stock/12243092",
+      "published_at": "2026-12-26T07:02:00+09:00",
+      "reason": "24시간 초과"
+    },
+    {
+      "title": "주식도 ETF도 개미 발길 끊겼네",
+      "url": "https://www.mk.co.kr/news/stock/12242959",
+      "published_at": "2026-12-25T17:09:00+09:00",
+      "reason": "24시간 초과"
+    },
+    {
+      "title": "4년간 안 오른 가정용 전기료, 인상 검토…식당·카페 등 일반용은 제외",
+      "url": "https://www.mk.co.kr/news/economy/12242792",
+      "published_at": "2026-12-25T14:10:00+09:00",
+      "reason": "24시간 초과"
+    }
+  ],
+  "notes": "매일경제 증권·경제 목록 및 한국경제 금융 목록 조회. 한국경제 금융 목록 접근 실패로 같은 매체 기사 검색을 통해 원문과 발행 시각 확인. 기존 events/deferred와 대조. 총 5개 기사, 유효 2개."
+}
