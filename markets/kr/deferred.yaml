@@ -22,3 +22,10 @@
   path: contents/kr/2026-12-27-korea-retail-top-ten-drawdowns
   reason: 2026-12-27 09:26 KST 기준 primary 기사 5건 조회 중 4건은 최초 발행 24시간 초과, 한경 금융 목록 접근 오류. 유효 후보 1건의 평점(impact 4, freshness 5, scale 4, connections 4, credibility 4, novelty 4, continuity 5), 가중 점수 85. 매일경제 본문은 1월 첫 거래일~12월 23일 개인 순매수 상위 10개 종목 평균 고점 대비 하락률 57.94%, 원금 회복 필요 상승률 평균 161.78%를 제시하나 KRX 조회 화면은 선택 기간·시장·투자자별 결과가 비어 있었음. 연합뉴스·한국경제 검색에서 동일 모집단·기준일·장중 고점 자료를 독립 검증할 보도를 찾지 못함. 순매수 순위와 10개 종목의 가격 원자료 확보 필요. 평균 고점 하락률과 평균 개별 회복률은 다른 통계이며 실제 개인 계좌 손실률도 아님.
   official_url: https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT024
+- event_id: seoul-housing-price-deceleration
+  title: "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑"
+  url: https://www.yna.co.kr/view/AKR20261227031600003
+  published_at: "2026-12-27T13:40:00+09:00"
+  reason: "후보 4건 평가 중 최고점 89. 연합뉴스와 한경BUSINESS 보도 수치는 같은 KB부동산 12월 전국 주택가격동향 원천에 의존하며 독립 원천 2곳이 아님. KB 데이터허브 웹 조회는 대상 월 수치를 반환하지 않아 핵심 월간 상승률 및 전망지수 직접 확인 불가. 원자료 확인 전 보류."
+  secondary_url: https://magazine.hankyung.com/business/article/202612273970b
+  official_url: https://data.kbland.kr/kbstats/wmh?tIdx=HT05&tsIdx=monthAptSmeuRentPriceInx
