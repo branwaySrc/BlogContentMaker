@@ -34,3 +34,22 @@ watch_conditions:
     facts: [F1, F3]
 companies: []
 company_exclusion_reason: 검증 자료에 개별 상장 금융사의 자영업자 대출 노출 규모나 직접 거래 관계가 확인되지 않았다.
+
+keywords:
+  candidates:
+    - query: 자영업자 대출
+      score: 3
+      signal_type: null
+      signal_value: null
+    - query: 자영업자 대출금리 상승
+      score: 3
+      signal_type: null
+      signal_value: null
+    - query: 자영업자 연체율
+      score: 3
+      signal_type: null
+      signal_value: null
+  primary: 자영업자 대출
+  related: [자영업자 대출금리 상승, 자영업자 연체율]
+  source: null
+  checked_at: "2026-12-27T14:43:59.006Z"
