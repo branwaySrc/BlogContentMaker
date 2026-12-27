@@ -36,5 +36,34 @@
         "F7"
       ]
     }
-  ]
+  ],
+  "keywords": {
+    "candidates": [
+      {
+        "keyword": "보험 판매수수료 분급제",
+        "score": 3,
+        "signal_type": null,
+        "signal_value": null
+      },
+      {
+        "keyword": "2027년 보험 수수료 개편",
+        "score": 3,
+        "signal_type": null,
+        "signal_value": null
+      },
+      {
+        "keyword": "보험 고아계약",
+        "score": 3,
+        "signal_type": null,
+        "signal_value": null
+      }
+    ],
+    "primary": "보험 판매수수료 분급제",
+    "related": [
+      "2027년 보험 수수료 개편",
+      "보험 고아계약"
+    ],
+    "source": null,
+    "checked_at": "2026-12-27"
+  }
 }

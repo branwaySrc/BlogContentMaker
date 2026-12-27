@@ -1,0 +1,40 @@
+{
+  "images": [
+    {
+      "id": "commission-timeline",
+      "position": "2027년 보험 수수료 개편 첫 문단 뒤",
+      "relative_path": "images/commission-timeline.svg",
+      "alt": "유지관리수수료 분급 시행 일정",
+      "composition": "동일한 글꼴 규격의 가로 타임라인. 2026년 1월 의결, 2027~2028년 4년 분급, 2029년부터 7년 분급 예정. 하단에 소비자 보험료 납입 기간과 무관하다는 설명.",
+      "fact_ids": [
+        "F1"
+      ],
+      "source_urls": [
+        "https://www.fsc.go.kr/no010101/86050?curPage=51&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+        "https://fsc.go.kr/no010101/87217?curPage=22&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText="
+      ],
+      "factual_constraints": [
+        "예정 일정으로 표시",
+        "분급 기간을 보험료 납입 기간으로 표현하지 않음"
+      ]
+    },
+    {
+      "id": "service-handover",
+      "position": "고아계약 해설 두 번째 문단 뒤",
+      "relative_path": "images/service-handover.svg",
+      "alt": "담당자 변경과 유지관리 보상 구조",
+      "composition": "계약 체결, 기존 담당자 퇴사·이직, 새 담당자 지정, 실제 관리자에게 유지관리수수료 지급의 흐름. 고객 문의와 관리 서비스 연결을 별도 선으로 표현. 첫 그림과 동일한 글꼴 규격.",
+      "fact_ids": [
+        "F2"
+      ],
+      "source_urls": [
+        "https://www.fsc.go.kr/no010101/86050?curPage=51&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+        "https://www.mk.co.kr/news/economy/12243213"
+      ],
+      "factual_constraints": [
+        "제도 원칙으로 표시",
+        "관리 품질 개선 보장 또는 지급액 추정 금지"
+      ]
+    }
+  ]
+}
