@@ -1,0 +1,36 @@
+core_insight:
+  - claim: 소규모 ETF의 관리종목 지정과 상장폐지는 반기 말 기준과 다음 반기 말의 지정 사유 지속 여부를 구분해야 한다.
+    facts: [F1, F2]
+  - claim: 신탁원본액과 순자산총액은 서로 다른 지표이며 둘 모두 기준에 미달하는지 확인해야 한다.
+    facts: [F1, F3]
+  - claim: 반기 말 추가 설정 관행에 관한 제도 개선 논의는 지속적인 상품 운영과 투자자 보호의 중요성을 보여준다.
+    facts: [F4]
+limitations:
+  - claim: 소규모 ETF 64개라는 집계는 동일 기준일 원자료가 확인되지 않아 확정 수치로 사용하지 않는다.
+    facts: [F1, F4]
+  - claim: 개별 운용사의 자금 투입 의도나 반복 횟수는 단정하지 않는다.
+    facts: [F4]
+  - claim: 제도 개선 논의와 현행 규정을 구분하며 개별 ETF의 상장폐지를 예측하지 않는다.
+    facts: [F1, F2, F3, F4]
+sections:
+  - heading: "ETF 규모가 작으면 바로 상장폐지될까요?"
+    facts: [F1, F2]
+    interpretation: 상장 후 경과 기간과 두 규모 지표, 반기 말 관리종목 지정 및 다음 반기 말 판단의 관계를 설명한다.
+  - heading: "ETF의 신탁원본액과 순자산총액은 왜 함께 봐야 할까요?"
+    facts: [F1, F3]
+    interpretation: 두 지표의 차이를 설명하고 투자유의 공시 사례를 상장폐지 확정과 구분한다.
+  - heading: "반기 말 규모 변화와 제도 개선 논의는 어떤 의미일까요?"
+    facts: [F1, F2, F4]
+    interpretation: 일시적 규모 변화와 지속적 운영 가능성을 구분하고 제도 개선은 확정되지 않았음을 설명한다.
+watch_conditions:
+  - indicator: 반기 말 신탁원본액과 순자산총액
+    condition: 두 지표가 모두 기준 미달인지 확인한다.
+    facts: [F1, F3]
+  - indicator: 관리종목 지정 및 투자유의 공시
+    condition: 지정 여부와 다음 반기 말 지정 사유 해소 여부를 구분한다.
+    facts: [F2, F3]
+  - indicator: 금융당국 및 거래소의 제도 개선 공지
+    condition: 논의와 확정 규정 및 시행일을 구분한다.
+    facts: [F4]
+companies: []
+company_exclusion_reason: 개별 ETF 공시는 상장기업의 사업 영향이나 확인된 종목코드를 입증하지 않으므로 관련 상장기업을 선정하지 않는다.
