@@ -1,0 +1,47 @@
+sources:
+  - id: S1
+    media: 매일경제
+    url: https://stock.mk.co.kr/news/view/1223939
+    date: "2026-12-27"
+    origin: 매일경제의 거래소 일별 시세 분석
+  - id: S2
+    media: MTN 머니투데이방송
+    url: https://news.mtn.co.kr/article/2026122216023547227
+    date: "2026-12-22"
+    origin: 금융당국 관계자 취재
+  - id: S3
+    media: 한국거래소
+    url: https://www.krx.co.kr/contents/LST/06/06010500/LST06010500.jsp
+    date: null
+    origin: ETF 관리종목 지정 안내
+  - id: S4
+    media: 한국거래소 KIND
+    url: https://kind.krx.co.kr/external/2026/06/01/001939/20260601002468/68615.htm
+    date: "2026-06-01"
+    origin: ETF 투자유의 공시
+facts:
+  - id: F1
+    claim: 상장 후 1년이 지난 ETF의 반기 말 신탁원본액과 순자산총액이 모두 50억원 미만이면 관리종목 지정 대상이다.
+    unit: 억원
+    period: 현행 규정
+    sources: [S1, S2, S3]
+  - id: F2
+    claim: 다음 반기 말에도 지정 사유가 지속되면 상장폐지된다.
+    unit: null
+    period: 현행 규정
+    sources: [S1, S2, S3]
+  - id: F3
+    claim: PLUS 중형주저변동50의 신탁원본액은 25.6억원, 순자산총액은 47.3억원으로 관리종목 지정 우려가 예고됐다.
+    unit: 억원
+    period: "2026-05-29"
+    sources: [S4]
+  - id: F4
+    claim: 금융당국은 반기말 추가 설정 관행을 포함한 ETF 제도 개선을 논의하고 있다.
+    unit: null
+    period: "2026-12-22"
+    sources: [S2, S1]
+counter_evidence:
+  - 매일경제의 64개 집계와 MTN의 63개 집계는 동일 기준일 원자료를 직접 확인하지 못해 확정 수치에서 제외한다.
+  - 개별 ETF의 일시적 자금 투입 의도와 반복 횟수는 독립 검증되지 않았다.
+  - 제도 개선은 논의 단계이며 확정 규정으로 해석하지 않는다.
+  - 원래 기사 URL은 웹 접근 오류였으나 동일 제목과 본문의 매일경제 증권 페이지를 확인했다.

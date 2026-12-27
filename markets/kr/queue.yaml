@@ -13,7 +13,7 @@ pending:
       credibility: 4
       novelty: 5
       continuity: 4
-    score: 79
+    score: 81
     reason: "ETF 퇴출 기준·운용사 관행·투자자 보호 연관성이 높으나 개별 규모 확인 필요"
 rejected:
   - event_id: japan-corporate-governance-value-up
