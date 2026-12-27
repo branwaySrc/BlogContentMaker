@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "ranked": [
+    {
+      "event_id": "paper-carton-separate-recycling",
+      "title": "“분리수거 어디까지 퉁치나요”…우유팩 분리수거 새해부터 의무화",
+      "url": "https://www.mk.co.kr/news/society/12243562",
+      "published_at": "2026-12-27T15:34:00+09:00",
+      "ratings": {
+        "impact": 4,
+        "freshness": 5,
+        "scale": 4,
+        "connections": 4,
+        "credibility": 5,
+        "novelty": 4,
+        "continuity": 4
+      },
+      "score": 85,
+      "reason": "전국 대상 공동주택의 생활 변화, 재활용 원료 공급과 수거체계 연결, 공식 발표 확인, 시행 후 추적 가능"
+    }
+  ],
+  "selected": "paper-carton-separate-recycling",
+  "reader_question": "종이팩 분리배출이 가정과 재활용 원료 공급에 어떤 변화를 가져올까?",
+  "scope": "이번 호출은 사용자 요청에 따라 후보 1건만 조사"
+}

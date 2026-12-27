@@ -1,0 +1,77 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "institution": "매일경제",
+      "url": "https://www.mk.co.kr/news/society/12243562",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27T15:34:00+09:00",
+      "origin": "기후에너지환경부 발표 및 현장 쟁점 보도"
+    },
+    {
+      "id": "S2",
+      "institution": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261226022900530",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27T12:00:00+09:00",
+      "origin": "기후에너지환경부 발표 취재"
+    },
+    {
+      "id": "S3",
+      "institution": "기후에너지환경부",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795422&pWise=mSub&pWiseSub=C3",
+      "date": "2026-12-27",
+      "origin": "공식 보도자료"
+    },
+    {
+      "id": "S4",
+      "institution": "경기도",
+      "url": "https://gnews.gg.go.kr/news/news_detail.do?number=202612020903047920C048&s_code=C048",
+      "date": "2026-12-02",
+      "origin": "지자체 정책 안내"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "2027년 1월 1일부터 의무관리대상 공동주택에서 종이팩 별도 배출 시행",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": "F2",
+      "claim": "일반팩과 멸균팩은 함께 배출 가능하며 헹군 뒤 펼치거나 눌러 배출, 건조 불필요",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": "F3",
+      "claim": "종이팩의 고급 펄프는 화장지 등 재생원료로 활용 가능하지만 일반 폐지와 혼합하면 공정 차이로 재활용이 어려움",
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": "F4",
+      "claim": "정부는 시행 초기 안내와 참여 유도, 수거체계 보완을 추진",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "counter_evidence": [
+    "별도 배출만으로 실제 재활용량 증가를 보장할 수 없음. 수거와 선별 인프라 필요.",
+    "매일경제와 연합뉴스는 정책 사실의 동일 정부 원천을 공유하므로 공식 원문으로 검증. 미확인 재활용률·과태료 금액·기업 실적은 제외."
+  ]
+}
