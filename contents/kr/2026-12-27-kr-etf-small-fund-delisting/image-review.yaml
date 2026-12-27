@@ -1,0 +1,11 @@
+images:
+  - id: etf-delisting-flow
+    method: SVG 코드 및 좌표 대조 (렌더링 미실행)
+    issues: []
+    action: 두 반기 판단과 예·아니오 분기 및 출처가 명확하여 유지
+    recheck: 계획과 수치 및 방향 일치, 좌표상 여백 확인
+  - id: etf-size-comparison
+    method: SVG 코드 및 좌표 대조 (렌더링 미실행)
+    issues: []
+    action: 동일 축과 기준선 및 기준일이 명확하여 유지
+    recheck: 512와 946 너비가 1000 기준 25.6 및 47.3에 일치

@@ -1,20 +1,6 @@
 last_scan_at: "2026-12-27T13:16:16.604+00:00"
 cursor: 1
-pending:
-  - event_id: kr-etf-small-fund-delisting
-    title: "상폐 심사 때만 몸집 불리기 꼼수…'좀비 ETF' 64개로 급증"
-    url: https://www.mk.co.kr/news/stock/12243697
-    published_at: "2026-12-27T17:06:00+09:00"
-    ratings:
-      impact: 4
-      freshness: 4
-      scale: 3
-      connections: 4
-      credibility: 4
-      novelty: 5
-      continuity: 4
-    score: 81
-    reason: "ETF 퇴출 기준·운용사 관행·투자자 보호 연관성이 높으나 개별 규모 확인 필요"
+pending: []
 rejected:
   - event_id: japan-corporate-governance-value-up
     published_at: "2026-12-27T17:20:00+09:00"
