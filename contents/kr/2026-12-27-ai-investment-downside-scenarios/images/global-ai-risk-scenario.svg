@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<title id="title">AI 투자 충격, 세계 성장률은 어떻게 달라질까?</title>
+<desc id="desc">2027년 세계 성장률 기본 전망 3.1%와 복합 충격 시나리오의 계산값 1.8% 비교. 세 가지 충격 조건과 세계 경제 규모 감소 전망을 나타낸다.</desc>
+<g font-family="Pretendard, Noto Sans KR, Malgun Gothic, sans-serif" fill="#0F172A">
+<text x="80" y="108" font-size="52" font-weight="700">AI 투자 충격, 세계 성장률은 어떻게 달라질까?</text>
+<text x="80" y="153" font-size="24" fill="#475569">2026.12.13 블룸버그 분석 · 2027년 세계 경제 조건부 전망</text>
+<text x="80" y="224" font-size="36" font-weight="700">세계 성장률 비교</text>
+<text x="800" y="224" font-size="24" text-anchor="end" fill="#475569">단위: %</text>
+<path d="M112 268V558" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M280 268V558" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M448 268V558" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M616 268V558" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M784 268V558" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="112" y="299" font-size="28" font-weight="700">기본 전망</text>
+<rect x="112" y="318" width="520.8" height="60" rx="16" fill="#2563EB"/>
+<text x="650" y="361" font-size="36" font-weight="700" fill="#2563EB">3.1%</text>
+<text x="112" y="441" font-size="28" font-weight="700">닷컴버블형 충격 가정</text>
+<rect x="112" y="460" width="302.4" height="60" rx="16" fill="#475569"/>
+<text x="432" y="503" font-size="36" font-weight="700">1.8%</text>
+<path d="M414.4 536v13H632.8v-13" fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="524" y="581" font-size="24" text-anchor="middle" fill="#2563EB">기본 대비 −1.3%p</text>
+<text x="112" y="616" font-size="24" text-anchor="middle" fill="#475569">0%</text>
+<text x="280" y="616" font-size="24" text-anchor="middle" fill="#475569">1%</text>
+<text x="448" y="616" font-size="24" text-anchor="middle" fill="#475569">2%</text>
+<text x="616" y="616" font-size="24" text-anchor="middle" fill="#475569">3%</text>
+<text x="784" y="616" font-size="24" text-anchor="middle" fill="#475569">4%</text>
+<text x="80" y="657" font-size="20" fill="#475569">1.8% = 3.1% − 1.3%p (계산값)</text>
+<path d="M852 204V662" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="902" y="224" font-size="36" font-weight="700">동시에 가정한 충격</text>
+<g transform="translate(910 257)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect width="96" height="80" rx="16" fill="#F1F5F9"/><path d="M16 16v48h65M23 23l17 15 12-8 26 25m-18-1 18 1-2-18"/><path d="M23 64v-8m22 8v-8m22 8v-8" stroke="#CBD5E1"/>
+</g>
+<text x="1034" y="286" font-size="28" font-weight="700">미국 주가 급락</text>
+<text x="1034" y="321" font-size="24" fill="#475569">자산 가치 하락</text>
+<g transform="translate(910 358)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect width="96" height="80" rx="16" fill="#F1F5F9"/><path d="M14 14v52h68M20 52l20-10 18-6 24-16M20 58l20-4 18-1 24-3M75 24v24m-7-17 7-7 7 7m-14 10 7 7 7-7"/>
+</g>
+<text x="1034" y="387" font-size="28" font-weight="700">신용 스프레드 확대</text>
+<text x="1034" y="422" font-size="24" fill="#475569">자금 조달 여건 악화</text>
+<g transform="translate(910 459)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect width="96" height="80" rx="16" fill="#F1F5F9"/><path d="M13 63V35l23-12v12l23-12v12h21v28zM24 48h9m13 0h9m13 0h5M64 13h15m-7-7v14"/><path d="M20 69h59"/>
+</g>
+<text x="1034" y="488" font-size="28" font-weight="700">설비투자 감소</text>
+<text x="1034" y="523" font-size="24" fill="#475569">실물 수요 둔화</text>
+<rect x="902" y="559" width="618" height="103" rx="16" fill="#F1F5F9"/>
+<text x="926" y="591" font-size="24" fill="#475569">모형상 세계 경제 규모 감소</text>
+<text x="926" y="640" font-size="36" font-weight="700" fill="#2563EB">1조 7000억 달러</text>
+<text x="1490" y="640" font-size="24" text-anchor="end" fill="#475569">기본 대비</text>
+<rect x="80" y="696" width="1440" height="76" rx="16" fill="#F1F5F9"/>
+<text x="104" y="728" font-size="28" font-weight="700">별도 스트레스 조건</text>
+<text x="420" y="728" font-size="28" font-weight="700">금융위기 수준의 신용 경색 → 세계 성장률 충격 약 3%p</text>
+<text x="104" y="757" font-size="20" fill="#475569">기본 전망 대비 별도 조건이며 −1.3%p와 합산하지 않음.</text>
+<text x="80" y="801" font-size="20" fill="#475569">※ 모형 결과는 실제 손실·주식 시가총액 감소·발생 확률을 의미하지 않습니다.</text>
+<text x="80" y="830" font-size="20" fill="#475569">출처: Bloomberg Economics(2026.12.13), 연합뉴스(2026.12.14)</text>
+</g>
+</svg>
