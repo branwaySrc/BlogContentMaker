@@ -29,5 +29,35 @@
         "F3"
       ]
     }
-  ]
+  ],
+  "keywords": {
+    "candidates": [
+      {
+        "query": "종이팩 분리배출",
+        "score": 3,
+        "signal_type": null,
+        "signal_value": null
+      },
+      {
+        "query": "2027년 종이팩 분리배출 의무화",
+        "score": 3,
+        "signal_type": null,
+        "signal_value": null
+      },
+      {
+        "query": "우유팩 재활용",
+        "score": 3,
+        "signal_type": null,
+        "signal_value": null
+      }
+    ],
+    "primary": "종이팩 분리배출",
+    "related": [
+      "2027년 종이팩 분리배출 의무화",
+      "우유팩 재활용"
+    ],
+    "source": null,
+    "checked_at": "2026-12-27",
+    "note": "네이버 검색 접근 실패, 내용 적합도와 독자 질문 기준 선택"
+  }
 }

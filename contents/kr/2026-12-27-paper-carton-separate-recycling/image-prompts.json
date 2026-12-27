@@ -1,0 +1,46 @@
+{
+  "images": [
+    {
+      "id": "carton-disposal",
+      "position": "첫 소제목 두 번째 문단 뒤",
+      "relative_path": "images/carton-disposal.svg",
+      "alt": "종이팩 분리배출 방법과 적용 대상",
+      "composition": "일반팩과 멸균팩의 서로 다른 실루엣을 시작점으로 내용물 비우기, 헹구기, 펼치거나 누르기, 전용 수거함 배출의 흐름을 구성. 상단 시행일과 적용 대상, 하단 건조 불필요 안내. 동일 글꼴 규격.",
+      "fact_ids": [
+        "F1",
+        "F2"
+      ],
+      "source_urls": [
+        "https://www.yna.co.kr/view/AKR20261226022900530",
+        "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795422&pWise=mSub&pWiseSub=C3",
+        "https://gnews.gg.go.kr/news/news_detail.do?number=202612020903047920C048&s_code=C048"
+      ],
+      "factual_constraints": [
+        "의무관리대상 공동주택 한정",
+        "일반팩과 멸균팩 함께 배출 가능",
+        "건조 불필요"
+      ]
+    },
+    {
+      "id": "carton-material-flow",
+      "position": "두 번째 소제목 첫 문단 뒤",
+      "relative_path": "images/carton-material-flow.svg",
+      "alt": "종이팩에서 재생원료로 이어지는 흐름",
+      "composition": "종이팩 단면 개념도와 펄프 회수, 재생원료, 화장지 등 활용의 연결. 별도 수거와 선별 조건을 화살표로 나타내고 일반 폐지 혼합 시 공정 차이로 회수 어려움 표시. 동일 글꼴 규격.",
+      "fact_ids": [
+        "F3",
+        "F4"
+      ],
+      "source_urls": [
+        "https://www.mk.co.kr/news/society/12243562",
+        "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795422&pWise=mSub&pWiseSub=C3",
+        "https://gnews.gg.go.kr/news/news_detail.do?number=202612020903047920C048&s_code=C048"
+      ],
+      "factual_constraints": [
+        "개념도 표기",
+        "수율·비용·기업 실적 추정 금지",
+        "재활용 증가 보장 금지"
+      ]
+    }
+  ]
+}
