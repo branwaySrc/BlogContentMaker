@@ -1,6 +1,6 @@
 {
   "market": "kr",
-  "active_content": "contents/kr/2026-12-27-year-end-dividend-settlement-flows",
+  "active_content": "contents/kr/2026-12-27-ai-investment-downside-scenarios",
   "stages": [
     {
       "id": 1,
@@ -10,17 +10,17 @@
     {
       "id": 2,
       "command": "commands/writing.md",
-      "checked": true
+      "checked": false
     },
     {
       "id": 3,
       "command": "commands/visual.md",
-      "checked": true
+      "checked": false
     },
     {
       "id": 4,
       "command": "commands/publish.md",
-      "checked": true
+      "checked": false
     }
   ]
 }
