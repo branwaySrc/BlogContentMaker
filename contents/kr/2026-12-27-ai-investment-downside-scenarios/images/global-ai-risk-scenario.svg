@@ -7,11 +7,11 @@
 <text x="80" y="153" font-size="24" fill="#475569">2026.12.13 블룸버그 분석 · 2027년 세계 경제 조건부 전망</text>
 <text x="80" y="224" font-size="36" font-weight="700">세계 성장률 비교</text>
 <text x="800" y="224" font-size="24" text-anchor="end" fill="#475569">단위: %</text>
-<path d="M112 268V558" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M280 268V558" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M448 268V558" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M616 268V558" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M784 268V558" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M112 318V378M112 460V520" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M280 318V378M280 460V520" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M448 318V378M448 460V520" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M616 318V378M616 460V520" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M784 318V378M784 460V520" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
 <text x="112" y="299" font-size="28" font-weight="700">기본 전망</text>
 <rect x="112" y="318" width="520.8" height="60" rx="16" fill="#2563EB"/>
 <text x="650" y="361" font-size="36" font-weight="700" fill="#2563EB">3.1%</text>
@@ -29,7 +29,7 @@
 <path d="M852 204V662" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
 <text x="902" y="224" font-size="36" font-weight="700">동시에 가정한 충격</text>
 <g transform="translate(910 257)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<rect width="96" height="80" rx="16" fill="#F1F5F9"/><path d="M16 16v48h65M23 23l17 15 12-8 26 25m-18-1 18 1-2-18"/><path d="M23 64v-8m22 8v-8m22 8v-8" stroke="#CBD5E1"/>
+<rect width="96" height="80" rx="16" fill="#F1F5F9"/><path d="M16 16v48h65M23 23l17 15 12-8 26 25m-18 0h18v-18"/><path d="M23 64v-8m22 8v-8m22 8v-8" stroke="#CBD5E1"/>
 </g>
 <text x="1034" y="286" font-size="28" font-weight="700">미국 주가 급락</text>
 <text x="1034" y="321" font-size="24" fill="#475569">자산 가치 하락</text>
@@ -39,7 +39,7 @@
 <text x="1034" y="387" font-size="28" font-weight="700">신용 스프레드 확대</text>
 <text x="1034" y="422" font-size="24" fill="#475569">자금 조달 여건 악화</text>
 <g transform="translate(910 459)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<rect width="96" height="80" rx="16" fill="#F1F5F9"/><path d="M13 63V35l23-12v12l23-12v12h21v28zM24 48h9m13 0h9m13 0h5M64 13h15m-7-7v14"/><path d="M20 69h59"/>
+<rect width="96" height="80" rx="16" fill="#F1F5F9"/><path d="M13 63V35l23-12v12l23-12v12h21v28zM24 48h9m13 0h9m13 0h5M64 13h15"/><path d="M20 69h59"/>
 </g>
 <text x="1034" y="488" font-size="28" font-weight="700">설비투자 감소</text>
 <text x="1034" y="523" font-size="24" fill="#475569">실물 수요 둔화</text>
@@ -49,7 +49,7 @@
 <text x="1490" y="640" font-size="24" text-anchor="end" fill="#475569">기본 대비</text>
 <rect x="80" y="696" width="1440" height="76" rx="16" fill="#F1F5F9"/>
 <text x="104" y="728" font-size="28" font-weight="700">별도 스트레스 조건</text>
-<text x="420" y="728" font-size="28" font-weight="700">금융위기 수준의 신용 경색 → 세계 성장률 충격 약 3%p</text>
+<text x="420" y="728" font-size="24" font-weight="700">2008년 금융위기 수준의 신용 경색 → 성장률 충격 약 3%p</text>
 <text x="104" y="757" font-size="20" fill="#475569">기본 전망 대비 별도 조건이며 −1.3%p와 합산하지 않음.</text>
 <text x="80" y="801" font-size="20" fill="#475569">※ 모형 결과는 실제 손실·주식 시가총액 감소·발생 확률을 의미하지 않습니다.</text>
 <text x="80" y="830" font-size="20" fill="#475569">출처: Bloomberg Economics(2026.12.13), 연합뉴스(2026.12.14)</text>

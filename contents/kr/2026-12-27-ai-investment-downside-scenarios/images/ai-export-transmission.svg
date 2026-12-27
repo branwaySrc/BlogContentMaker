@@ -63,15 +63,15 @@
 <text x="980" y="531" font-size="28" text-anchor="middle" font-weight="700">압박 가능성</text>
 <text x="1350" y="491" font-size="28" text-anchor="middle" font-weight="700">국내 투자·소비</text>
 <text x="1350" y="531" font-size="28" text-anchor="middle" font-weight="700">부담 가능성</text>
-<text x="240" y="571" font-size="24" text-anchor="middle" fill="#475569">실제 투자 집행</text>
-<text x="610" y="571" font-size="24" text-anchor="middle" fill="#475569">주문·가격 변화</text>
-<text x="980" y="571" font-size="24" text-anchor="middle" fill="#475569">수출 물량·수익성</text>
+<text x="240" y="571" font-size="24" text-anchor="middle" fill="#475569">투자 계획·실제 집행</text>
+<text x="610" y="571" font-size="24" text-anchor="middle" fill="#475569">반도체 주문 변화</text>
+<text x="980" y="571" font-size="24" text-anchor="middle" fill="#475569">수출 물량·가격·이익</text>
 <text x="1350" y="571" font-size="24" text-anchor="middle" fill="#475569">협력업체·가계</text>
 <path d="M80 599H1520" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
 <rect x="80" y="621" width="1440" height="76" rx="16" fill="#F1F5F9"/>
 <text x="108" y="667" font-size="28" font-weight="700">별도 금융 경로</text>
-<text x="411" y="667" font-size="28" font-weight="700">금융여건 악화</text>
-<path d="M630 658h122m-14-13 14 13-14 13" fill="none" stroke="#475569" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="411" y="667" font-size="28" font-weight="700">금융여건 악화 가정</text>
+<path d="M660 658h92m-14-13 14 13-14 13" fill="none" stroke="#475569" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
 <text x="780" y="667" font-size="28" font-weight="700">기업 자금 조달·가계 소비 부담 가능성</text>
 <rect x="80" y="717" width="1440" height="65" rx="16" fill="#F1F5F9"/>
 <text x="108" y="758" font-size="28" fill="#2563EB" font-weight="700">반대 조건</text>

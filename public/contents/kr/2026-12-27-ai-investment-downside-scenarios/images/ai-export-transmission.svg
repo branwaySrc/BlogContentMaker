@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<title id="title">AI 투자 감소가 한국 경제로 전달되는 경로</title>
+<desc id="desc">미국 AI 설비투자 감소 가정에서 반도체 주문, 한국 수출과 기업 이익, 국내 투자와 소비로 이어질 수 있는 조건부 경로. 금융여건의 별도 경로와 반대 조건 포함.</desc>
+<g font-family="Pretendard, Noto Sans KR, Malgun Gothic, sans-serif" fill="#0F172A">
+<text x="80" y="108" font-size="52" font-weight="700">AI 투자 감소가 한국 경제로 전달되는 경로</text>
+<text x="80" y="153" font-size="24" fill="#475569">실제 주문과 투자 집행이 줄어드는 경우의 개념도 · 실측 규모 아님</text>
+<path d="M80 190H1520" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<!-- 데이터센터와 전력설비 -->
+<g transform="translate(114 238)" stroke="#2563EB" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="78" height="150" rx="8" fill="#F1F5F9"/><rect x="91" y="0" width="78" height="150" rx="8" fill="#F1F5F9"/>
+<rect x="10" y="15" width="58" height="23" rx="4" fill="#FFFFFF"/><rect x="101" y="15" width="58" height="23" rx="4" fill="#FFFFFF"/><path d="M19 26h25m66 0h25"/><circle cx="58" cy="26" r="3" fill="#2563EB"/><circle cx="149" cy="26" r="3" fill="#2563EB"/>
+<rect x="10" y="49" width="58" height="23" rx="4" fill="#FFFFFF"/><rect x="101" y="49" width="58" height="23" rx="4" fill="#FFFFFF"/><path d="M19 60h25m66 0h25"/><circle cx="58" cy="60" r="3" fill="#2563EB"/><circle cx="149" cy="60" r="3" fill="#2563EB"/>
+<rect x="10" y="83" width="58" height="23" rx="4" fill="#FFFFFF"/><rect x="101" y="83" width="58" height="23" rx="4" fill="#FFFFFF"/><path d="M19 94h25m66 0h25"/><circle cx="58" cy="94" r="3" fill="#2563EB"/><circle cx="149" cy="94" r="3" fill="#2563EB"/>
+<rect x="10" y="117" width="58" height="23" rx="4" fill="#FFFFFF"/><rect x="101" y="117" width="58" height="23" rx="4" fill="#FFFFFF"/><path d="M19 128h25m66 0h25"/><circle cx="58" cy="128" r="3" fill="#2563EB"/><circle cx="149" cy="128" r="3" fill="#2563EB"/>
+<rect x="184" y="36" width="64" height="84" rx="12" fill="#F1F5F9"/><path d="M218 49l-15 28h14l-5 24 23-32h-15zM184 77h-15M216 120v29H82"/>
+</g>
+<!-- 반도체와 주문서 -->
+<g transform="translate(493 238)" stroke="#2563EB" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="24" width="122" height="122" rx="12" fill="#F1F5F9"/><rect x="31" y="55" width="60" height="60" rx="5" fill="#FFFFFF"/>
+<path d="M18 24V9M18 146v15"/>
+<path d="M42 24V9M42 146v15"/>
+<path d="M66 24V9M66 146v15"/>
+<path d="M90 24V9M90 146v15"/>
+<path d="M114 24V9M114 146v15"/>
+<path d="M0 41h-15M122 41h15"/>
+<path d="M0 65h-15M122 65h15"/>
+<path d="M0 89h-15M122 89h15"/>
+<path d="M0 113h-15M122 113h15"/>
+<path d="M0 137h-15M122 137h15"/>
+<rect x="153" y="0" width="92" height="146" rx="12" fill="#FFFFFF"/><path d="M168 23h61M168 40h61M168 65h47M168 85h47M168 105h25m16 0h18M168 124h56"/><circle cx="217" cy="105" r="13" fill="#F1F5F9"/><path d="M210 105h14"/>
+</g>
+<!-- 수출과 국내 제조 -->
+<g transform="translate(862 242)" stroke="#2563EB" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 132V63l37-23v23l37-23v23l37-23v92z" fill="#F1F5F9"/><path d="M15 79h22v20H15zM48 79h22v20H48zM82 79h15v53H82zM9 44V5h22v38"/>
+<rect x="122" y="76" width="124" height="54" rx="5" fill="#F1F5F9"/><path d="M138 86v34"/>
+<path d="M155 86v34"/>
+<path d="M172 86v34"/>
+<path d="M189 86v34"/>
+<path d="M206 86v34"/>
+<path d="M223 86v34"/>
+<path d="M117 134h135M125 134v10m110-10v10M115 22h122M115 22v43m122-43v43M175 22v35m-11 0h22" />
+<circle cx="143" cy="145" r="7" fill="#FFFFFF"/><circle cx="221" cy="145" r="7" fill="#FFFFFF"/>
+</g>
+<!-- 협력업체와 가계 -->
+<g transform="translate(1230 235)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 55h106l-10-32H10z" fill="#F1F5F9"/><path d="M9 55v94h88V55M0 55v12q13 15 26 0 13 15 27 0 13 15 26 0 13 15 27 0V55"/><rect x="22" y="88" width="28" height="25" rx="4" fill="#FFFFFF"/><rect x="64" y="88" width="21" height="61" rx="4" fill="#FFFFFF"/>
+<path d="M130 66l52-47 52 47M141 57v92h82V57" fill="#F1F5F9"/><rect x="153" y="78" width="23" height="23" rx="3" fill="#FFFFFF"/><rect x="191" y="105" width="20" height="44" rx="3" fill="#FFFFFF"/><circle cx="178" cy="91" r="8" fill="#FFFFFF"/>
+<circle cx="129" cy="111" r="10" fill="#FFFFFF"/><path d="M114 149v-12a15 15 0 0 1 30 0v12z" fill="#FFFFFF"/>
+</g>
+<path d="M391 314h72m-15-14 15 14-15 14" fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M761 314h72m-15-14 15 14-15 14" fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1131 314h72m-15-14 15 14-15 14" fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="240" cy="429" r="22" fill="#F1F5F9"/><text x="240" y="438" font-size="24" text-anchor="middle" font-weight="700" fill="#2563EB">1</text>
+<circle cx="610" cy="429" r="22" fill="#F1F5F9"/><text x="610" y="438" font-size="24" text-anchor="middle" font-weight="700" fill="#2563EB">2</text>
+<circle cx="980" cy="429" r="22" fill="#F1F5F9"/><text x="980" y="438" font-size="24" text-anchor="middle" font-weight="700" fill="#2563EB">3</text>
+<circle cx="1350" cy="429" r="22" fill="#F1F5F9"/><text x="1350" y="438" font-size="24" text-anchor="middle" font-weight="700" fill="#2563EB">4</text>
+<text x="240" y="491" font-size="28" text-anchor="middle" font-weight="700">미국 AI</text>
+<text x="240" y="531" font-size="28" text-anchor="middle" font-weight="700">설비투자 축소 가정</text>
+<text x="610" y="491" font-size="28" text-anchor="middle" font-weight="700">반도체·서버</text>
+<text x="610" y="531" font-size="28" text-anchor="middle" font-weight="700">주문 감소 가능성</text>
+<text x="980" y="491" font-size="28" text-anchor="middle" font-weight="700">한국 수출·기업 이익</text>
+<text x="980" y="531" font-size="28" text-anchor="middle" font-weight="700">압박 가능성</text>
+<text x="1350" y="491" font-size="28" text-anchor="middle" font-weight="700">국내 투자·소비</text>
+<text x="1350" y="531" font-size="28" text-anchor="middle" font-weight="700">부담 가능성</text>
+<text x="240" y="571" font-size="24" text-anchor="middle" fill="#475569">투자 계획·실제 집행</text>
+<text x="610" y="571" font-size="24" text-anchor="middle" fill="#475569">반도체 주문 변화</text>
+<text x="980" y="571" font-size="24" text-anchor="middle" fill="#475569">수출 물량·가격·이익</text>
+<text x="1350" y="571" font-size="24" text-anchor="middle" fill="#475569">협력업체·가계</text>
+<path d="M80 599H1520" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="80" y="621" width="1440" height="76" rx="16" fill="#F1F5F9"/>
+<text x="108" y="667" font-size="28" font-weight="700">별도 금융 경로</text>
+<text x="411" y="667" font-size="28" font-weight="700">금융여건 악화 가정</text>
+<path d="M660 658h92m-14-13 14 13-14 13" fill="none" stroke="#475569" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="780" y="667" font-size="28" font-weight="700">기업 자금 조달·가계 소비 부담 가능성</text>
+<rect x="80" y="717" width="1440" height="65" rx="16" fill="#F1F5F9"/>
+<text x="108" y="758" font-size="28" fill="#2563EB" font-weight="700">반대 조건</text>
+<text x="298" y="758" font-size="28" font-weight="700">실제 투자와 주문이 유지되면 수출 충격은 제한될 수 있습니다.</text>
+<text x="80" y="807" font-size="20" fill="#475569">※ 모든 화살표는 조건부 전달 경로이며, 주가 하락만으로 주문 감소가 확정되는 것은 아닙니다.</text>
+<text x="80" y="832" font-size="20" fill="#475569">출처: Bloomberg Economics(2026.12.13), 한국은행(2026.11.30), 연합뉴스·한국경제 관련 보도</text>
+</g>
+</svg>
