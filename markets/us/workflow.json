@@ -1,26 +1,14 @@
 {
   "market": "us",
   "active_content": null,
-  "stages": [
-    {
-      "id": 1,
-      "command": "commands/research.md",
-      "checked": false
-    },
-    {
-      "id": 2,
-      "command": "commands/writing.md",
-      "checked": false
-    },
-    {
-      "id": 3,
-      "command": "commands/visual.md",
-      "checked": false
-    },
-    {
-      "id": 4,
-      "command": "commands/publish.md",
-      "checked": false
-    }
-  ]
+  "next": 1,
+  "commands": {
+    "1": "commands/research.md",
+    "2": "commands/score.md",
+    "3": "commands/verify.md",
+    "4": "commands/insight.md",
+    "5": "commands/writing.md",
+    "6": "commands/visual.md",
+    "7": "commands/publish.md"
+  }
 }
