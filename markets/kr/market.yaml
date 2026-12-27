@@ -6,6 +6,8 @@ exchanges:
   - KOSDAQ
 lookback_hours: 24
 candidate_limit: 5
+queue_limit: 10
+queue_refresh_hours: 6
 max_secondary: 2
 max_official: 2
 max_related: 3
