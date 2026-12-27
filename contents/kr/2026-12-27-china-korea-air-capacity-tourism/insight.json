@@ -33,5 +33,35 @@
         "F4"
       ]
     }
-  ]
+  ],
+  "keywords": {
+    "candidates": [
+      {
+        "keyword": "방한 관광",
+        "score": 3,
+        "signal_type": null,
+        "signal_value": null
+      },
+      {
+        "keyword": "중국인 방한객",
+        "score": 3,
+        "signal_type": null,
+        "signal_value": null
+      },
+      {
+        "keyword": "중국발 한국행 항공편",
+        "score": 3,
+        "signal_type": null,
+        "signal_value": null
+      }
+    ],
+    "primary": "방한 관광",
+    "related": [
+      "중국인 방한객",
+      "중국발 한국행 항공편"
+    ],
+    "source": null,
+    "checked_at": "2026-12-27T10:15:38+09:00",
+    "note": "네이버 자동완성 핵심어 1회 조회 실패. 검색량 및 제안어 미확인. 내용 적합도 동점에서 독자 질문을 가장 폭넓게 담는 표현 선택."
+  }
 }
