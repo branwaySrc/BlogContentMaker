@@ -1,20 +1,6 @@
 last_scan_at: "2026-12-27T13:16:16.604+00:00"
 cursor: 1
 pending:
-  - event_id: korean-self-employed-debt-rate-exposure
-    title: "자영업자 빚 1천100조 육박…금리 0.25%p 오르면 이자 1.9조↑"
-    url: https://www.yna.co.kr/view/AKR20261226047400002
-    published_at: "2026-12-27T06:33:00+09:00"
-    ratings:
-      impact: 5
-      freshness: 2
-      scale: 5
-      connections: 5
-      credibility: 4
-      novelty: 4
-      continuity: 5
-    score: 87
-    reason: "자영업자 대출 및 금리 민감도 관련 신규 자료, 규모와 파급력 큼"
   - event_id: kr-etf-small-fund-delisting
     title: "상폐 심사 때만 몸집 불리기 꼼수…'좀비 ETF' 64개로 급증"
     url: https://www.mk.co.kr/news/stock/12243697

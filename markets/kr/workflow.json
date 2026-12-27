@@ -1,7 +1,7 @@
 {
   "market": "kr",
   "active_content": "contents/kr/2026-12-27-korean-self-employed-debt-rate-exposure",
-  "next": 7,
+  "next": 1,
   "commands": {
     "1": "commands/research.md",
     "2": "commands/score.md",
