@@ -1,6 +1,6 @@
 # 3 · SVG 제작
 
-F=B/workflow.json의 data_format(없으면 json). 아래 .F는 실제 .yaml 또는 .json으로 치환한다. B/image-prompts.F와 연결된 사실만 읽는다. [디자인 기준](design.md)을 따른다.
+B/image-prompts.yaml와 연결된 사실만 읽는다. [디자인 기준](design.md)을 따른다.
 
 계획 순서대로 각 그림을 B/images에 독립 SVG로 저장한다. 원고와 계획은 고정한다. 사진을 베끼거나 새 수치를 추가하지 않는다. 중단 후에는 누락·오류 파일만 이어서 만든다.
 
