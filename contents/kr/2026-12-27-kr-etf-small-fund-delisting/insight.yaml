@@ -34,3 +34,22 @@ watch_conditions:
     facts: [F4]
 companies: []
 company_exclusion_reason: 개별 ETF 공시는 상장기업의 사업 영향이나 확인된 종목코드를 입증하지 않으므로 관련 상장기업을 선정하지 않는다.
+
+keywords:
+  candidates:
+    - query: ETF 상장폐지 기준
+      score: 3
+      signal_type: null
+      signal_value: null
+    - query: 소규모 ETF
+      score: 3
+      signal_type: null
+      signal_value: null
+    - query: ETF 관리종목
+      score: 3
+      signal_type: null
+      signal_value: null
+  primary: ETF 상장폐지 기준
+  related: [소규모 ETF, ETF 관리종목]
+  source: null
+  checked_at: "2026-12-27T14:59:12.822Z"

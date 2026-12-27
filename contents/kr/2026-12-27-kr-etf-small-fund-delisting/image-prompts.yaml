@@ -1,0 +1,23 @@
+images:
+  - id: etf-delisting-flow
+    position: 첫 번째 질문형 소제목의 첫 문단 뒤
+    relative_path: images/etf-delisting-flow.svg
+    alt: 소규모 ETF 관리종목 지정과 상장폐지 판단 흐름
+    composition: "상장 후 1년 경과 → 반기 말 두 지표 모두 50억 원 미만 여부 → 관리종목 지정 대상 → 다음 반기 말 지정 사유 지속 여부 → 상장폐지. 각 판단의 아니오 경로는 해당 규모 기준 미충족 또는 사유 해소로 구분."
+    fact_ids: [F1, F2]
+    source_urls: ["https://www.krx.co.kr/contents/LST/06/06010500/LST06010500.jsp", "https://stock.mk.co.kr/news/view/1223939"]
+    factual_constraints:
+      - 두 지표 모두 미만 조건
+      - 규모 기준만 설명하며 다른 상장폐지 사유 제외
+      - 관리종목 지정과 상장폐지 확정 구분
+  - id: etf-size-comparison
+    position: 두 번째 질문형 소제목의 공시 사례 문단 뒤
+    relative_path: images/etf-size-comparison.svg
+    alt: 투자유의 공시 사례의 두 규모 지표와 50억 원 기준 비교
+    composition: "동일한 0 기준 수평 막대 두 개. 신탁원본액 25.6억 원, 순자산총액 47.3억 원, 50억 원 기준선. PLUS 중형주저변동50의 2026년 5월 29일 공시 기준 수치임을 표시."
+    fact_ids: [F1, F3]
+    source_urls: ["https://www.krx.co.kr/contents/LST/06/06010500/LST06010500.jsp", "https://kind.krx.co.kr/external/2026/06/01/001939/20260601002468/68615.htm"]
+    factual_constraints:
+      - "2026년 5월 29일 기준"
+      - 투자유의 공시 사례이며 현재 상태나 상장폐지 확정 아님
+      - 두 막대 동일 단위와 축 사용

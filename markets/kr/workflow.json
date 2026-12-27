@@ -1,7 +1,7 @@
 {
   "market": "kr",
   "active_content": "contents/kr/2026-12-27-kr-etf-small-fund-delisting",
-  "next": 5,
+  "next": 6,
   "commands": {
     "1": "commands/research.md",
     "2": "commands/score.md",
