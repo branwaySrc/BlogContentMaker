@@ -8,8 +8,10 @@ M의 market.json, sources.json, scoring.json과 events.json·deferred.json의 �
 4. B=contents/시장/YYYY-MM-DD-event_id를 새로 만든다. 기존 경로는 덮어쓰지 않는다. 아래 파일을 짧게 저장한다. 이전 글의 상태는 그대로 둔다.
 
 - candidates.json — date, ranked(점수·근거 포함), selected, 독자의 질문
-- evidence.json — sources(출처 ID, 기관명, URL, 날짜, 원천), facts(사실 ID, 주장·단위·시점, 출처 ID), 반대 근거
+- evidence.json — sources(출처 ID, 매체·기관명, 원문 URL, 날짜, 원천, 선택적 verbatim), facts(사실 ID, 주장·단위·시점, 출처 ID), 반대 근거
 - insight.json — 핵심 해석, 한계, 관전 조건, 소제목 질문과 연결된 사실 ID(기본 2~3개 소제목)
 - writing-profile.json — M/writing.json 사본
+
+verbatim은 실제 원문에서 직접 확인한 짧은 인용 한 문장만 선택해 저장한다. 생략 시 [...]로 표시한다. 요약·번역·검색 미리보기는 직접 인용하지 않는다. 추가 조회는 필요 없다.
 
 신규 시작 시 active_content=B, checked 네 개를 false로 초기화하고 이전 완료 정보는 제거한다. 중간 저장 이력이 있으면 해당 B에서 이어간다. 검증한 경우에만 1단계를 완료한다.
