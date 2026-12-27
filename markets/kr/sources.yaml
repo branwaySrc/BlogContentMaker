@@ -1,9 +1,17 @@
 primary:
   - https://www.mk.co.kr/news/stock/
-  - https://www.mk.co.kr/news/economy/
-  - https://www.hankyung.com/finance
-secondary:
   - https://www.yna.co.kr/economy/index
+fallback:
+  - https://nwww.newsis.com/money/securities
+  - https://www.mt.co.kr/stock/stocknews
+  - https://www4.edaily.co.kr/articles/stock/item/
+  - https://www.mk.co.kr/news/economy/
+secondary:
+  - https://www.mk.co.kr/news/economy/
+  - https://www.yna.co.kr/economy/index
+  - https://nwww.newsis.com/economy/economy-general/
+  - https://www.mt.co.kr/stock/stocknews
+  - https://www4.edaily.co.kr/articles/stock/item/
   - https://www.hankyung.com/economy
 official:
   - https://dart.fss.or.kr/
