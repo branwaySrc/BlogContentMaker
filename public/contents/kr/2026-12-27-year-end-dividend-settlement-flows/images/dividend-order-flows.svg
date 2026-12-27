@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<title id="title">같은 날 겹칠 수 있는 두 가지 거래</title><desc id="desc">배당 권리 확보 목적의 기관 매수 가능성과 세제 관련 일부 개인의 매도 가능성, 배당락 이후 수급 변수의 개념도.</desc>
+<g font-family="Pretendard, Noto Sans KR, Malgun Gothic, sans-serif" fill="#0F172A">
+<text x="80" y="108" font-size="52" font-weight="700">같은 날 겹칠 수 있는 두 가지 거래</text>
+<text x="80" y="153" font-size="24" fill="#475569">2026.12.27 보도 기준 · 실제 거래량이 아닌 조건부 수급 개념도</text>
+<!-- 기관: 건물과 주문 전표 -->
+<g transform="translate(160 206)" stroke="#2563EB" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 32 66 0l66 32z" fill="#F1F5F9"/><path d="M10 43h112M12 112h108M2 125h128"/>
+<rect x="20" y="49" width="15" height="57" rx="3"/><rect x="54" y="49" width="15" height="57" rx="3"/><rect x="88" y="49" width="15" height="57" rx="3"/>
+<rect x="100" y="56" width="67" height="80" rx="16" fill="#FFFFFF"/><path d="M114 74h38m-38 15h27m-27 15h15m13 7 6 6 12-15"/>
+</g>
+<text x="350" y="246" font-size="36" font-weight="700" fill="#2563EB">일부 기관</text>
+<text x="350" y="286" font-size="28" font-weight="700">배당 권리 확보</text>
+<text x="350" y="324" font-size="28" fill="#475569">목적 매수 가능성</text>
+<!-- 개인: 사람과 보유 명세 -->
+<g transform="translate(1100 205)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="41" cy="28" r="25" fill="#F1F5F9"/><path d="M0 125v-18c0-53 82-53 82 0v18z" fill="#F1F5F9"/>
+<rect x="69" y="51" width="71" height="87" rx="16" fill="#FFFFFF"/><path d="M83 70h43m-43 15h43m-43 15h17m7 21h17m-8-8v16"/>
+</g>
+<text x="1280" y="246" font-size="36" font-weight="700">일부 개인</text>
+<text x="1280" y="286" font-size="28" font-weight="700">보유 규모 조정</text>
+<text x="1280" y="324" font-size="24" fill="#475569">세제 관련 매도 가능성</text>
+<path d="M340 363V410H560m-15-13 15 13-15 13" stroke="#2563EB" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1260 363V410H1040m15-13-15 13 15 13" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="443" y="390" font-size="24" text-anchor="middle" fill="#2563EB">매수 주문</text>
+<text x="1157" y="390" font-size="24" text-anchor="middle" fill="#475569">매도 주문</text>
+<rect x="580" y="365" width="440" height="102" rx="16" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="3"/>
+<text x="800" y="407" font-size="36" text-anchor="middle" font-weight="700">12월 28일 시장</text>
+<text x="800" y="442" font-size="24" text-anchor="middle" fill="#475569">매수·매도 목적이 겹칠 가능성</text>
+<path d="M800 467V512m-12-12 12 12 12-12" stroke="#2563EB" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="545" font-size="36" font-weight="700">12월 29일 배당락 이후</text>
+<path d="M80 566H1520" stroke="#CBD5E1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- 후속 변수 -->
+<g transform="translate(112 595)" stroke="#2563EB" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect width="70" height="72" rx="16" fill="#F1F5F9"/><path d="M16 20h38m-38 15h26m-26 15h16M47 51h38m-13-12 13 12-13 12"/>
+</g>
+<text x="216" y="625" font-size="28" font-weight="700">배당 목적 거래 정리 가능성</text>
+<text x="216" y="663" font-size="24" fill="#475569">일부 기관의 거래 변화</text>
+<path d="M800 586v95" stroke="#CBD5E1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(850 593)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round">
+<circle cx="43" cy="38" r="36" fill="#F1F5F9"/><ellipse cx="43" cy="38" rx="16" ry="36"/><path d="M7 38h72M14 19h58M14 57h58"/>
+</g>
+<text x="956" y="625" font-size="28" font-weight="700">외국인 수급·대외 변수</text>
+<text x="956" y="663" font-size="24" fill="#475569">별도의 시장 방향 변수</text>
+<rect x="80" y="704" width="1440" height="66" rx="16" fill="#F1F5F9" stroke="none" stroke-width="3"/>
+<text x="800" y="749" font-size="36" text-anchor="middle" font-weight="700">거래 집중 가능성 ≠ 확정된 주가 방향</text>
+<text x="80" y="790" font-size="20" fill="#475569">※ 화살표는 주문의 방향만 표시하며, 수급 규모나 균형을 뜻하지 않습니다. 개별 과세 회피도 보장되지 않습니다.</text>
+<text x="80" y="820" font-size="20" fill="#475569">출처: 한국경제·연합뉴스(2026.12.27), 국세청(2026.08.05) · 조건부 해석 개념도</text>
+</g></svg>

@@ -7,9 +7,9 @@
 <text x="80" y="220" font-size="36" font-weight="700">2026년 12월</text>
 <text x="1380" y="220" font-size="36" text-anchor="middle" font-weight="700">2027년 1월</text>
 <path d="M80 242H1195M1265 242H1520" stroke="#CBD5E1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1230 198V586" stroke="#CBD5E1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1230 198V242" stroke="#CBD5E1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M220 340H1195M1265 340H1380" stroke="#CBD5E1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1203 351l10-22m14 22 10-22m14 22 10-22" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1212 351l10-22m14 22 10-22" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="1230" y="382" font-size="20" text-anchor="middle" fill="#475569">생략</text>
 <g>
 <text x="220" y="302" font-size="52" text-anchor="middle" font-weight="700" fill="#2563EB">12/28</text>
@@ -51,7 +51,7 @@
 <text x="1380" y="389" font-size="24" text-anchor="middle" fill="#475569">월요일</text>
 <g transform="translate(1341 409)" stroke="#475569" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="78" height="70" rx="16" fill="#FFFFFF"/><circle cx="39" cy="36" r="24"/><path d="M39 20v16l13 8"/></g>
 <text x="1380" y="524" font-size="28" text-anchor="middle" font-weight="700">새해 첫 개장</text>
-<text x="1380" y="596" font-size="24" text-anchor="middle" fill="#475569">10:00~15:30</text>
+<text x="1380" y="596" font-size="24" text-anchor="middle" fill="#475569">정규장 10:00~15:30</text>
 </g>
 <rect x="80" y="625" width="1440" height="118" rx="16" fill="#F1F5F9" stroke="none" stroke-width="3"/>
 <text x="104" y="670" font-size="28" font-weight="700">일반 주식 결제 예시</text>
