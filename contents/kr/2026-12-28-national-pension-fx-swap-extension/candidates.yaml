@@ -1,0 +1,60 @@
+date: "2026-12-28"
+ranked:
+  - event_id: national-pension-fx-swap-extension
+    title: "외환당국·국민연금 외환스왑 1년 연장"
+    url: https://www.mk.co.kr/news/economy/12244427
+    published_at: "2026-12-28T17:42:00+09:00"
+    ratings:
+      impact: 5
+      freshness: 5
+      scale: 5
+      connections: 5
+      credibility: 4
+      novelty: 4
+      continuity: 5
+    score: 96
+    reason: "환율·국민연금 해외투자·외환시장 수급을 연결하는 정책 주제이며 공식 근거 확인 가능성이 높음."
+  - event_id: short-selling-regulation-corporate-investment
+    title: "주가 하락 막으려 도입한 공매도 규제…기업에는 이득이라고? [너드의 투자법]"
+    url: https://www.mk.co.kr/news/stock/12244486
+    published_at: "2026-12-28T18:46:00+09:00"
+    ratings:
+      impact: 4
+      freshness: 5
+      scale: 4
+      connections: 5
+      credibility: 3
+      novelty: 4
+      continuity: 4
+    score: 84
+    reason: "연구 기반 구조적 분석 가능성이 있으나 원 연구 확인 필요."
+  - event_id: kospi-volatility-foreign-investor-return
+    title: "두달째 고공행진 韓공포지수…1외국인 코스피 복귀에 걸림돌"
+    url: https://www.mk.co.kr/news/stock/12244394
+    published_at: "2026-12-28T17:36:00+09:00"
+    ratings:
+      impact: 4
+      freshness: 5
+      scale: 4
+      connections: 5
+      credibility: 4
+      novelty: 3
+      continuity: 4
+    score: 84
+    reason: "시장 변동성과 외국인 수급의 연계성이 높으나 단기 시황 성격."
+selected:
+  event_id: national-pension-fx-swap-extension
+  title: "외환당국·국민연금 외환스왑 1년 연장"
+  url: https://www.mk.co.kr/news/economy/12244427
+  published_at: "2026-12-28T17:42:00+09:00"
+  ratings:
+    impact: 5
+    freshness: 5
+    scale: 5
+    connections: 5
+    credibility: 4
+    novelty: 4
+    continuity: 5
+  score: 96
+  reason: "환율·국민연금 해외투자·외환시장 수급을 연결하는 정책 주제이며 공식 근거 확인 가능성이 높음."
+reader_question: "국민연금 외환스왑 연장은 달러 수요와 환율, 외환보유액에 어떤 영향을 줄까?"

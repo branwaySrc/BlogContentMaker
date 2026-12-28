@@ -1,0 +1,47 @@
+sources:
+  - id: S1
+    media: 재정경제부
+    url: https://mofe.go.kr/
+    date: "2026-12-28"
+    origin: 재정경제부 공식 보도참고 목록
+  - id: S2
+    media: 한국은행
+    url: https://www.bok.or.kr/portal/main/main.do?menuNo=200560
+    date: "2026-12-28"
+    origin: 한국은행 공식 보도자료 목록
+  - id: S3
+    media: 연합뉴스
+    url: https://www.yna.co.kr/view/AKR20261228100500002
+    date: "2026-12-28"
+    origin: 재정경제부 및 한국은행 공동 발표
+  - id: S4
+    media: 연합인포맥스
+    url: https://news.einfomax.co.kr/news/articleView.html?idxno=4451520
+    date: "2026-12-28"
+    origin: 동일 공동 발표
+facts:
+  - id: F1
+    claim: "외환당국과 국민연금은 650억 달러 한도의 외환스왑을 2027년 말까지 연장하기로 합의했다."
+    unit: USD 및 계약 기한
+    as_of: "2026-12-28"
+    sources: [S1, S2, S3, S4]
+  - id: F2
+    claim: "국민연금은 현물환시장에서 달러를 직접 매수하지 않고 외환스왑으로 해외투자용 외화를 조달할 수 있다."
+    unit: 거래 구조
+    as_of: "2026-12-28"
+    sources: [S4]
+  - id: F3
+    claim: "당국 설명에 따르면 거래 기간 외환보유액은 실제 거래액만큼 감소하고 만기에 자금이 환원된다."
+    unit: 거래 구조
+    as_of: "2026-12-28"
+    sources: [S3, S4]
+  - id: F4
+    claim: "당국은 외환시장 안정과 국민연금 환위험 관리에 도움이 될 것으로 기대한다."
+    unit: 정책 기대 효과
+    as_of: "2026-12-28"
+    sources: [S3, S4]
+counter_evidence:
+  - "650억 달러는 계약 한도이며 실제 사용액이 아니다."
+  - "환율 안정은 정책 기대 효과이며 환율 하락을 보장하지 않는다."
+  - "매일경제 선정 URL 직접 접근 실패. 공식 기관 목록의 발표 문구에서 핵심 한도와 기한을 확인했으나 개별 첨부 원문은 미조회."
+  - "연합뉴스와 연합인포맥스는 동일 공동 발표를 인용하므로 독립 원천으로 중복 계산하지 않는다."
