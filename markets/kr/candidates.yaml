@@ -1,19 +1,19 @@
-scanned_at: "2026-12-28T18:53:49+09:00"
+scanned_at: "2026-12-28T20:23:55+09:00"
 lists_ok: 3
 lists_failed: 0
 items:
-  - event_id: short-selling-regulation-corporate-investment
-    title: "주가 하락 막으려 도입한 공매도 규제…기업에는 이득이라고? [너드의 투자법]"
-    url: https://www.mk.co.kr/news/stock/12244486
-    published_at: "2026-12-28T18:46:00+09:00"
-    summary: "공매도 규제와 기업 인력 확보·자금조달·투자 간 관계를 연구 결과로 소개."
-  - event_id: kospi-volatility-foreign-investor-return
-    title: "두달째 고공행진 韓공포지수…1외국인 코스피 복귀에 걸림돌"
-    url: https://www.mk.co.kr/news/stock/12244394
+  - event_id: listed-company-etf-treasury
+    title: "국내 상장사 ETF 투자…올들어 1200억 늘었다"
+    url: https://www.mk.co.kr/news/stock/12244392
     published_at: "2026-12-28T17:36:00+09:00"
-    summary: "코스피200 변동성지수와 외국인 수급의 관계를 분석한 보도."
-  - event_id: national-pension-fx-swap-extension
-    title: "외환당국·국민연금 외환스왑 1년 연장"
-    url: https://www.mk.co.kr/news/economy/12244427
-    published_at: "2026-12-28T17:42:00+09:00"
-    summary: "외환당국과 국민연금의 650억달러 한도 외환스왑 연장 보도."
+    summary: "비금융 상장사의 ETF 보유 확대와 기업 자금운용 위험을 다룬 보도."
+  - event_id: rare-earth-equity-fundamentals
+    title: "희토류株 '반짝 급등' 경계령"
+    url: https://www.mk.co.kr/news/stock/12244395
+    published_at: "2026-12-28T17:36:00+09:00"
+    summary: "희토류 공급망 이슈에 따른 주가 변동과 관련 기업의 재무 부담을 다룬 보도."
+  - event_id: gc-green-cross-cyber-incident
+    title: "GC녹십자 사이버공격피해…\"핵심기술 유출 없어\""
+    url: https://nwww.newsis.com/view/NISX20261228_0003926249
+    published_at: "2026-12-28T16:12:47+09:00"
+    summary: "회사 측이 내부 업무 문서 유출을 확인하고 핵심 기술 유출 정황은 아직 확인되지 않았다고 발표."
