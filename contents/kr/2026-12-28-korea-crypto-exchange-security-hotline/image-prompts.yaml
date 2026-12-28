@@ -1,0 +1,21 @@
+images:
+  - id: security-access
+    position: 첫 번째 소제목 마지막
+    relative_path: images/security-access.svg
+    alt: 협박과 실제 피해의 구분 및 서비스 제한의 영향
+    composition: 협박 접수와 실제 피해 확인을 구분하고 서비스 제한의 예방 목적과 접근성 제약을 양쪽에 배치
+    fact_ids: [F1, F2, F4]
+    source_urls: ["https://www.yna.co.kr/view/AKR20261224146500002", "https://www.mt.co.kr/index.php/amp/stock/2026/11/06/2026110618573641877", "https://www.fsc.go.kr/po010105/88133"]
+    factual_constraints:
+      - 협박 건수를 실제 피해 건수로 표현하지 않음
+      - 예방 효과는 가능성으로 표시
+  - id: early-response
+    position: 두 번째 소제목 마지막
+    relative_path: images/early-response.svg
+    alt: 침해 의심 단계의 보고와 조건부 대응 개념도
+    composition: 침해 가능성 발견에서 신속 보고와 조건부 차단으로 이어지는 정책 개념도
+    fact_ids: [F3, F4]
+    source_urls: ["https://www.yna.co.kr/view/AKR20261224146500002", "https://www.fsc.go.kr/po010105/88133"]
+    factual_constraints:
+      - 정책 방향과 실제 운영 성과 구분
+      - 모든 차단이 허용된다는 표현 금지

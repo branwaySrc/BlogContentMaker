@@ -29,3 +29,21 @@ headings:
     fact_ids: [F2, F4]
 related_companies: []
 related_companies_note: 검증 자료에 관련 상장기업의 구체적 사업 연결과 확인된 종목코드가 없어 제외했다.
+keywords:
+  candidates:
+    - keyword: 가상자산 거래소 해킹
+      score: 3
+      signal_type: null
+      signal_value: null
+    - keyword: 금감원 긴급 보고체계
+      score: 3
+      signal_type: null
+      signal_value: null
+    - keyword: 거래소 입출금 제한
+      score: 3
+      signal_type: null
+      signal_value: null
+  primary: 가상자산 거래소 해킹
+  related: [금감원 긴급 보고체계, 거래소 입출금 제한]
+  source: null
+  checked_at: "2026-12-28"
