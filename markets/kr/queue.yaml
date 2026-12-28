@@ -1,20 +1,6 @@
 last_scan_at: "2026-12-28T18:53:49+09:00"
 cursor: 4
-pending:
-  - event_id: kospi-volatility-foreign-investor-return
-    title: "두달째 고공행진 韓공포지수…1외국인 코스피 복귀에 걸림돌"
-    url: https://www.mk.co.kr/news/stock/12244394
-    published_at: "2026-12-28T17:36:00+09:00"
-    ratings:
-      impact: 4
-      freshness: 5
-      scale: 4
-      connections: 5
-      credibility: 4
-      novelty: 3
-      continuity: 4
-    score: 85
-    reason: "시장 변동성과 외국인 수급의 연계성이 높으나 단기 시황 성격."
+pending: []
 rejected:
   - event_id: im-financial-chairman-nomination
     published_at: "2026-12-28T17:58:00+09:00"
