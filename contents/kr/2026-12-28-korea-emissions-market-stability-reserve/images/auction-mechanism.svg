@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<title id="title">배출권 경매가격에 따른 공급 조절 구조</title>
+<desc id="desc">KAU26 기준 하단 2만원 미만에서 공급 축소 또는 유보, 상단 4만5000원 및 6만원 도달 시 예비분 추가 공급. 시장가격의 절대 상하한이 아닌 개념도.</desc>
+<g font-family="Pretendard, Noto Sans KR, Malgun Gothic, sans-serif" fill="#0F172A">
+<text x="80" y="130" font-size="52" font-weight="700">배출권 경매가격에 따른 공급 조절</text>
+<text x="80" y="190" font-size="28" fill="#475569">KAU26 기준 발동가격 · 원/톤 · 제도 개념도</text>
+<rect x="80" y="250" width="1440" height="440" rx="16" fill="#F1F5F9"/>
+<path d="M150 470 H1450 M1430 452 L1450 470 L1430 488" fill="none" stroke="#475569" stroke-width="3"/>
+<g stroke="#CBD5E1" stroke-width="3" stroke-dasharray="8 8"><path d="M370 365 V550"/><path d="M970 365 V550"/><path d="M1330 365 V550"/></g>
+<g fill="#2563EB"><circle cx="370" cy="470" r="9"/><circle cx="970" cy="470" r="9"/><circle cx="1330" cy="470" r="9"/></g>
+<g text-anchor="middle" font-size="36" font-weight="700"><text x="370" y="340">2만원</text><text x="970" y="340">4만5000원</text><text x="1330" y="340">6만원</text></g>
+<g text-anchor="middle" font-size="24" fill="#475569"><text x="370" y="380">하단 기준</text><text x="970" y="380">첫 번째 상단</text><text x="1330" y="380">두 번째 상단</text></g>
+<g stroke="#2563EB" stroke-width="3" fill="none"><path d="M150 510 H345 M168 494 L150 510 L168 526"/><path d="M990 510 H1120 M1102 494 L1120 510 L1102 526"/><path d="M1350 510 H1450 M1432 494 L1450 510 L1432 526"/></g>
+<g font-size="28" font-weight="700" text-anchor="middle"><text x="250" y="592">공급 축소·유보</text><text x="670" y="592">일반 경매 구간</text><text x="1030" y="592" fill="#2563EB">예비분 추가 공급</text><text x="1330" y="592" fill="#2563EB">예비분 추가 공급</text></g>
+<text x="80" y="750" font-size="24" fill="#475569">발동가격은 시장가격의 절대 상한·하한이 아니며, 2027년 실제 공고가격과 구분해야 합니다.</text>
+<text x="80" y="805" font-size="20" fill="#475569">출처: 연합뉴스 · 대한민국 정책브리핑 (2026.12.28) | 제도 개념도</text>
+</g>
+</svg>
