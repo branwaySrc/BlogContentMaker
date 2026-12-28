@@ -1,0 +1,17 @@
+images:
+  - id: fx-swap-flow
+    position: "첫 번째 소제목 첫 문단 뒤"
+    relative_path: images/fx-swap-flow.svg
+    alt: "현물환 직접 매수와 외환스왑을 통한 달러 조달 비교"
+    composition: "두 경로를 나란히 비교. 국민연금에서 현물환시장 또는 외환당국으로 연결하고 달러 조달 및 원화 교환을 표시."
+    fact_ids: [F2, F4]
+    source_urls: ["https://news.einfomax.co.kr/news/articleView.html?idxno=4451520"]
+    factual_constraints: ["개념도이며 실제 거래량이나 환율 변화 수치 없음", "직접 매수 부담 완화 가능성만 표시"]
+  - id: reserve-cycle
+    position: "두 번째 소제목 첫 문단 뒤"
+    relative_path: images/reserve-cycle.svg
+    alt: "외환스왑 계약 한도와 실제 거래액 및 만기 환원 구조"
+    composition: "650억 달러 계약 한도와 실제 사용액을 구분하고 거래 시작, 거래 기간, 만기 환원의 세 단계 표시."
+    fact_ids: [F1, F3]
+    source_urls: ["https://www.yna.co.kr/view/AKR20261228100500002", "https://news.einfomax.co.kr/news/articleView.html?idxno=4451520"]
+    factual_constraints: ["한도는 실제 사용액 아님", "실제 사용액 미확인", "외환보유액 전체의 변화나 환율 예측을 표시하지 않음"]
