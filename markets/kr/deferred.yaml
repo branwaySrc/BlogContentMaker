@@ -68,3 +68,9 @@
   reason: "EVIDENCE_UNVERIFIED: 선정 URL 접근 불가. 매일경제 별도 기사 12244012의 2026년 3분기 누적 실적 및 부채비율은 해당 분기 공식 원문 미확보로 검증하지 못함. 연합뉴스 12월 28일 종합 보도는 주가와 정책 기대를 확인하나 재무실적 독립 검증 자료가 아님. KIND 2026년 1분기 보고서에서 사업 내용, 12월 18일 투자유의안내에서 시가총액 요건 관련 관리종목 지정 우려 확인. 최신 재무 원문 확보 전 보류."
   secondary_url: https://www.yna.co.kr/view/AKR20261228036251008?section=economy%2Fall
   official_url: https://kind.krx.co.kr/external/2026/12/18/001010/20261218002068/99813.htm
+- event_id: gc-green-cross-cyber-incident
+  title: "GC녹십자 사이버공격피해…\"핵심기술 유출 없어\""
+  url: https://nwww.newsis.com/view/NISX20261228_0003926249
+  published_at: "2026-12-28T16:12:47+09:00"
+  reason: "EVIDENCE_UNVERIFIED: 선정 URL 직접 열기 실패, 검색 결과에서 동일 뉴시스 본문 확보. 연합뉴스와 이데일리 본문은 회사 측 입장과 공격 조직 주장을 인용하며 독립적인 피해 확인 원천이 아님. 회사 공식 홈페이지 및 DART/KIND 관련 검색에서 사건 공식 원문 미확보. 일부 내부 문서 유출은 회사 발표로 보도되었으나 피해 범위와 중요정보 유출 여부는 조사 중. 공식 원문 또는 독립 조사 자료 필요."
+  secondary_url: https://www.yna.co.kr/view/AKR20261228105700017?section=industry%2Fall
