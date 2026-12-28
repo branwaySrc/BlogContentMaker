@@ -1,20 +1,6 @@
 last_scan_at: "2026-12-28T20:23:55+09:00"
 cursor: 5
 pending:
-  - event_id: rare-earth-equity-fundamentals
-    title: "희토류株 '반짝 급등' 경계령"
-    url: https://www.mk.co.kr/news/stock/12244395
-    published_at: "2026-12-28T17:36:00+09:00"
-    ratings:
-      impact: 4
-      freshness: 5
-      scale: 4
-      connections: 5
-      credibility: 3
-      novelty: 3
-      continuity: 4
-    score: 82
-    reason: "공급망과 기업 실적 연결성이 높으나 테마성 보도 및 정책 원문 검증 필요."
   - event_id: gc-green-cross-cyber-incident
     title: "GC녹십자 사이버공격피해…\"핵심기술 유출 없어\""
     url: https://nwww.newsis.com/view/NISX20261228_0003926249

@@ -61,3 +61,10 @@
   published_at: "2026-12-28T17:36:00+09:00"
   reason: "EVIDENCE_UNVERIFIED: 매일경제 모바일 본문에서 2025년 9월 2733억원, 2026년 9월 4046억원 및 25곳에서 35곳 증가 확인. 연합뉴스 ETF 결산은 시장 전체 및 개인 순매수 자료로 해당 기업 집계와 범위가 다름. DART 대상 기업 분기보고서 검색에서 해당 원문 미확보. 동일 모집단의 공식 집계 또는 독립 원천 미확보. 보유액 증가와 순매수 구분 필요."
   secondary_url: https://www.yna.co.kr/view/AKR20261225046200008?section=market-plus%2Fall
+- event_id: rare-earth-equity-fundamentals
+  title: "희토류株 '반짝 급등' 경계령"
+  url: https://www.mk.co.kr/news/stock/12244395
+  published_at: "2026-12-28T17:36:00+09:00"
+  reason: "EVIDENCE_UNVERIFIED: 선정 URL 접근 불가. 매일경제 별도 기사 12244012의 2026년 3분기 누적 실적 및 부채비율은 해당 분기 공식 원문 미확보로 검증하지 못함. 연합뉴스 12월 28일 종합 보도는 주가와 정책 기대를 확인하나 재무실적 독립 검증 자료가 아님. KIND 2026년 1분기 보고서에서 사업 내용, 12월 18일 투자유의안내에서 시가총액 요건 관련 관리종목 지정 우려 확인. 최신 재무 원문 확보 전 보류."
+  secondary_url: https://www.yna.co.kr/view/AKR20261228036251008?section=economy%2Fall
+  official_url: https://kind.krx.co.kr/external/2026/12/18/001010/20261218002068/99813.htm
