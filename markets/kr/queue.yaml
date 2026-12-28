@@ -1,20 +1,6 @@
 last_scan_at: "2026-12-28T18:53:49+09:00"
 cursor: 4
 pending:
-  - event_id: national-pension-fx-swap-extension
-    title: "외환당국·국민연금 외환스왑 1년 연장"
-    url: https://www.mk.co.kr/news/economy/12244427
-    published_at: "2026-12-28T17:42:00+09:00"
-    ratings:
-      impact: 5
-      freshness: 5
-      scale: 5
-      connections: 5
-      credibility: 4
-      novelty: 4
-      continuity: 5
-    score: 96
-    reason: "환율·국민연금 해외투자·외환시장 수급을 연결하는 정책 주제이며 공식 근거 확인 가능성이 높음."
   - event_id: short-selling-regulation-corporate-investment
     title: "주가 하락 막으려 도입한 공매도 규제…기업에는 이득이라고? [너드의 투자법]"
     url: https://www.mk.co.kr/news/stock/12244486
