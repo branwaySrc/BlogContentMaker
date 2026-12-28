@@ -1,0 +1,32 @@
+date: "2026-12-28"
+ranked:
+  - event_id: korea-crypto-exchange-security-hotline
+    title: "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축"
+    url: https://www.yna.co.kr/view/AKR20261224146500002
+    published_at: "2026-12-28T06:45:00+09:00"
+    ratings:
+      impact: 4
+      freshness: 5
+      scale: 3
+      connections: 4
+      credibility: 4
+      novelty: 5
+      continuity: 4
+    score: 82
+    reason: "거래소 보안과 감독체계 및 이용자 보호 연계"
+selected:
+  event_id: korea-crypto-exchange-security-hotline
+  title: "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축"
+  url: https://www.yna.co.kr/view/AKR20261224146500002
+  published_at: "2026-12-28T06:45:00+09:00"
+  ratings:
+    impact: 4
+    freshness: 5
+    scale: 3
+    connections: 4
+    credibility: 4
+    novelty: 5
+    continuity: 4
+  score: 82
+  reason: "거래소 보안과 감독체계 및 이용자 보호 연계"
+reader_question: "해킹이 확인되기 전 거래소가 서비스를 제한하고 당국에 보고하면 이용자 보호와 자산 접근성은 어떻게 달라질까?"
