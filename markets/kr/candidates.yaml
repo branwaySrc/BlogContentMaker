@@ -1,0 +1,29 @@
+scanned_at: "2026-12-28T10:14:00+09:00"
+lists_ok: 3
+lists_failed: 0
+items:
+  - event_id: korea-bank-ceo-governance-inspection
+    title: "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외"
+    url: https://www.yna.co.kr/view/AKR20261227034100002
+    published_at: "2026-12-28T06:13:00+09:00"
+    summary: "금감원이 2027년 1월 은행장 선임 절차의 독립성과 공정성을 점검할 계획이라고 보도했다."
+  - event_id: korea-crypto-exchange-security-hotline
+    title: "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축"
+    url: https://www.yna.co.kr/view/AKR20261224146500002
+    published_at: "2026-12-28T06:45:00+09:00"
+    summary: "거래소 대상 위협이 이어지면서 금융감독원이 실제 피해 전에도 긴급 보고하는 체계를 마련했다고 보도했다."
+  - event_id: sk-hynix-memory-earnings-shareholder-returns
+    title: "하나증권 “SK하닉, 주주환원 기대감 유효…280만원 간다”"
+    url: https://www.mk.co.kr/news/stock/12243837
+    published_at: "2026-12-28T07:35:00+09:00"
+    summary: "하나증권은 메모리 출하량 전망을 낮추면서도 HBM 비중과 장기계약 및 주주환원 기대를 제시했다."
+  - event_id: nft-market-contraction-investor-protection
+    title: "“그래도 연예인 이름걸고 판건데”…수천만원 NFT 휴짓조각 됐다"
+    url: https://www.mk.co.kr/news/stock/12243755
+    published_at: "2026-12-27T17:34:00+09:00"
+    summary: "NFT 시장 위축과 일부 국내 프로젝트의 사후관리 및 투자자 보호 문제가 보도됐다."
+  - event_id: bumyang-construction-delisting-liquidation
+    title: "회생 실패 범양건영, 정리매매 시작…장초반 급락"
+    url: https://www.mt.co.kr/stock/2026/12/28/2026122809144583424
+    published_at: "2026-12-28T09:15:00+09:00"
+    summary: "범양건영의 정리매매가 시작되면서 가격제한폭 미적용과 상장폐지 위험이 부각됐다."
