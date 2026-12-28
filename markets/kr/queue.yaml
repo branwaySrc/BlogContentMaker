@@ -1,6 +1,52 @@
 last_scan_at: "2026-12-28T10:14:00+09:00"
 cursor: 2
-pending: []
+pending:
+  - event_id: korea-bank-ceo-governance-inspection
+    title: "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외"
+    url: https://www.yna.co.kr/view/AKR20261227034100002
+    published_at: "2026-12-28T06:13:00+09:00"
+    ratings:
+      impact: 4
+      freshness: 5
+      scale: 4
+      connections: 5
+      credibility: 4
+      novelty: 4
+      continuity: 5
+    score: 88
+    reason: "금융지주 지배구조와 감독정책 및 금융시장 파급 연계"
+  - event_id: sk-hynix-memory-earnings-shareholder-returns
+    title: "하나증권 “SK하닉, 주주환원 기대감 유효…280만원 간다”"
+    url: https://www.mk.co.kr/news/stock/12243837
+    published_at: "2026-12-28T07:35:00+09:00"
+    ratings:
+      impact: 4
+      freshness: 5
+      scale: 5
+      connections: 4
+      credibility: 3
+      novelty: 3
+      continuity: 4
+    score: 82
+    reason: "메모리 산업과 주주환원 연계성이 높으나 증권사 전망 중심"
+  - event_id: korea-crypto-exchange-security-hotline
+    title: "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축"
+    url: https://www.yna.co.kr/view/AKR20261224146500002
+    published_at: "2026-12-28T06:45:00+09:00"
+    ratings:
+      impact: 4
+      freshness: 5
+      scale: 3
+      connections: 4
+      credibility: 4
+      novelty: 5
+      continuity: 4
+    score: 82
+    reason: "거래소 보안과 감독체계 및 이용자 보호 연계"
 rejected:
+  - event_id: bumyang-construction-delisting-liquidation
+    published_at: "2026-12-28T09:15:00+09:00"
+  - event_id: nft-market-contraction-investor-protection
+    published_at: "2026-12-27T17:34:00+09:00"
   - event_id: japan-corporate-governance-value-up
     published_at: "2026-12-27T17:20:00+09:00"
