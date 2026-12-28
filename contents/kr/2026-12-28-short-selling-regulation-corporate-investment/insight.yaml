@@ -30,3 +30,22 @@ headings:
     fact_ids: [F1, F2, F3]
 related_companies: []
 related_companies_reason: "저장된 연구 근거에 특정 상장기업의 직접 관련성과 확인된 종목코드가 없어 제외한다."
+
+keywords:
+  candidates:
+    - keyword: "공매도 규제"
+      score: 3
+      signal_type: null
+      signal_value: null
+    - keyword: "공매도와 기업 투자"
+      score: 3
+      signal_type: null
+      signal_value: null
+    - keyword: "공매도와 기업 자금 조달"
+      score: 3
+      signal_type: null
+      signal_value: null
+  primary: "공매도 규제"
+  related: ["기업 투자", "기업 자금 조달"]
+  source: null
+  checked_at: null
