@@ -26,3 +26,21 @@ headings:
     fact_ids: [F2, F3, F4]
 related_companies: []
 related_companies_reason: "저장된 검증 자료에 개별 상장기업과 종목코드 및 직접 관련성을 확인할 근거가 없다."
+keywords:
+  candidates:
+    - keyword: "배출권 가격"
+      score: 3
+      signal_type: null
+      signal_value: null
+    - keyword: "2027년 배출권 제도"
+      score: 3
+      signal_type: null
+      signal_value: null
+    - keyword: "기업 탄소 비용"
+      score: 3
+      signal_type: null
+      signal_value: null
+  primary: "배출권 가격"
+  related: ["2027년 배출권 제도", "기업 탄소 비용"]
+  source: null
+  checked_at: "2026-12-28"

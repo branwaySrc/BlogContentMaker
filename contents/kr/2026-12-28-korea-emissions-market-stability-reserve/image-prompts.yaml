@@ -1,0 +1,12 @@
+images:
+  - id: auction-mechanism
+    position: "첫 번째 소제목 두 번째 문단 뒤"
+    relative_path: images/auction-mechanism.svg
+    alt: "배출권 경매가격에 따른 공급 조절 구조"
+    composition: "세 기준가격을 오름차순으로 배치하고 하단 미만 공급 축소 또는 유보, 두 상단 도달 시 예비분 추가 공급을 표시하는 개념도"
+    fact_ids: [F2, F3]
+    source_urls: ["https://www.yna.co.kr/amp/view/AKR20261228127900002", "https://www.korea.kr/briefing/pressReleaseList.do?pageIndex=1"]
+    factual_constraints:
+      - "KAU26 기준 톤당 2만원, 4만5000원, 6만원으로 표기"
+      - "2027년 실제 발동가격 또는 시장가격 상하한으로 표현 금지"
+      - "실제 가격 추이 그래프로 표현하지 않음"
