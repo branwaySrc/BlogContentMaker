@@ -1,20 +1,6 @@
 last_scan_at: "2026-12-28T18:26:00+09:00"
 cursor: 3
 pending:
-  - event_id: korea-emissions-market-stability-reserve
-    title: "온실가스 배출권 가격 뛰면 예비분 푼다…내년부터 시행"
-    url: https://www.yna.co.kr/view/AKR20261228127900002
-    published_at: "2026-12-28T16:30:00+09:00"
-    ratings:
-      impact: 5
-      freshness: 5
-      scale: 5
-      connections: 5
-      credibility: 4
-      novelty: 5
-      continuity: 5
-    score: 98
-    reason: "배출권 공급 제도 변화가 산업 비용과 탄소시장 전반에 연결되는 구조적 주제."
   - event_id: kospi-5200-breakdown-institutional-flows
     title: "기관 1.9조 샀지만 삼전닉스 때문에…코스피, 5200선 내줘"
     url: https://www.mk.co.kr/news/stock/12244208
