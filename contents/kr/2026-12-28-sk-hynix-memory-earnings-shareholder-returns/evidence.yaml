@@ -1,0 +1,37 @@
+sources:
+  - id: S1
+    media: 하나증권
+    url: https://file.hanaw.com/download/research/FileServer/WEB/industry/enterprise/2026/12/24/SKH_4Q26Pre.pdf
+    date: "2026-12-28"
+    origin: 기업분석 보고서 원본
+  - id: S2
+    media: 머니투데이
+    url: https://www.mt.co.kr/stock/2026/12/28/2026122808211540832
+    date: "2026-12-28"
+    origin: S1
+  - id: S3
+    media: 이데일리
+    url: https://www1.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01882726645683112
+    date: "2026-12-28"
+    origin: S1
+facts:
+  - id: F1
+    claim: 하나증권의 4분기 매출 전망은 124조원, 영업이익 전망은 99조원이다.
+    unit: 조원
+    period: "2026년 4분기 전망"
+    sources: [S1, S2]
+  - id: F2
+    claim: 하나증권은 목표주가 280만원을 유지했다.
+    unit: 원
+    period: "2026-12-28"
+    sources: [S1, S2, S3]
+  - id: F3
+    claim: 출하량 전망 하향에도 HBM 비중과 장기계약을 근거로 가격 전망을 유지했다.
+    unit: 정성
+    period: "2026년 4분기 전망"
+    sources: [S1, S3]
+counter_evidence:
+  - 출하량 전망 하향 및 미중 갈등 위험.
+  - 목표주가와 실적은 증권사 추정이며 확정 실적이 아니다.
+  - 주주환원 기대는 실제 집행 공시와 구별해야 한다.
+verification_note: "직전 단계에서 확보한 보고서 원본 및 후속 보도 검증 결과를 저장 재시도. 매일경제 원문 접근 제한. 동일 원천의 후속 보도는 독립 원천으로 세지 않음."

@@ -1,0 +1,46 @@
+date: "2026-12-28"
+ranked:
+  - event_id: sk-hynix-memory-earnings-shareholder-returns
+    title: "하나증권 “SK하닉, 주주환원 기대감 유효…280만원 간다”"
+    url: https://www.mk.co.kr/news/stock/12243837
+    published_at: "2026-12-28T07:35:00+09:00"
+    ratings:
+      impact: 4
+      freshness: 5
+      scale: 5
+      connections: 4
+      credibility: 3
+      novelty: 3
+      continuity: 4
+    score: 82
+    reason: "메모리 산업과 주주환원 연계성이 높으나 증권사 전망 중심"
+  - event_id: korea-crypto-exchange-security-hotline
+    title: "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축"
+    url: https://www.yna.co.kr/view/AKR20261224146500002
+    published_at: "2026-12-28T06:45:00+09:00"
+    ratings:
+      impact: 4
+      freshness: 5
+      scale: 3
+      connections: 4
+      credibility: 4
+      novelty: 5
+      continuity: 4
+    score: 82
+    reason: "거래소 보안과 감독체계 및 이용자 보호 연계"
+selected:
+  event_id: sk-hynix-memory-earnings-shareholder-returns
+  title: "하나증권 “SK하닉, 주주환원 기대감 유효…280만원 간다”"
+  url: https://www.mk.co.kr/news/stock/12243837
+  published_at: "2026-12-28T07:35:00+09:00"
+  ratings:
+    impact: 4
+    freshness: 5
+    scale: 5
+    connections: 4
+    credibility: 3
+    novelty: 3
+    continuity: 4
+  score: 82
+  reason: "메모리 산업과 주주환원 연계성이 높으나 증권사 전망 중심"
+reader_question: "메모리 출하 전망이 낮아졌는데도 주주환원 기대가 유지되는 이유와 위험은 무엇인가?"
