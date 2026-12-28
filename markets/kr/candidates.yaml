@@ -1,19 +1,19 @@
-scanned_at: "2026-12-28T20:23:55+09:00"
+scanned_at: "2026-12-28T20:57:27+09:00"
 lists_ok: 3
 lists_failed: 0
 items:
-  - event_id: listed-company-etf-treasury
-    title: "국내 상장사 ETF 투자…올들어 1200억 늘었다"
-    url: https://www.mk.co.kr/news/stock/12244392
+  - event_id: taiwan-monthly-revenue-disclosure
+    title: "[2027 신년기획] 모든 대만 상장사는 월매출 공시 … 배당성향 韓보다 10%P 높아"
+    url: https://www.mk.co.kr/news/stock/12244434
+    published_at: "2026-12-28T17:45:00+09:00"
+    summary: "대만의 월별 매출 공시와 배당 및 중복상장 심사 제도를 한국과 비교한 기사."
+  - event_id: daedong-rehabilitation-workout
+    title: "워크아웃 대신 회생…대동 M&A 험로 예고"
+    url: https://www.mk.co.kr/news/stock/12244385
     published_at: "2026-12-28T17:36:00+09:00"
-    summary: "비금융 상장사의 ETF 보유 확대와 기업 자금운용 위험을 다룬 보도."
-  - event_id: rare-earth-equity-fundamentals
-    title: "희토류株 '반짝 급등' 경계령"
-    url: https://www.mk.co.kr/news/stock/12244395
-    published_at: "2026-12-28T17:36:00+09:00"
-    summary: "희토류 공급망 이슈에 따른 주가 변동과 관련 기업의 재무 부담을 다룬 보도."
-  - event_id: gc-green-cross-cyber-incident
-    title: "GC녹십자 사이버공격피해…\"핵심기술 유출 없어\""
-    url: https://nwww.newsis.com/view/NISX20261228_0003926249
-    published_at: "2026-12-28T16:12:47+09:00"
-    summary: "회사 측이 내부 업무 문서 유출을 확인하고 핵심 기술 유출 정황은 아직 확인되지 않았다고 발표."
+    summary: "농기계 업체 대동의 회생 신청과 채권 조정 및 해외 영업망 유지 문제를 다룬 보도."
+  - event_id: nota-ai-inference-optimization
+    title: "엔비디아·아마존도 찾는다…AI 추론비용 깎는 노타"
+    url: https://www.mt.co.kr/stock/2026/12/28/2026122814195038743
+    published_at: "2026-12-28T17:05:00+09:00"
+    summary: "AI 모델 경량화와 반도체 맞춤 최적화 소프트웨어 사업을 소개한 기업 탐방."
