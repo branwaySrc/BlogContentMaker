@@ -1,20 +1,6 @@
 last_scan_at: "2026-12-28T10:14:00+09:00"
 cursor: 2
-pending:
-  - event_id: korea-crypto-exchange-security-hotline
-    title: "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축"
-    url: https://www.yna.co.kr/view/AKR20261224146500002
-    published_at: "2026-12-28T06:45:00+09:00"
-    ratings:
-      impact: 4
-      freshness: 5
-      scale: 3
-      connections: 4
-      credibility: 4
-      novelty: 5
-      continuity: 4
-    score: 82
-    reason: "거래소 보안과 감독체계 및 이용자 보호 연계"
+pending: []
 rejected:
   - event_id: bumyang-construction-delisting-liquidation
     published_at: "2026-12-28T09:15:00+09:00"

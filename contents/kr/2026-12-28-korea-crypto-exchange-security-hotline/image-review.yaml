@@ -1,0 +1,13 @@
+images:
+  - id: security-access
+    method: SVG 코드와 좌표 검토
+    issues: []
+    action: 유지
+    reason: 협박과 실제 피해를 구분하고 예방 가능성과 접근성 제약을 동일 기준으로 배치
+    recheck: 코드 기준 규격 및 좌표 확인, 렌더링 미실시
+  - id: early-response
+    method: SVG 코드와 좌표 검토
+    issues: []
+    action: 유지
+    reason: 보고와 조건부 대응을 개념도로 구분하고 운영 성과 단정 방지
+    recheck: 코드 기준 규격 및 좌표 확인, 렌더링 미실시
