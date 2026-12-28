@@ -1,0 +1,23 @@
+images:
+  - id: memory-mix
+    position: 첫 번째 소제목 마지막
+    relative_path: images/memory-mix.svg
+    alt: 메모리 출하량과 제품 구성 및 계약 조건의 관계
+    composition: 출하량 전망 하향과 HBM 비중 및 장기계약을 나란히 배치하고 가격 전망 유지로 연결하는 정성적 흐름도
+    fact_ids: [F3]
+    source_urls: ["https://file.hanaw.com/download/research/FileServer/WEB/industry/enterprise/2026/12/24/SKH_4Q26Pre.pdf", "https://www1.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01882726645683112"]
+    factual_constraints:
+      - 출하량과 제품 비중의 미확인 수치 금지
+      - 하나증권 전망이라는 표기 필수
+      - 실제 계약 가격 확정 표현 금지
+  - id: earnings-outlook
+    position: 두 번째 소제목 첫 문단 뒤
+    relative_path: images/earnings-outlook.svg
+    alt: 하나증권의 2026년 4분기 매출 및 영업이익 전망
+    composition: 동일 영점 기준 가로 막대 두 개와 예상 영업이익률 79.8% 계산식
+    fact_ids: [F1]
+    source_urls: ["https://file.hanaw.com/download/research/FileServer/WEB/industry/enterprise/2026/12/24/SKH_4Q26Pre.pdf", "https://www.mt.co.kr/stock/2026/12/28/2026122808211540832"]
+    factual_constraints:
+      - 매출 124조원 영업이익 99조원
+      - 2026년 4분기 증권사 전망 및 확정 실적 아님 명시
+      - 영업이익률은 99 나누기 124 곱하기 100의 반올림 값

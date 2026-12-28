@@ -29,3 +29,21 @@ headings:
     fact_ids: [F1, F2, F3]
 related_companies: []
 related_companies_note: 검증 자료에 다른 상장기업의 구체적 거래 관계와 종목코드가 확인되지 않아 제외했다.
+keywords:
+  candidates:
+    - query: SK하이닉스 주주환원
+      score: 3
+      signal_type: null
+      signal_value: null
+    - query: SK하이닉스 4분기 실적 전망
+      score: 3
+      signal_type: null
+      signal_value: null
+    - query: HBM 메모리 출하량 전망
+      score: 3
+      signal_type: null
+      signal_value: null
+  primary: SK하이닉스 주주환원
+  related: [SK하이닉스 4분기 실적 전망, HBM 메모리 출하량 전망]
+  source: null
+  checked_at: "2026-12-28"
