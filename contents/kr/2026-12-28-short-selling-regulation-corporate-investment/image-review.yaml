@@ -1,0 +1,16 @@
+images:
+  - id: corporate-resource-flow
+    method: "SVG 코드 및 좌표 검사; 브라우저 렌더링 미실행"
+    issues: []
+    decision: "유지: 규제 변화, 가치평가, 인력 및 자금 조달, 투자 결정의 분기와 합류가 명확하며 개념도 한계 표기."
+    recheck: "좌표 기준 여백, 글자 영역, 화살표 방향, 대비 및 계획 일치 확인. 실제 글꼴 렌더링 미확인."
+  - id: resource-allocation
+    method: "SVG 코드 및 좌표 검사; 브라우저 렌더링 미실행"
+    issues: []
+    decision: "유지: 개별 기업과 경제 전체를 동일한 면적과 글자 크기로 비교하고 가능성으로 표현."
+    recheck: "좌표 기준 여백, 글자 영역, 대비, 화살표 방향 및 계획 일치 확인. 실제 글꼴 렌더링 미확인."
+source_review:
+  checked_at: "2026-12-28"
+  results:
+    - "2026년 Oxford Academic 논문 원문: 3월 26일 공개, 이론 및 발명가 유치 19%, 유지 16%와 중간 Q 조건 일치. 확정 원고에는 수치 추가하지 않음."
+    - "2015년 Oxford Academic 검색 결과의 학술지 초록 및 Rice Business 연구 소개로 소형 기업 주식 발행과 투자 감소 확인. 직접 열기 오류 및 전체 본문 미조회."
