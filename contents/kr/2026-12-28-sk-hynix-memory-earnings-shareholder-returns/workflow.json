@@ -1,7 +1,7 @@
 {
   "market": "kr",
   "active_content": "contents/kr/2026-12-28-sk-hynix-memory-earnings-shareholder-returns",
-  "next": 4,
+  "next": 5,
   "commands": {
     "1": "commands/research.md",
     "2": "commands/score.md",
