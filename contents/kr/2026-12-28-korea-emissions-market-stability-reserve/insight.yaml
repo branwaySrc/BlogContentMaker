@@ -1,0 +1,28 @@
+core_interpretation:
+  - claim: "경매 공급량을 가격에 연동하면 급격한 탄소 비용 상승 압력을 완화하고 지나친 가격 하락 시 감축 유인을 유지할 가능성이 있다."
+    fact_ids: [F1, F2, F3]
+  - claim: "기업의 비용 민감도는 배출권 순부족량과 실제 조달가격에 달려 있다. 철강·석유화학·발전 등은 분석 대상 업종의 예시이며 개별 영향은 확인되지 않았다."
+    fact_ids: [F2, F3]
+  - claim: "예비분은 유한하므로 공급 조절이 장기적인 비용 안정이나 감축 투자 수익성을 보장하지 않는다."
+    fact_ids: [F4]
+limitations:
+  - claim: "발동가격은 시장가격의 절대 상하한이 아니며 KAU26 기준과 2027년 실제 공고가격을 구분해야 한다."
+    fact_ids: [F2, F3]
+  - claim: "기업별 배출량, 무상할당, 보유량 및 조달계약 자료가 없어 손익 효과를 정량화할 수 없다."
+    fact_ids: [F2, F4]
+  - claim: "기존 evidence.yaml의 공식 개별 보도자료 URL 접근 한계가 남아 있으며 이번 단계에서는 원문을 새로 검증하지 않았다."
+    fact_ids: [F1, F3, F4]
+watch_conditions:
+  - claim: "2027년 첫 경매 공고의 실제 발동가격과 낙찰가격, 공급량 조정 여부"
+    fact_ids: [F1, F2, F3]
+  - claim: "예비분 소진 속도와 기업의 배출권 순부족량, 감축 투자 비용"
+    fact_ids: [F2, F4]
+headings:
+  - question: "배출권 가격이 오르면 정부는 왜 공급량을 늘릴까?"
+    fact_ids: [F1, F2, F3]
+  - question: "철강·석유화학·발전 기업의 탄소 비용은 어떻게 달라질까?"
+    fact_ids: [F2, F3]
+  - question: "가격 안정과 탄소 감축 투자는 함께 갈 수 있을까?"
+    fact_ids: [F2, F3, F4]
+related_companies: []
+related_companies_reason: "저장된 검증 자료에 개별 상장기업과 종목코드 및 직접 관련성을 확인할 근거가 없다."
