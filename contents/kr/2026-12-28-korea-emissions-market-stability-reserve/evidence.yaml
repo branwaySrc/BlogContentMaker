@@ -1,0 +1,47 @@
+sources:
+  - id: S1
+    media: 연합뉴스
+    url: https://www.yna.co.kr/amp/view/AKR20261228127900002
+    date: "2026-12-28"
+    origin: 기획예산처 제22차 배출권 할당위원회
+  - id: S2
+    media: 뉴시스
+    url: https://nwww.newsis.com/view/NISX20261228_0003926262
+    date: "2026-12-28"
+    origin: 동일 위원회 발표
+  - id: S3
+    media: 대한민국 정책브리핑
+    url: https://www.korea.kr/briefing/pressReleaseList.do?pageIndex=1
+    date: "2026-12-28"
+    origin: 기획예산처 공식 보도자료 본문(목록 수록)
+  - id: S4
+    media: 국가법령정보센터
+    url: https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=900327383
+    date: "2026-11-10"
+    origin: 온실가스 배출권의 할당 및 거래에 관한 법률 시행령 제38조
+facts:
+  - id: F1
+    claim: "위원회가 K-MSR 운영기준을 확정했으며 2027년 1월 경매부터 시행 예정이다."
+    unit: 시행 시점
+    as_of: "2026-12-28"
+    sources: [S1, S2, S3]
+  - id: F2
+    claim: "경매가격 상단 도달 시 예비분 추가 공급, 하단 미만 시 경매량 축소 또는 유보."
+    unit: 제도
+    as_of: "2026-12-28"
+    sources: [S1, S3, S4]
+  - id: F3
+    claim: "KAU26 기준 하단 20000원, 상단 45000원 및 60000원. 매년 5%와 3년 이동평균 물가상승률의 합만큼 인상."
+    unit: 원/톤
+    as_of: "2026-12-28"
+    sources: [S1, S3]
+  - id: F4
+    claim: "4기 예비분 8527만 톤을 연도별 균등 배분하고 상단별 40%, 60%로 나눈다."
+    unit: 톤 및 비율
+    as_of: "2026-12-28"
+    sources: [S1, S3]
+counter_evidence:
+  - "발동가격은 경매 공급량 조절 기준이지 시장가격의 절대 상한 또는 하한이 아니다."
+  - "KAU26 기준가격과 2027년 실제 공고가격은 구분해야 한다."
+  - "언론 보도는 동일 정부 발표에 의존하므로 독립 원천으로 중복 계산하지 않았다."
+  - "공식 개별 보도자료 URL 직접 열기는 실패했으나 정책브리핑 목록에 수록된 공식 본문에서 핵심 수치를 확인했다."
