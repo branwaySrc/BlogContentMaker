@@ -1,0 +1,38 @@
+sources:
+  - id: S1
+    media: 매일경제
+    url: https://www.mk.co.kr/news/stock/12243557
+    date: "2026-12-28"
+    origin: 두 학술 연구 소개 기사
+  - id: S2
+    media: The Review of Financial Studies
+    url: https://academic.oup.com/rfs/advance-article/doi/10.1093/rfs/hhag015/8542005?searchresult=1
+    date: "2026-03-26"
+    origin: Terovitis 및 Vladimirov의 출판 논문
+  - id: S3
+    media: The Review of Financial Studies
+    url: https://academic.oup.com/rfs/article-abstract/28/6/1737/1611147
+    date: "2015-02-12"
+    origin: Grullon, Michenaud 및 Weston의 출판 논문 초록
+facts:
+  - id: F1
+    claim: "2026년 연구는 주가가 기업의 인력 및 자본 유치에 영향을 주고 과대평가가 자원 배분을 왜곡할 수 있다는 이론 모형을 제시한다."
+    unit: 이론적 메커니즘
+    as_of: "2026-03-26"
+    sources: [S2]
+  - id: F2
+    claim: "해당 연구의 보조 실증 분석에서 공매도 제한이 유지된 기업은 제한 완화 기업 대비 발명가 유치가 19%, 유지가 16% 더 많았다. 효과는 중간 수준 Tobin Q 기업에서 나타났다."
+    unit: 상대 비교 %
+    as_of: "2026-03-26"
+    sources: [S2]
+  - id: F3
+    claim: "2015년 연구는 미국 Regulation SHO 무작위 규제 완화 실험에서 공매도 증가에 따른 주가 하락과 소형 기업의 주식 발행 및 투자 감소를 보고했다."
+    unit: 실증 연구 결과
+    as_of: "2015-02-12"
+    sources: [S3]
+counter_evidence:
+  - "2026년 논문의 인력 결과는 보조적 실증 증거이며 모든 기업에 적용되지 않는다."
+  - "19%와 16%는 상대 비교이며 퍼센트포인트가 아니다."
+  - "미국 규제 실험 결과를 한국 시장 전체나 현재 정책의 효과로 직접 일반화할 수 없다."
+  - "선정 URL 직접 열기 오류; 동일 제목의 매일경제 기사 12243557 본문 확인. 별도 독립 2차 보도 미확보, 두 출판 논문 원문 및 초록으로 핵심 확인."
+  - "2015년 논문 전체 본문은 미조회; 초록에 없는 세부 수치는 제외."

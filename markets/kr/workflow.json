@@ -1,7 +1,7 @@
 {
   "market": "kr",
-  "active_content": "contents/kr/2026-12-28-national-pension-fx-swap-extension",
-  "next": 1,
+  "active_content": "contents/kr/2026-12-28-short-selling-regulation-corporate-investment",
+  "next": 4,
   "commands": {
     "1": "commands/research.md",
     "2": "commands/score.md",
