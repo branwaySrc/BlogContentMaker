@@ -29,3 +29,8 @@
   reason: "후보 4건 평가 중 최고점 89. 연합뉴스와 한경BUSINESS 보도 수치는 같은 KB부동산 12월 전국 주택가격동향 원천에 의존하며 독립 원천 2곳이 아님. KB 데이터허브 웹 조회는 대상 월 수치를 반환하지 않아 핵심 월간 상승률 및 전망지수 직접 확인 불가. 원자료 확인 전 보류."
   secondary_url: https://magazine.hankyung.com/business/article/202612273970b
   official_url: https://data.kbland.kr/kbstats/wmh?tIdx=HT05&tsIdx=monthAptSmeuRentPriceInx
+- event_id: korea-bank-ceo-governance-inspection
+  title: "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외"
+  url: https://www.yna.co.kr/view/AKR20261227034100002
+  published_at: "2026-12-28T06:13:00+09:00"
+  reason: "직전 검증에서 기사 원문과 관련 지배구조 개선방안을 확인했으나 구체적인 점검 일정과 대상의 공식 원문 또는 독립 원천 두 곳을 확보하지 못함. EVIDENCE_UNVERIFIED."
