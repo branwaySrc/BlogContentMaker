@@ -1,7 +1,7 @@
 {
   "market": "kr",
   "active_content": null,
-  "next": 3,
+  "next": 1,
   "commands": {
     "1": "commands/research.md",
     "2": "commands/score.md",

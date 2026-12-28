@@ -1,20 +1,6 @@
 last_scan_at: "2026-12-28T18:26:00+09:00"
 cursor: 3
-pending:
-  - event_id: taiwan-korea-equity-market-cap-comparison
-    title: "[2027 신년기획] 경제 韓의 절반인데 시총 앞선 대만증시"
-    url: https://www.mk.co.kr/news/stock/12244443
-    published_at: "2026-12-28T17:46:00+09:00"
-    ratings:
-      impact: 4
-      freshness: 5
-      scale: 5
-      connections: 5
-      credibility: 4
-      novelty: 4
-      continuity: 5
-    score: 91
-    reason: "양국 자본시장 구조와 AI 산업 및 배당 관행의 비교 분석 가능성이 높음."
+pending: []
 rejected:
   - event_id: im-financial-chairman-nomination
     published_at: "2026-12-28T17:58:00+09:00"

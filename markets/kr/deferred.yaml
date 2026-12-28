@@ -41,3 +41,10 @@
   reason: "EVIDENCE_UNVERIFIED: 매일경제 AMP 원문과 뉴시스·머니투데이 보도에서 지수 5139.09 및 하락률 2.05%는 일치하나 동일 KRX 원천이며 기관 순매수는 1조9415억원과 1조7003억원으로 불일치. KRX 지수 화면 접근 실패 및 투자자별 거래실적 화면에 대상 날짜 수치 없음. 공식 확정 수급 원자료 필요."
   secondary_url: https://www.mt.co.kr/stock/2026/12/28/2026122815495659359
   official_url: https://data.krx.co.kr/contents/MDC/MDI/outerLoader/index.cmd?screenId=MDCSTAT022
+- event_id: taiwan-korea-equity-market-cap-comparison
+  title: "[2027 신년기획] 경제 韓의 절반인데 시총 앞선 대만증시"
+  url: https://www.mk.co.kr/news/stock/12244443
+  published_at: "2026-12-28T17:46:00+09:00"
+  reason: "EVIDENCE_UNVERIFIED: 원문 및 모바일·AMP 접근 실패, 검색에서 제목만 확인. WFE 2026년 9월 국내주식 시총은 TWSE 4915156.93, KRX 4501110.15 백만 USD로 해당 월의 역전은 확인했으나 기사 비교 기준일과 GDP 절반 주장 및 동일 시장 범위를 확인하지 못함. 독립적인 동일 비교 보도 미확보. TWSE 12월 24일 시총 124.76조 NTD는 확인했으나 한국 동시점 비교는 미확인."
+  official_url: https://focus.world-exchanges.org/issue/november-2026/market-statistics
+  secondary_url: https://wwwc.twse.com.tw/IIH2/en/announce/
