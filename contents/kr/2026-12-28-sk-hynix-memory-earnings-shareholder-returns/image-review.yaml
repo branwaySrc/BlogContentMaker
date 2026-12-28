@@ -1,0 +1,12 @@
+images:
+  - id: memory-mix
+    method: SVG 코드와 좌표 대조
+    issues: []
+    action: 출하 전망 하향과 가격 전망 유지의 근거를 분리하고 방향을 표시한 기존 구성 유지
+    recheck: 계획과 수치 없는 개념도 표기 및 출처 일치, 좌표상 여백 확보
+  - id: earnings-outlook
+    method: SVG 코드와 좌표 및 산술 대조
+    issues: []
+    action: 동일 영점과 비례 막대 및 전망치 표시 유지
+    recheck: 124와 99의 막대 길이 비율 및 79.8% 반올림 일치
+scope: 실제 렌더링은 수행하지 않았으며 코드와 좌표 기준으로 점검했다.
