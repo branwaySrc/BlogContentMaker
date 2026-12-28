@@ -1,29 +1,19 @@
-scanned_at: "2026-12-28T18:26:00+09:00"
+scanned_at: "2026-12-28T18:53:49+09:00"
 lists_ok: 3
 lists_failed: 0
 items:
-  - event_id: kospi-5200-breakdown-institutional-flows
-    title: "기관 1.9조 샀지만 삼전닉스 때문에…코스피, 5200선 내줘"
-    url: https://www.mk.co.kr/news/stock/12244208
-    published_at: "2026-12-28T15:57:00+09:00"
-    summary: "기관과 외국인 순매수에도 반도체 대형주 약세 속 코스피가 5139.09로 마감했다고 보도했다."
-  - event_id: taiwan-korea-equity-market-cap-comparison
-    title: "[2027 신년기획] 경제 韓의 절반인데 시총 앞선 대만증시"
-    url: https://www.mk.co.kr/news/stock/12244443
-    published_at: "2026-12-28T17:46:00+09:00"
-    summary: "대만의 GDP 대비 증시 시가총액과 장기 수익률을 한국과 비교하며 AI 산업 생태계 및 배당 관행을 분석했다."
-  - event_id: im-financial-chairman-nomination
-    title: "[1보] iM금융 차기 회장 후보에 황병우"
-    url: https://www.yna.co.kr/view/AKR20261228150500053
-    published_at: "2026-12-28T17:58:00+09:00"
-    summary: "iM금융의 차기 회장 후보로 황병우가 선정됐다는 속보다."
-  - event_id: korea-emissions-market-stability-reserve
-    title: "온실가스 배출권 가격 뛰면 예비분 푼다…내년부터 시행"
-    url: https://www.yna.co.kr/view/AKR20261228127900002
-    published_at: "2026-12-28T16:30:00+09:00"
-    summary: "2027년부터 배출권 경매 가격에 따라 공급 물량을 자동 조절하는 제도의 운영 기준을 확정했다고 보도했다."
-  - event_id: sd-system-fire-information-maintenance-contract
-    title: "에스디시스템, 20억 규모 소방정보시스템 유지 계약 체결"
-    url: https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03811366645683112
-    published_at: "2026-12-28T17:10:47+09:00"
-    summary: "에스디시스템이 최근 매출액의 11%에 해당하는 소방정보시스템 유지관리 계약을 공시했다고 보도했다."
+  - event_id: short-selling-regulation-corporate-investment
+    title: "주가 하락 막으려 도입한 공매도 규제…기업에는 이득이라고? [너드의 투자법]"
+    url: https://www.mk.co.kr/news/stock/12244486
+    published_at: "2026-12-28T18:46:00+09:00"
+    summary: "공매도 규제와 기업 인력 확보·자금조달·투자 간 관계를 연구 결과로 소개."
+  - event_id: kospi-volatility-foreign-investor-return
+    title: "두달째 고공행진 韓공포지수…1외국인 코스피 복귀에 걸림돌"
+    url: https://www.mk.co.kr/news/stock/12244394
+    published_at: "2026-12-28T17:36:00+09:00"
+    summary: "코스피200 변동성지수와 외국인 수급의 관계를 분석한 보도."
+  - event_id: national-pension-fx-swap-extension
+    title: "외환당국·국민연금 외환스왑 1년 연장"
+    url: https://www.mk.co.kr/news/economy/12244427
+    published_at: "2026-12-28T17:42:00+09:00"
+    summary: "외환당국과 국민연금의 650억달러 한도 외환스왑 연장 보도."
