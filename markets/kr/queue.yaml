@@ -1,20 +1,6 @@
 last_scan_at: "2026-12-28T20:23:55+09:00"
 cursor: 5
 pending:
-  - event_id: listed-company-etf-treasury
-    title: "국내 상장사 ETF 투자…올들어 1200억 늘었다"
-    url: https://www.mk.co.kr/news/stock/12244392
-    published_at: "2026-12-28T17:36:00+09:00"
-    ratings:
-      impact: 4
-      freshness: 5
-      scale: 3
-      connections: 5
-      credibility: 3
-      novelty: 5
-      continuity: 4
-    score: 83
-    reason: "기업 자금운용과 ETF 위험을 연결하는 참신한 주제이나 보유액 원자료 검증 필요."
   - event_id: rare-earth-equity-fundamentals
     title: "희토류株 '반짝 급등' 경계령"
     url: https://www.mk.co.kr/news/stock/12244395
