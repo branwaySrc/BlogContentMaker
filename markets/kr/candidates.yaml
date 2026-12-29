@@ -1,19 +1,24 @@
-scanned_at: "2026-12-28T20:57:27+09:00"
+scanned_at: "2026-12-29T09:24:39+09:00"
 lists_ok: 3
 lists_failed: 0
 items:
-  - event_id: taiwan-monthly-revenue-disclosure
-    title: "[2027 신년기획] 모든 대만 상장사는 월매출 공시 … 배당성향 韓보다 10%P 높아"
-    url: https://www.mk.co.kr/news/stock/12244434
-    published_at: "2026-12-28T17:45:00+09:00"
-    summary: "대만의 월별 매출 공시와 배당 및 중복상장 심사 제도를 한국과 비교한 기사."
-  - event_id: daedong-rehabilitation-workout
-    title: "워크아웃 대신 회생…대동 M&A 험로 예고"
-    url: https://www.mk.co.kr/news/stock/12244385
-    published_at: "2026-12-28T17:36:00+09:00"
-    summary: "농기계 업체 대동의 회생 신청과 채권 조정 및 해외 영업망 유지 문제를 다룬 보도."
-  - event_id: nota-ai-inference-optimization
-    title: "엔비디아·아마존도 찾는다…AI 추론비용 깎는 노타"
-    url: https://www.mt.co.kr/stock/2026/12/28/2026122814195038743
-    published_at: "2026-12-28T17:05:00+09:00"
-    summary: "AI 모델 경량화와 반도체 맞춤 최적화 소프트웨어 사업을 소개한 기업 탐방."
+  - event_id: korea-december-business-sentiment
+    title: "기업 체감경기 두 달째 악화…하락 폭 2년 만에 최대"
+    url: https://www.yna.co.kr/view/AKR20261228155700002?section=economy%2Fall
+    published_at: "2026-12-29T06:00:00+09:00"
+    summary: "한국은행 기업경기 조사에서 제조업과 비제조업 심리가 함께 약화됐다는 보도."
+  - event_id: korea-ice-cream-export-growth
+    title: "'메로나·붕어싸만코' 美서 인기…빙과 수출 1억2천만달러 넘어"
+    url: https://www.yna.co.kr/view/AKR20261228150100030?section=economy%2Fall
+    published_at: "2026-12-29T08:36:00+09:00"
+    summary: "관세청 통계를 인용해 빙과 수출 증가와 미국 시장 의존도 변화를 설명한 보도."
+  - event_id: posco-international-andaman-gas
+    title: "하나증권 “포스코인터, 가스전 지분 인수로 밸류체인 강화”…투자의견 ‘매수’"
+    url: https://www.mk.co.kr/news/stock/12244722
+    published_at: "2026-12-29T07:52:00+09:00"
+    summary: "인도네시아 가스전 지분 인수 계약과 향후 개발 일정에 관한 증권사 분석."
+  - event_id: kolon-life-science-executive-share-purchase
+    title: "코오롱생명과학 “경영진, 회사 주식 2억5000만원 매수”"
+    url: https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03778566645683112
+    published_at: "2026-12-28T17:06:25+09:00"
+    summary: "경영진의 장내 주식 매수 공시를 소개한 기사."
