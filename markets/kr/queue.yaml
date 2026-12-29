@@ -1,10 +1,38 @@
 last_scan_at: "2026-12-28T20:57:27+09:00"
 cursor: 6
-pending: []
+pending:
+  - event_id: taiwan-monthly-revenue-disclosure
+    title: "[2027 신년기획] 모든 대만 상장사는 월매출 공시 … 배당성향 韓보다 10%P 높아"
+    url: https://www.mk.co.kr/news/stock/12244434
+    published_at: "2026-12-28T17:45:00+09:00"
+    ratings:
+      impact: 4
+      freshness: 2
+      scale: 4
+      connections: 5
+      credibility: 3
+      novelty: 4
+      continuity: 5
+    score: 77
+    reason: "공시 제도와 주주환원 비교의 연계성이 높으나 원문 미검증."
+  - event_id: nota-ai-inference-optimization
+    title: "엔비디아·아마존도 찾는다…AI 추론비용 깎는 노타"
+    url: https://www.mt.co.kr/stock/2026/12/28/2026122814195038743
+    published_at: "2026-12-28T17:05:00+09:00"
+    ratings:
+      impact: 4
+      freshness: 2
+      scale: 4
+      connections: 5
+      credibility: 3
+      novelty: 4
+      continuity: 4
+    score: 75
+    reason: "AI 비용과 산업 연결성이 높으나 기업 탐방 내용 미검증."
 rejected:
   - event_id: im-financial-chairman-nomination
     published_at: "2026-12-28T17:58:00+09:00"
+  - event_id: daedong-rehabilitation-workout
+    published_at: "2026-12-28T17:36:00+09:00"
   - event_id: sd-system-fire-information-maintenance-contract
     published_at: "2026-12-28T17:10:47+09:00"
-  - event_id: bumyang-construction-delisting-liquidation
-    published_at: "2026-12-28T09:15:00+09:00"
