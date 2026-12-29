@@ -1,6 +1,20 @@
 last_scan_at: "2026-12-29T09:24:39+09:00"
 cursor: 7
 pending:
+  - event_id: korea-december-business-sentiment
+    title: "기업 체감경기 두 달째 악화…하락 폭 2년 만에 최대"
+    url: https://www.yna.co.kr/view/AKR20261228155700002?section=economy%2Fall
+    published_at: "2026-12-29T06:00:00+09:00"
+    ratings:
+      impact: 4
+      freshness: 5
+      scale: 5
+      connections: 5
+      credibility: 5
+      novelty: 3
+      continuity: 4
+    score: 89
+    reason: "한국은행 기업경기 조사 기반으로 제조업·비제조업 전반 영향과 거시 연계성이 높음."
   - event_id: taiwan-monthly-revenue-disclosure
     title: "[2027 신년기획] 모든 대만 상장사는 월매출 공시 … 배당성향 韓보다 10%P 높아"
     url: https://www.mk.co.kr/news/stock/12244434
@@ -36,3 +50,9 @@ rejected:
     published_at: "2026-12-28T17:36:00+09:00"
   - event_id: sd-system-fire-information-maintenance-contract
     published_at: "2026-12-28T17:10:47+09:00"
+  - event_id: korea-ice-cream-export-growth
+    published_at: "2026-12-29T08:36:00+09:00"
+  - event_id: posco-international-andaman-gas
+    published_at: "2026-12-29T07:52:00+09:00"
+  - event_id: kolon-life-science-executive-share-purchase
+    published_at: "2026-12-28T17:06:25+09:00"
